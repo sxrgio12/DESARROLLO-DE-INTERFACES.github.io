@@ -1,0 +1,1370 @@
+[
+  {
+    "pregunta": "¿Qué tipo de diseño organiza nodos en filas y columnas?",
+    "respuesta": "GridPane.",
+    "opciones": [
+      "GridPane.",
+      "FlowPane.",
+      "AnchorPane."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta permite la automatización de pruebas de interfaces gráficas en JavaFX?",
+    "respuesta": "TestFX.",
+    "opciones": [
+      "JUnit.",
+      "TestFX.",
+      "Selenium."
+    ]
+  },
+  {
+    "pregunta": "¿Qué significa el término padding en un contenedor VBox?",
+    "respuesta": "Espaciado interno del contenedor.",
+    "opciones": [
+      "Espaciado externo entre componentes.",
+      "Espaciado interno del contenedor.",
+      "Tamaño del componente."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es el formato estándar para definir interfaces gráficas en JavaFX?",
+    "respuesta": "FXML.",
+    "opciones": [
+      "HTML.",
+      "FXML.",
+      "XML."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es el formato estándar para definir interfaces gráficas en OpenJFX?",
+    "respuesta": "FXML.",
+    "opciones": [
+      "JSON.",
+      "HTML.",
+      "FXML."
+    ]
+  },
+  {
+    "pregunta": "¿Qué técnica de prueba permite verificar la interacción entre diferentes componentes de JavaFX?",
+    "respuesta": "Pruebas de integración.",
+    "opciones": [
+      "Pruebas de rendimiento.",
+      "Pruebas unitarias.",
+      "Pruebas de integración."
+    ]
+  },
+  {
+    "pregunta": "¿Qué método se utiliza para establecer el texto de una etiqueta en JavaFX?",
+    "respuesta": "setText().",
+    "opciones": [
+      "setLabel().",
+      "setString().",
+      "setText()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato utilizan los archivos de diseño en Scene Builder?",
+    "respuesta": "FXML.",
+    "opciones": [
+      "XML.",
+      "HTML.",
+      "FXML."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permite el método setVisible en un componente?",
+    "respuesta": "Mostrar u ocultar un componente.",
+    "opciones": [
+      "Cambiar el tamaño del componente.",
+      "Definir si un componente es interactivo.",
+      "Mostrar u ocultar un componente."
+    ]
+  },
+  {
+    "pregunta": "¿Qué propiedad de un VBox afecta el tamaño de los componentes internos y hace que se reduzca en la cantidad introducida.?",
+    "respuesta": "Padding.",
+    "opciones": [
+      "Padding.",
+      "Alignment.",
+      "Spacing."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica permite la reutilización de componentes en JavaFX?",
+    "respuesta": "La encapsulación.",
+    "opciones": [
+      "La herencia múltiple.",
+      "La encapsulación.",
+      "La programación funcional."
+    ]
+  },
+  {
+    "pregunta": "¿Qué sucede si se define un controlador en FXML pero no se asocia con el archivo?",
+    "respuesta": "El archivo FXML se carga, pero los eventos no funcionan.",
+    "opciones": [
+      "El archivo FXML se ejecuta parcialmente con errores de diseño.",
+      "El programa lanza una excepción al ejecutar la aplicación.",
+      "El archivo FXML se carga, pero los eventos no funcionan."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente de JavaFX se utiliza para agrupar nodos?",
+    "respuesta": "Group.",
+    "opciones": [
+      "Group.",
+      "Scene.",
+      "Stage."
+    ]
+  },
+  {
+    "pregunta": "¿Qué clase define la raíz de todos los nodos en una escena de JavaFX?",
+    "respuesta": "Node.",
+    "opciones": [
+      "Scene.",
+      "Group.",
+      "Node."
+    ]
+  },
+  {
+    "pregunta": "¿Qué método de la clase Application se debe implementar obligatoriamente?",
+    "respuesta": "start().",
+    "opciones": [
+      "init().",
+      "start().",
+      "main()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permite la anotación @FXML en un archivo FXML?",
+    "respuesta": "Asociar elementos FXML con sus controladores.",
+    "opciones": [
+      "Vincular métodos privados a controladores.",
+      "Añadir eventos directamente desde el editor.",
+      "Asociar elementos FXML con sus controladores."
+    ]
+  },
+  {
+    "pregunta": "¿Qué propiedad de un botón se usa para asociar un evento de clic?",
+    "respuesta": "onAction.",
+    "opciones": [
+      "onClick.",
+      "onMousePressed.",
+      "onAction."
+    ]
+  },
+  {
+    "pregunta": "¿Qué método es obligatorio implementar al extender la clase Application en JavaFX?",
+    "respuesta": "start().",
+    "opciones": [
+      "main().",
+      "run().",
+      "start()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente de JavaFX es ideal para introducir múltiples líneas de texto?",
+    "respuesta": "TextArea.",
+    "opciones": [
+      "TextArea.",
+      "TextField.",
+      "Label."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tecnología permite usar CSS para estilizar aplicaciones JavaFX?",
+    "respuesta": "CSS estándar.",
+    "opciones": [
+      "Swing.",
+      "OpenCSS.",
+      "CSS estándar."
+    ]
+  },
+  {
+    "pregunta": "¿Qué SDK es adecuado para desarrollar aplicaciones de realidad aumentada en dispositivos iOS?",
+    "respuesta": "ARKit.",
+    "opciones": [
+      "ARKit.",
+      "RealSense.",
+      "TensorFlow."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es un modelo preentrenado en el aprendizaje automático?",
+    "respuesta": "Un modelo ya entrenado y listo para ser ajustado en tareas específicas.",
+    "opciones": [
+      "Un modelo que genera datos en tiempo real.",
+      "Un modelo que nunca ha sido entrenado.",
+      "Un modelo ya entrenado y listo para ser ajustado en tareas específicas."
+    ]
+  },
+  {
+    "pregunta": "¿Qué modelo de aprendizaje automático se usa para convertir voz en texto?",
+    "respuesta": "Redes neuronales recurrentes con atención.",
+    "opciones": [
+      "Máquinas de soporte vectorial.",
+      "Redes neuronales recurrentes con atención.",
+      "Modelos de regresión lineal."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica distingue a WaveNet en síntesis de voz?",
+    "respuesta": "Genera ondas de sonido directamente utilizando redes neuronales profundas.",
+    "opciones": [
+      "Se basa en algoritmos estadísticos simples.",
+      "Usa modelos tradicionales de concatenación para generar voz.",
+      "Genera ondas de sonido directamente utilizando redes neuronales profundas."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tecnología permite al usuario interactuar mediante gestos?",
+    "respuesta": "Interfaz gestual.",
+    "opciones": [
+      "Interfaz de voz.",
+      "Interfaz gestual.",
+      "Interfaz de menús."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica principal distingue la realidad virtual de la aumentada?",
+    "respuesta": "La realidad virtual crea entornos digitales completamente separados del mundo real.",
+    "opciones": [
+      "La realidad virtual crea entornos digitales completamente separados del mundo real.",
+      "La realidad virtual no permite la interacción del usuario.",
+      "La realidad virtual no utiliza hardware especializado."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es ARKit?",
+    "respuesta": "Una plataforma para crear aplicaciones de realidad aumentada en dispositivos iOS.",
+    "opciones": [
+      "Un editor de texto avanzado.",
+      "Un lenguaje de programación.",
+      "Una plataforma para crear aplicaciones de realidad aumentada en dispositivos iOS."
+    ]
+  },
+  {
+    "pregunta": "¿Qué define el término 'tasa de aprendizaje' en el entrenamiento de modelos?",
+    "respuesta": "La magnitud del ajuste en cada iteración del modelo.",
+    "opciones": [
+      "La magnitud del ajuste en cada iteración del modelo.",
+      "La cantidad de datos requeridos para entrenar un modelo.",
+      "El número de capas en una red neuronal."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permite el aprendizaje automático?",
+    "respuesta": "Aprender y tomar decisiones sin estar explícitamente programado.",
+    "opciones": [
+      "Convertir texto en voz.",
+      "Crear gráficos avanzados en tiempo real.",
+      "Aprender y tomar decisiones sin estar explícitamente programado."
+    ]
+  },
+  {
+    "pregunta": "¿Qué dispositivo fue pionero en la detección de movimientos corporales y comandos de voz en tiempo real?",
+    "respuesta": "Microsoft Kinect.",
+    "opciones": [
+      "Microsoft Kinect.",
+      "Leap Motion.",
+      "Intel RealSense."
+    ]
+  },
+  {
+    "pregunta": "¿Qué norma ISO se centra en la usabilidad en la interacción humano-computadora?",
+    "respuesta": "ISO 9241.",
+    "opciones": [
+      "ISO 13407.",
+      "ISO 9126.",
+      "ISO 9241."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta permite analizar la usabilidad mediante mapas de calor?",
+    "respuesta": "Crazy Egg.",
+    "opciones": [
+      "Optimal Workshop.",
+      "Maze.",
+      "Crazy Egg."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica mejora la satisfacción del usuario en una aplicación?",
+    "respuesta": "Tolerancia al error.",
+    "opciones": [
+      "Baja eficiencia.",
+      "Tolerancia al error.",
+      "Complejidad."
+    ]
+  },
+  {
+    "pregunta": "¿Qué norma ISO está relacionada con la calidad del software en términos de usabilidad?",
+    "respuesta": "ISO 9241.",
+    "opciones": [
+      "ISO 13407.",
+      "ISO 9241.",
+      "ISO 9001."
+    ]
+  },
+  {
+    "pregunta": "¿Qué estándar establece requisitos ergonómicos para mejorar la usabilidad?",
+    "respuesta": "ISO 9241.",
+    "opciones": [
+      "ISO 30071-1.",
+      "ISO 9241.",
+      "ISO 29138."
+    ]
+  },
+  {
+    "pregunta": "¿Qué elemento organizativo en el diseño de interfaces proporciona la ruta de navegación?",
+    "respuesta": "Migas de pan.",
+    "opciones": [
+      "Pie.",
+      "Migas de pan.",
+      "Cabecera."
+    ]
+  },
+  {
+    "pregunta": "¿Qué estándar establece el marco para la gestión de accesibilidad en productos digitales?",
+    "respuesta": "ISO 30071-1.",
+    "opciones": [
+      "ISO 30071-1.",
+      "ISO 13407.",
+      "ISO 9126."
+    ]
+  },
+  {
+    "pregunta": "¿Qué principio de diseño gráfico recomienda agrupar controles similares?",
+    "respuesta": "Agrupamiento.",
+    "opciones": [
+      "Consistencia inteligente.",
+      "Agrupamiento.",
+      "Economía del diseño."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica asegura que una interfaz sea agradable de usar?",
+    "respuesta": "Satisfacción.",
+    "opciones": [
+      "Facilidad de aprendizaje.",
+      "Eficiencia.",
+      "Satisfacción."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta proporciona mapas de calor para evaluar el comportamiento del usuario?",
+    "respuesta": "Hotjar.",
+    "opciones": [
+      "NVDA.",
+      "Hotjar.",
+      "Google Analytics."
+    ]
+  },
+  {
+    "pregunta": "¿Qué paquete de JavaFX define la base del API de JavaFX?",
+    "respuesta": "javafx.scene.control.",
+    "opciones": [
+      "javafx.base.",
+      "javafx.graphics.",
+      "javafx.scene.control."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permite la arquitectura MVC en el desarrollo de software?",
+    "respuesta": "Dividir la aplicación en módulos lógicos.",
+    "opciones": [
+      "Reducir el tamaño del código.",
+      "Mejorar la velocidad de compilación.",
+      "Dividir la aplicación en módulos lógicos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permite la etiqueta <fx:include> en un archivo FXML?",
+    "respuesta": "Reutilizar componentes de otros archivos FXML.",
+    "opciones": [
+      "Definir eventos globales.",
+      "Reutilizar componentes de otros archivos FXML.",
+      "Aplicar estilos CSS a componentes."
+    ]
+  },
+  {
+    "pregunta": "¿Qué propiedad de un VBox define el espacio interno entre sus elementos?",
+    "respuesta": "Spacing.",
+    "opciones": [
+      "Alignment.",
+      "Padding.",
+      "Spacing."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permite la propiedad setOnAction en JavaFX?",
+    "respuesta": "Asociar un evento a un componente.",
+    "opciones": [
+      "Definir el texto de un componente.",
+      "Asociar un evento a un componente.",
+      "Cambiar el color del componente."
+    ]
+  },
+  {
+    "pregunta": "¿Qué método se utiliza para deshabilitar un componente en JavaFX?",
+    "respuesta": "setDisable(true).",
+    "opciones": [
+      "setDisable(true).",
+      "setInactive(true).",
+      "setEnable(false)."
+    ]
+  },
+  {
+    "pregunta": "¿Historicamente, qué herramienta se utiliza para diseñar interfaces con Swing y AWT?",
+    "respuesta": "WindowBuilder.",
+    "opciones": [
+      "Scene Builder.",
+      "WindowBuilder.",
+      "NetBeans."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de contenedor organiza los elementos en filas y columnas en JavaFX?",
+    "respuesta": "GridPane.",
+    "opciones": [
+      "GridPane.",
+      "VBox.",
+      "HBox."
+    ]
+  },
+  {
+    "pregunta": "¿Qué propiedad en JavaFX permite aplicar estilos CSS en línea a un componente?",
+    "respuesta": "setStyle().",
+    "opciones": [
+      "setCSS().",
+      "setStyle().",
+      "setFormat()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta en JavaFX ayuda a prevenir errores en el diseño de la interfaz?",
+    "respuesta": "Scene Builder.",
+    "opciones": [
+      "Swing.",
+      "Scene Builder.",
+      "NetBeans."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es la extensión de los archivos de diseño en Scene Builder?",
+    "respuesta": ".fxml.",
+    "opciones": [
+      ".html.",
+      ".css.",
+      ".fxml."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es la clase principal para crear una aplicación JavaFX?",
+    "respuesta": "Application.",
+    "opciones": [
+      "Main.",
+      "Stage.",
+      "Application."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica distingue a los nodos hoja de otros nodos en JavaFX?",
+    "respuesta": "No pueden tener nodos hijos.",
+    "opciones": [
+      "Pueden ser contenedores.",
+      "No pueden tener nodos hijos.",
+      "Solo pueden contener texto."
+    ]
+  },
+  {
+    "pregunta": "¿Qué paradigma de programación organiza el código en objetos con atributos y comportamientos?",
+    "respuesta": "Orientado a objetos.",
+    "opciones": [
+      "Orientado a objetos.",
+      "Funcional.",
+      "Declarativo."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta de JavaFX permite la vinculación de datos a controles?",
+    "respuesta": "Property Binding.",
+    "opciones": [
+      "DataBinding.",
+      "ObservableList.",
+      "Property Binding."
+    ]
+  },
+  {
+    "pregunta": "¿Qué propiedad en un control TextField permite recuperar su contenido?",
+    "respuesta": "getText().",
+    "opciones": [
+      "getText().",
+      "getValue().",
+      "getContent()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué significa JavaFX en el contexto de desarrollo de interfaces?",
+    "respuesta": "Un framework para desarrollo de interfaces gráficas.",
+    "opciones": [
+      "Un lenguaje de programación.",
+      "Un framework para desarrollo de interfaces gráficas.",
+      "Un compilador de código fuente."
+    ]
+  },
+  {
+    "pregunta": "¿Qué estructura utiliza JavaFX para organizar nodos en una interfaz?",
+    "respuesta": "Árbol.",
+    "opciones": [
+      "Matriz.",
+      "Lista.",
+      "Árbol."
+    ]
+  },
+  {
+    "pregunta": "¿Qué archivo en un proyecto JavaFX define las dependencias del módulo?",
+    "respuesta": "module-info.java.",
+    "opciones": [
+      "dependencies.json.",
+      "module-info.java.",
+      "config.properties."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta es utilizada para diseñar de forma visual las vistas en JavaFX?",
+    "respuesta": "Scene Builder.",
+    "opciones": [
+      "IntelliJ IDEA.",
+      "NetBeans.",
+      "Scene Builder."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta de reconocimiento de voz convierte habla en texto?",
+    "respuesta": "Google Cloud Speech-to-Text.",
+    "opciones": [
+      "Google Cloud Speech-to-Text.",
+      "ARKit.",
+      "Vuforia."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función tiene Vuforia?",
+    "respuesta": "Reconocer objetos y realizar seguimiento de imágenes.",
+    "opciones": [
+      "Generar gráficos en tiempo real.",
+      "Reconocer objetos y realizar seguimiento de imágenes.",
+      "Convertir voz en texto."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta es útil para desarrollar sistemas de detección de movimiento con cámaras?",
+    "respuesta": "OpenCV.",
+    "opciones": [
+      "TensorFlow.",
+      "OpenCV.",
+      "Google Cloud Speech-to-Text."
+    ]
+  },
+  {
+    "pregunta": "¿Qué dispositivo utiliza cámaras y sensores para capturar movimiento en 3D?",
+    "respuesta": "Microsoft Kinect.",
+    "opciones": [
+      "Leap Motion.",
+      "Microsoft Kinect.",
+      "ARKit."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta es útil para redes neuronales profundas?",
+    "respuesta": "TensorFlow.",
+    "opciones": [
+      "Excel.",
+      "TensorFlow.",
+      "Microsoft Word."
+    ]
+  },
+  {
+    "pregunta": "¿Qué biblioteca facilita la integración de funcionalidades de visión por computadora en Java?",
+    "respuesta": "JavaCV.",
+    "opciones": [
+      "JavaCV.",
+      "TensorFlow.",
+      "JavaFX."
+    ]
+  },
+  {
+    "pregunta": "¿Qué dispositivo es ideal para el reconocimiento facial avanzado?",
+    "respuesta": "RealSense.",
+    "opciones": [
+      "Microsoft Kinect.",
+      "Leap Motion.",
+      "RealSense."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de red neuronal es comúnmente usada para procesamiento de lenguaje natural?",
+    "respuesta": "Redes neuronales recurrentes (RNN).",
+    "opciones": [
+      "Redes neuronales convolucionales (CNN).",
+      "Redes neuronales recurrentes (RNN).",
+      "Redes neuronales generativas adversarias (GAN)."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es ARCore?",
+    "respuesta": "Un framework para la realidad aumentada en Android.",
+    "opciones": [
+      "Un sistema operativo.",
+      "Un lenguaje de programación.",
+      "Un framework para la realidad aumentada en Android."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es el aprendizaje automático?",
+    "respuesta": "Un campo de la inteligencia artificial que permite a las máquinas aprender de datos.",
+    "opciones": [
+      "Un campo de la inteligencia artificial que permite a las máquinas aprender de datos.",
+      "Una técnica de compresión de datos.",
+      "Un método para procesar gráficos en tiempo real."
+    ]
+  },
+  {
+    "pregunta": "¿Qué pauta asegura que las aplicaciones sean comprensibles para los usuarios?",
+    "respuesta": "Lenguaje claro y diseño lógico.",
+    "opciones": [
+      "Alternativas textuales.",
+      "Lenguaje claro y diseño lógico.",
+      "Uso de contrastes adecuados."
+    ]
+  },
+  {
+    "pregunta": "¿Qué representa la sigla UX en el diseño de interfaces?",
+    "respuesta": "User Experience.",
+    "opciones": [
+      "Universal Exchange.",
+      "User Experience.",
+      "Usability Extension."
+    ]
+  },
+  {
+    "pregunta": "¿Qué concepto se centra en cómo el diseño organiza la información en pantalla?",
+    "respuesta": "Layout.",
+    "opciones": [
+      "Mockups.",
+      "Layout.",
+      "Wireframes."
+    ]
+  },
+  {
+    "pregunta": "¿Qué significa el término robustez en accesibilidad?",
+    "respuesta": "Compatibilidad con tecnologías de asistencia.",
+    "opciones": [
+      "Compatibilidad con tecnologías de asistencia.",
+      "Diseño consistente y claro.",
+      "Interfaz atractiva y eficiente."
+    ]
+  },
+  {
+    "pregunta": "¿Qué define el término User Experience (UX)?",
+    "respuesta": "La experiencia del usuario tras usar un producto.",
+    "opciones": [
+      "La experiencia del usuario tras usar un producto.",
+      "La interacción previa del cliente con una marca.",
+      "El análisis del comportamiento del usuario en redes sociales."
+    ]
+  },
+  {
+    "pregunta": "¿Qué principio de accesibilidad se enfoca en que la información sea perceptible?",
+    "respuesta": "Perceptible.",
+    "opciones": [
+      "Comprensible.",
+      "Perceptible.",
+      "Operable."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta de accesibilidad verifica el contraste entre texto y fondo?",
+    "respuesta": "Contrast Checker.",
+    "opciones": [
+      "Contrast Checker.",
+      "NVDA.",
+      "Axe Accessibility Tool."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta permite pruebas de usabilidad remota con prototipos interactivos?",
+    "respuesta": "Maze.",
+    "opciones": [
+      "Justinmind.",
+      "Hotjar.",
+      "Maze."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta ofrece grabaciones de sesiones de usuarios para evaluar usabilidad?",
+    "respuesta": "Hotjar.",
+    "opciones": [
+      "Crazy Egg.",
+      "Optimal Workshop.",
+      "Hotjar."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de pruebas evalúan una aplicación con usuarios con discapacidades?",
+    "respuesta": "Test de accesibilidad con usuarios.",
+    "opciones": [
+      "Test exploratorios.",
+      "Evaluaciones heurísticas.",
+      "Test de accesibilidad con usuarios."
+    ]
+  },
+  {
+    "pregunta": "¿Qué anotación se utiliza para identificar elementos en un archivo FXML?",
+    "respuesta": "@FXML.",
+    "opciones": [
+      "@Entity.",
+      "@Override.",
+      "@FXML."
+    ]
+  },
+  {
+    "pregunta": "¿Qué estructura define la base de una interfaz gráfica en FXML?",
+    "respuesta": "Un nodo raíz.",
+    "opciones": [
+      "Un contenedor secundario.",
+      "Un archivo CSS.",
+      "Un nodo raíz."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es un evento OnMouseEntered en JavaFX?",
+    "respuesta": "Un evento que ocurre al mover el ratón sobre un componente.",
+    "opciones": [
+      "Un evento que ocurre al hacer clic en un componente.",
+      "Un evento que ocurre al presionar una tecla.",
+      "Un evento que ocurre al mover el ratón sobre un componente."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función tiene la clase FXMLLoader en JavaFX?",
+    "respuesta": "Cargar el archivo FXML.",
+    "opciones": [
+      "Cargar el archivo FXML.",
+      "Cargar las bibliotecas de JavaFX.",
+      "Cargar el archivo CSS."
+    ]
+  },
+  {
+    "pregunta": "¿Qué propiedad en VBox define el espaciado entre sus elementos?",
+    "respuesta": "Spacing.",
+    "opciones": [
+      "Padding.",
+      "Alignment.",
+      "Spacing."
+    ]
+  },
+  {
+    "pregunta": "¿Qué paquete contiene los controles básicos de JavaFX?",
+    "respuesta": "javafx.scene.control.",
+    "opciones": [
+      "javafx.scene.layout.",
+      "javafx.scene.control.",
+      "javafx.stage."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de contenedor apila elementos en una sola columna en JavaFX?",
+    "respuesta": "VBox.",
+    "opciones": [
+      "HBox.",
+      "VBox.",
+      "GridPane."
+    ]
+  },
+  {
+    "pregunta": "¿Qué método en JavaFX permite cambiar el estilo de un componente?",
+    "respuesta": "setStyle.",
+    "opciones": [
+      "setStyle.",
+      "setCSS.",
+      "setTextStyle."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función cumple el paquete Model en la arquitectura MVC?",
+    "respuesta": "Interactuar con las bases de datos.",
+    "opciones": [
+      "Interactuar con las bases de datos.",
+      "Definir las vistas de la interfaz.",
+      "Manejar la lógica de la aplicación."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es la herramienta principal utilizada para el diseño visual en OpenJFX?",
+    "respuesta": "Scene Builder.",
+    "opciones": [
+      "Scene Builder.",
+      "Eclipse.",
+      "Swing."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permite el método setOnAction en un componente de JavaFX?",
+    "respuesta": "Asociar un manejador de eventos a un componente.",
+    "opciones": [
+      "Asociar un manejador de eventos a un componente.",
+      "Modificar las propiedades visuales de un componente.",
+      "Cambiar el texto de un componente en tiempo de ejecución."
+    ]
+  },
+  {
+    "pregunta": "¿Qué relación entre componentes se define como 'muchos a uno'?",
+    "respuesta": "Many-to-One.",
+    "opciones": [
+      "One-to-One.",
+      "One-to-Many.",
+      "Many-to-One."
+    ]
+  },
+  {
+    "pregunta": "¿Qué propiedad se utiliza para cambiar el tamaño mínimo de un control en JavaFX?",
+    "respuesta": "minWidth.",
+    "opciones": [
+      "padding.",
+      "setHeight.",
+      "minWidth."
+    ]
+  },
+  {
+    "pregunta": "¿Qué clase de JavaFX se utiliza para representar un botón?",
+    "respuesta": "Button.",
+    "opciones": [
+      "Button.",
+      "Pane.",
+      "Label."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función tiene la clase Parent en JavaFX?",
+    "respuesta": "Actuar como nodo raíz para otros nodos.",
+    "opciones": [
+      "Crear nodos hoja en la escena.",
+      "Gestionar eventos en componentes hijos.",
+      "Actuar como nodo raíz para otros nodos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué control de JavaFX permite seleccionar múltiples opciones?",
+    "respuesta": "ListView con selección múltiple habilitada.",
+    "opciones": [
+      "RadioButton.",
+      "ComboBox.",
+      "ListView con selección múltiple habilitada."
+    ]
+  },
+  {
+    "pregunta": "¿Qué archivo en un proyecto JavaFX define la vista de la interfaz gráfica?",
+    "respuesta": "FXML.",
+    "opciones": [
+      "FXML.",
+      "settings.fxml.",
+      "config.xml."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica ofrece el paquete javafx.scene.shape para diseños gráficos?",
+    "respuesta": "Creación de formas 2D como círculos y polígonos.",
+    "opciones": [
+      "Integración de modelos externos.",
+      "Creación de formas 2D como círculos y polígonos.",
+      "Renderización 3D avanzada."
+    ]
+  },
+  {
+    "pregunta": "¿Qué diferencia clave existe entre los contenedores GridPane y TilePane en JavaFX?",
+    "respuesta": "TilePane organiza elementos en un flujo continuo, GridPane en una matriz.",
+    "opciones": [
+      "GridPane permite capas superpuestas, TilePane no.",
+      "TilePane organiza elementos en un flujo continuo, GridPane en una matriz.",
+      "TilePane maneja anclajes automáticamente, GridPane no."
+    ]
+  },
+  {
+    "pregunta": "¿Qué archivo utiliza JavaFX para definir la vista en un proyecto?",
+    "respuesta": "FXML.",
+    "opciones": [
+      "FXML.",
+      "main.xml.",
+      "config.xml."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es Vuforia?",
+    "respuesta": "Una plataforma para desarrollar realidad aumentada.",
+    "opciones": [
+      "Una herramienta de diseño gráfico.",
+      "Una plataforma para desarrollar realidad aumentada.",
+      "Un sistema operativo."
+    ]
+  },
+  {
+    "pregunta": "¿Qué hiperparámetro define la magnitud del ajuste realizado en cada iteración del entrenamiento?",
+    "respuesta": "Tasa de aprendizaje.",
+    "opciones": [
+      "Número de épocas.",
+      "Tasa de aprendizaje.",
+      "Tamaño del batch."
+    ]
+  },
+  {
+    "pregunta": "¿Qué hiperparámetro define el número de muestras procesadas antes de actualizar un modelo?",
+    "respuesta": "Tamaño del batch.",
+    "opciones": [
+      "Tamaño del batch.",
+      "Número de épocas.",
+      "Tasa de aprendizaje."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función tiene el proceso de entrenamiento en el aprendizaje automático?",
+    "respuesta": "Optimizar modelos para minimizar errores.",
+    "opciones": [
+      "Optimizar modelos para minimizar errores.",
+      "Generar datos para los usuarios.",
+      "Diseñar la interfaz gráfica de usuario."
+    ]
+  },
+  {
+    "pregunta": "¿Qué dispositivo puede rastrear movimientos del cuerpo completo en 3D?",
+    "respuesta": "Microsoft Kinect.",
+    "opciones": [
+      "ARCore.",
+      "OpenCV.",
+      "Microsoft Kinect."
+    ]
+  },
+  {
+    "pregunta": "¿Qué dispositivo permite rastrear movimientos de manos y dedos?",
+    "respuesta": "Leap Motion.",
+    "opciones": [
+      "Leap Motion.",
+      "Microsoft Word.",
+      "RealSense."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función tiene Google Cloud Speech-to-Text?",
+    "respuesta": "Convertir voz en texto.",
+    "opciones": [
+      "Crear gráficos 3D.",
+      "Convertir voz en texto.",
+      "Editar imágenes."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta es adecuada para el rastreo de movimientos corporales?",
+    "respuesta": "Microsoft Kinect.",
+    "opciones": [
+      "Microsoft Excel.",
+      "JavaFX.",
+      "Microsoft Kinect."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de interfaz combina elementos virtuales con el mundo real?",
+    "respuesta": "Interfaz de realidad aumentada.",
+    "opciones": [
+      "Interfaz por voz.",
+      "Interfaz gráfica de usuario.",
+      "Interfaz de realidad aumentada."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tecnología permite combinar elementos virtuales con el entorno real para crear experiencias inmersivas?",
+    "respuesta": "Realidad aumentada.",
+    "opciones": [
+      "Realidad aumentada.",
+      "Interfaz gestual.",
+      "Realidad virtual."
+    ]
+  },
+  {
+    "pregunta": "¿Qué término se utiliza para definir la facilidad de uso de una aplicación?",
+    "respuesta": "Usabilidad.",
+    "opciones": [
+      "Usabilidad.",
+      "Eficiencia.",
+      "Accesibilidad."
+    ]
+  },
+  {
+    "pregunta": "¿Qué técnica automatizada puede identificar problemas como bajo contraste o texto alternativo faltante?",
+    "respuesta": "Axe Accessibility Tool.",
+    "opciones": [
+      "NVDA.",
+      "Contrast Checker.",
+      "Axe Accessibility Tool."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta ayuda a medir la accesibilidad con un lector de pantalla?",
+    "respuesta": "NVDA.",
+    "opciones": [
+      "NVDA.",
+      "Axe.",
+      "WAVE."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica evalúa la capacidad de una interfaz para evitar errores y ayudar a corregirlos?",
+    "respuesta": "Tolerancia al error.",
+    "opciones": [
+      "Tolerancia al error.",
+      "Atractivo.",
+      "Eficiencia."
+    ]
+  },
+  {
+    "pregunta": "¿Qué norma ISO se enfoca en el diseño de interfaces centradas en el usuario?",
+    "respuesta": "ISO 13407.",
+    "opciones": [
+      "ISO 13407.",
+      "ISO 9241.",
+      "ISO 9126."
+    ]
+  },
+  {
+    "pregunta": "¿Qué significa el principio de operabilidad en accesibilidad?",
+    "respuesta": "Los elementos interactivos son accesibles para todos.",
+    "opciones": [
+      "El diseño es atractivo.",
+      "El contenido es comprensible.",
+      "Los elementos interactivos son accesibles para todos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué norma ISO se enfoca en la accesibilidad del software y su diseño para personas con discapacidades?",
+    "respuesta": "ISO 9241-171.",
+    "opciones": [
+      "ISO/IEC 29138.",
+      "ISO 9241-171.",
+      "ISO 30071-1."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta automatizada detecta problemas de accesibilidad en navegadores?",
+    "respuesta": "Axe Accessibility Tool.",
+    "opciones": [
+      "NVDA.",
+      "Axe Accessibility Tool.",
+      "WAVE."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es un principio básico de la accesibilidad?",
+    "respuesta": "Perceptible.",
+    "opciones": [
+      "Perceptible.",
+      "Interactivo.",
+      "Predictivo."
+    ]
+  },
+  {
+    "pregunta": "¿Qué técnica mide la usabilidad observando cómo un usuario completa tareas reales?",
+    "respuesta": "Test de usabilidad.",
+    "opciones": [
+      "Evaluación heurística.",
+      "Test de usabilidad.",
+      "Pruebas exploratorias."
+    ]
+  },
+  {
+    "pregunta": "¿Qué método en un controlador se asocia comúnmente a un evento de clic de botón?",
+    "respuesta": "handleButtonAction().",
+    "opciones": [
+      "processClick().",
+      "handleButtonAction().",
+      "onMouseClick()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja tiene el uso de la arquitectura MVC en el desarrollo de aplicaciones?",
+    "respuesta": "Separa la lógica, los datos y las vistas para un mejor mantenimiento.",
+    "opciones": [
+      "Elimina la necesidad de controladores adicionales.",
+      "Reduce el tamaño de los archivos ejecutables.",
+      "Separa la lógica, los datos y las vistas para un mejor mantenimiento."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es una propiedad indexada en un componente?",
+    "respuesta": "Una propiedad que almacena una colección de valores.",
+    "opciones": [
+      "Una propiedad que almacena booleanos.",
+      "Una propiedad que almacena una colección de valores.",
+      "Una propiedad con un único valor."
+    ]
+  },
+  {
+    "pregunta": "¿Qué clase en JavaFX permite mostrar una etiqueta de texto?",
+    "respuesta": "Label.",
+    "opciones": [
+      "Label.",
+      "TextField.",
+      "Button."
+    ]
+  },
+  {
+    "pregunta": "¿Qué clase se utiliza para crear un botón en JavaFX?",
+    "respuesta": "Button.",
+    "opciones": [
+      "TextField.",
+      "Button.",
+      "Label."
+    ]
+  },
+  {
+    "pregunta": "¿Qué propiedad en JavaFX controla si un componente está visible o no?",
+    "respuesta": "setVisible.",
+    "opciones": [
+      "setEnabled.",
+      "setVisible.",
+      "setStyle."
+    ]
+  },
+  {
+    "pregunta": "¿Qué atributo se utiliza para identificar un componente en tiempo de diseño?",
+    "respuesta": "fx:id.",
+    "opciones": [
+      "fx:ref.",
+      "fx:tag.",
+      "fx:id."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja principal tiene la reutilización de componentes en JavaFX?",
+    "respuesta": "Mejorar el mantenimiento del software.",
+    "opciones": [
+      "Aumentar la velocidad de la aplicación.",
+      "Mejorar el mantenimiento del software.",
+      "Reducir errores de compilación."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta se utiliza para realizar pruebas unitarias en JavaFX?",
+    "respuesta": "JUnit.",
+    "opciones": [
+      "TestFX.",
+      "TestNG.",
+      "JUnit."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es la principal ventaja del modelo MVC en JavaFX?",
+    "respuesta": "La separación de la lógica, la vista y el modelo.",
+    "opciones": [
+      "La integración nativa con Swing.",
+      "La compatibilidad con múltiples sistemas operativos.",
+      "La separación de la lógica, la vista y el modelo."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de componente se utiliza para crear una ventana en JavaFX?",
+    "respuesta": "Stage.",
+    "opciones": [
+      "Node.",
+      "Stage.",
+      "Scene."
+    ]
+  },
+  {
+    "pregunta": "¿Qué paquete de JavaFX contiene las clases para controles como botones y etiquetas?",
+    "respuesta": "javafx.scene.control.",
+    "opciones": [
+      "javafx.scene.layout.",
+      "javafx.base.",
+      "javafx.scene.control."
+    ]
+  },
+  {
+    "pregunta": "¿Qué elemento de JavaFX actúa como contenedor principal de una escena?",
+    "respuesta": "Stage.",
+    "opciones": [
+      "Pane.",
+      "Scene.",
+      "Stage."
+    ]
+  },
+  {
+    "pregunta": "¿Qué control de JavaFX permite mostrar un menú desplegable de opciones?",
+    "respuesta": "ComboBox.",
+    "opciones": [
+      "TextArea.",
+      "ComboBox.",
+      "CheckBox."
+    ]
+  },
+  {
+    "pregunta": "¿Qué anotación en JavaFX conecta un elemento de FXML con su controlador?",
+    "respuesta": "@FXML.",
+    "opciones": [
+      "@FXML.",
+      "@Override.",
+      "@Inject."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta visual es utilizada para editar archivos FXML?",
+    "respuesta": "Scene Builder.",
+    "opciones": [
+      "Eclipse.",
+      "IntelliJ IDEA.",
+      "Scene Builder."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es una herramienta popular para el aprendizaje automático?",
+    "respuesta": "TensorFlow.",
+    "opciones": [
+      "Photoshop.",
+      "NetBeans.",
+      "TensorFlow."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tecnología combina elementos virtuales con el mundo real?",
+    "respuesta": "Realidad Aumentada.",
+    "opciones": [
+      "Realidad Virtual.",
+      "Reconocimiento de Voz.",
+      "Realidad Aumentada."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta de código abierto es esencial para el análisis de imágenes en tiempo real?",
+    "respuesta": "OpenCV.",
+    "opciones": [
+      "TensorFlow.",
+      "ARKit.",
+      "OpenCV."
+    ]
+  },
+  {
+    "pregunta": "¿Qué sistema permite controlar dispositivos con comandos de voz y gestos?",
+    "respuesta": "Interfaz natural.",
+    "opciones": [
+      "Interfaz de línea de comandos.",
+      "Interfaz gráfica de usuario.",
+      "Interfaz natural."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de tecnología usa sensores para interpretar gestos?",
+    "respuesta": "Interfaz Gestual.",
+    "opciones": [
+      "Interfaz Gestual.",
+      "Interfaz por Menús.",
+      "Interfaz Gráfica."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de interfaz utiliza comandos de voz para interactuar?",
+    "respuesta": "Interfaz de Voz.",
+    "opciones": [
+      "Interfaz de Línea de Comandos.",
+      "Interfaz de Voz.",
+      "Interfaz de Realidad Virtual."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función principal ofrece Vosk en aplicaciones de reconocimiento de voz?",
+    "respuesta": "Reconocimiento de voz local sin conexión.",
+    "opciones": [
+      "Reconocimiento de voz local sin conexión.",
+      "Traducción en tiempo real.",
+      "Síntesis de voz natural."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta convierte texto en habla realista?",
+    "respuesta": "Amazon Polly.",
+    "opciones": [
+      "Leap Motion.",
+      "ARCore.",
+      "Amazon Polly."
+    ]
+  },
+  {
+    "pregunta": "¿Qué norma ISO está orientada a la gestión de accesibilidad en productos digitales?",
+    "respuesta": "ISO 30071-1.",
+    "opciones": [
+      "ISO 9241.",
+      "ISO 30071-1.",
+      "ISO 13407."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta permite realizar estudios de arquitectura de la información mediante pruebas de card sorting?",
+    "respuesta": "Optimal Workshop.",
+    "opciones": [
+      "Google Analytics.",
+      "Optimal Workshop.",
+      "Crazy Egg."
+    ]
+  },
+  {
+    "pregunta": "¿Qué propiedad clave define la facilidad de aprendizaje en una aplicación?",
+    "respuesta": "Efectividad.",
+    "opciones": [
+      "Efectividad.",
+      "Eficiencia.",
+      "Satisfacción."
+    ]
+  },
+  {
+    "pregunta": "¿Qué principio de accesibilidad asegura que los componentes interactivos sean usables con teclado?",
+    "respuesta": "Operable.",
+    "opciones": [
+      "Comprensible.",
+      "Perceptible.",
+      "Operable."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es un principio básico de diseño que enfatiza el uso de colores solo como complemento?",
+    "respuesta": "Principio del color como suplemento.",
+    "opciones": [
+      "Principio de consistencia inteligente.",
+      "Principio de economía del diseño.",
+      "Principio del color como suplemento."
+    ]
+  },
+  {
+    "pregunta": "¿Qué método se utiliza para medir la usabilidad con tareas reales realizadas por usuarios?",
+    "respuesta": "Test de usabilidad.",
+    "opciones": [
+      "Test exploratorio.",
+      "Test de usabilidad.",
+      "Evaluación heurística."
+    ]
+  },
+  {
+    "pregunta": "¿Qué atributo de usabilidad mide el tiempo necesario para completar una tarea tras no usar la aplicación durante un tiempo?",
+    "respuesta": "Facilidad de aprendizaje.",
+    "opciones": [
+      "Eficiencia.",
+      "Tolerancia al error.",
+      "Facilidad de aprendizaje."
+    ]
+  },
+  {
+    "pregunta": "¿Qué técnica mide la accesibilidad con usuarios reales?",
+    "respuesta": "Test de accesibilidad con usuarios.",
+    "opciones": [
+      "Test de usabilidad manual.",
+      "Test de accesibilidad con usuarios.",
+      "Evaluación heurística."
+    ]
+  }
+]
