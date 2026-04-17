@@ -1,1370 +1,1366 @@
 [
   {
-    "pregunta": "¿Qué tipo de diseño organiza nodos en filas y columnas?",
-    "respuesta": "GridPane.",
+    "pregunta": "¿Qué clase de JasperReports Library se utiliza para exportar un informe a PDF?",
+    "respuesta": "JasperExportManager.",
     "opciones": [
-      "GridPane.",
-      "FlowPane.",
-      "AnchorPane."
+      "JasperCompileManager.",
+      "JasperExportManager.",
+      "JasperFillManager."
     ]
   },
   {
-    "pregunta": "¿Qué herramienta permite la automatización de pruebas de interfaces gráficas en JavaFX?",
-    "respuesta": "TestFX.",
+    "pregunta": "¿Qué formato de archivo genera JasperSoft para almacenar el diseño de informes?",
+    "respuesta": "XML con extensión .jrxml.",
+    "opciones": [
+      "JSON con extensión .json.",
+      "XML con extensión .jrxml.",
+      "HTML con extensión .html."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta gráfica basada en Eclipse permite la generación de informes en tiempo de ejecución?",
+    "respuesta": "BIRT.",
+    "opciones": [
+      "BIRT.",
+      "Pentaho Designer.",
+      "JasperSoft Studio."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función tiene el pie de página en un informe JasperSoft?",
+    "respuesta": "Mostrar totales de página.",
+    "opciones": [
+      "Agregar encabezados.",
+      "Mostrar totales de página.",
+      "Insertar gráficos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato de salida en JasperSoft es más adecuado para edición posterior?",
+    "respuesta": "Excel.",
+    "opciones": [
+      "PDF.",
+      "Excel.",
+      "HTML."
+    ]
+  },
+  {
+    "pregunta": "¿Qué elemento no es esencial al crear un tutorial multimedia?",
+    "respuesta": "Una conexión a Internet estable.",
+    "opciones": [
+      "Una conexión a Internet estable.",
+      "Un software de grabación de pantalla.",
+      "Un micrófono para capturar audio."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica distingue un sistema de ayuda sensible al contexto?",
+    "respuesta": "La ayuda varía según el objeto seleccionado en la interfaz.",
+    "opciones": [
+      "Es accesible solo desde un menú principal.",
+      "La ayuda se genera automáticamente desde el código fuente.",
+      "La ayuda varía según el objeto seleccionado en la interfaz."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica hace a Visual Code útil en la creación de documentación interactiva?",
+    "respuesta": "Proporciona un entorno ligero para desarrollo HTML.",
+    "opciones": [
+      "Proporciona un entorno ligero para desarrollo HTML.",
+      "Permite edición en tiempo real de videos.",
+      "Incluye plantillas predefinidas para diagramas UML."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente debe considerarse al planificar videos formativos?",
+    "respuesta": "La calidad del sonido capturado por el micrófono.",
+    "opciones": [
+      "La calidad del sonido capturado por el micrófono.",
+      "La resolución de pantalla del usuario final.",
+      "La compatibilidad con sistemas operativos antiguos."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es la diferencia principal entre un índice y una tabla de contenidos?",
+    "respuesta": "El índice lista palabras clave, mientras que la tabla refleja la estructura del documento.",
+    "opciones": [
+      "El índice incluye números de página y la tabla no.",
+      "El índice lista palabras clave, mientras que la tabla refleja la estructura del documento.",
+      "La tabla de contenidos está al final, mientras que el índice está al inicio."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es necesario para implementar ayuda sensible al contexto en JavaFX?",
+    "respuesta": "Asignar IDs de mapa a los elementos GUI.",
+    "opciones": [
+      "Crear manuales en formato PDF.",
+      "Asignar IDs de mapa a los elementos GUI.",
+      "Implementar diagramas UML de comportamiento."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta genera ficheros de ayuda en formato HTML compilado?",
+    "respuesta": "Microsoft HTML Help Workshop.",
+    "opciones": [
+      "UML Designer.",
+      "Microsoft HTML Help Workshop.",
+      "DocBook."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato de ayuda permite edición con editores de código fuente?",
+    "respuesta": "XML.",
+    "opciones": [
+      "CHM.",
+      "XML.",
+      "PDF."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato de ayuda utiliza el sistema operativo Linux para su documentación?",
+    "respuesta": "Man pages.",
+    "opciones": [
+      "PDF.",
+      "Man pages.",
+      "HTML."
+    ]
+  },
+  {
+    "pregunta": "¿Qué apartado no debe incluirse en un manual técnico?",
+    "respuesta": "Glosario para usuarios finales.",
+    "opciones": [
+      "Glosario para usuarios finales.",
+      "Pruebas realizadas al proyecto.",
+      "Programa fuente del software."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja tiene incluir el JRE en el mismo directorio que el ejecutable?",
+    "respuesta": "Evita problemas de compatibilidad con la versión instalada en el sistema.",
+    "opciones": [
+      "Evita problemas de compatibilidad con la versión instalada en el sistema.",
+      "Permite que el instalador sea multiplataforma.",
+      "Mejora la velocidad de ejecución de la aplicación."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja ofrece la distribución de software mediante servidores web?",
+    "respuesta": "Permite a los usuarios descargar aplicaciones de manera centralizada y segura.",
+    "opciones": [
+      "Permite a los usuarios descargar aplicaciones de manera centralizada y segura.",
+      "Es exclusivamente compatible con aplicaciones móviles.",
+      "Evita la necesidad de un instalador en el sistema operativo destino."
+    ]
+  },
+  {
+    "pregunta": "¿Qué parámetro se utiliza en Inno Setup para activar una instalación silenciosa?",
+    "respuesta": "SilentInstall=yes.",
+    "opciones": [
+      "InstallSilent=yes.",
+      "NoUserInput=true.",
+      "SilentInstall=yes."
+    ]
+  },
+  {
+    "pregunta": "¿Qué paso es necesario para distribuir un instalador mediante XAMPP?",
+    "respuesta": "Colocar el instalador en la carpeta htdocs del servidor.",
+    "opciones": [
+      "Configurar un script en Inno Setup.",
+      "Colocar el instalador en la carpeta htdocs del servidor.",
+      "Crear un repositorio de aplicaciones específico."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica hace a los repositorios más seguros para la distribución de software?",
+    "respuesta": "Verifican y gestionan las actualizaciones de las aplicaciones.",
+    "opciones": [
+      "No requieren conexión a internet para funcionar.",
+      "Garantizan la compatibilidad con todos los sistemas operativos.",
+      "Verifican y gestionan las actualizaciones de las aplicaciones."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función cumple un desinstalador generado automáticamente en Windows?",
+    "respuesta": "Facilitar la desinstalación completa de la aplicación.",
+    "opciones": [
+      "Eliminar registros del sistema innecesarios.",
+      "Facilitar la desinstalación completa de la aplicación.",
+      "Reinstalar el software automáticamente."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta se utiliza para generar archivos JAR en Java?",
+    "respuesta": "Eclipse.",
+    "opciones": [
+      "Launch4j.",
+      "Visual Studio.",
+      "Eclipse."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente permite ejecutar aplicaciones Java en cualquier sistema",
+    "respuesta": "JAR.",
+    "opciones": [
+      "operativo?",
+      "RPM.",
+      "MSI.",
+      "JAR."
+    ]
+  },
+  {
+    "pregunta": "¿Qué se utiliza para distribuir software desde un servidor web?",
+    "respuesta": "Repositorios o tiendas de aplicaciones.",
+    "opciones": [
+      "Modelos cliente-servidor exclusivamente.",
+      "Archivos PDF descargables.",
+      "Repositorios o tiendas de aplicaciones."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permite la configuración de Inno Setup?",
+    "respuesta": "Crear paquetes autoinstalables personalizables.",
+    "opciones": [
+      "Diseñar interfaces gráficas complejas.",
+      "Crear paquetes autoinstalables personalizables.",
+      "Generar certificados digitales automáticamente."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta es más adecuada para gestionar errores en un proyecto de software?",
+    "respuesta": "Bugzilla.",
+    "opciones": [
+      "NUnit.",
+      "Apache JMeter.",
+      "Bugzilla."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta permite realizar pruebas de rendimiento y carga en aplicaciones web?",
+    "respuesta": "Apache JMeter.",
     "opciones": [
       "JUnit.",
-      "TestFX.",
-      "Selenium."
+      "Apache JMeter.",
+      "Bugzilla."
     ]
   },
   {
-    "pregunta": "¿Qué significa el término padding en un contenedor VBox?",
-    "respuesta": "Espaciado interno del contenedor.",
+    "pregunta": "¿Qué característica tiene SonarQube en el análisis de código?",
+    "respuesta": "Realiza análisis de calidad y seguridad del código.",
     "opciones": [
-      "Espaciado externo entre componentes.",
-      "Espaciado interno del contenedor.",
-      "Tamaño del componente."
+      "Detecta errores de sintaxis exclusivamente.",
+      "Automatiza pruebas unitarias en entornos Java.",
+      "Realiza análisis de calidad y seguridad del código."
     ]
   },
   {
-    "pregunta": "¿Cuál es el formato estándar para definir interfaces gráficas en JavaFX?",
-    "respuesta": "FXML.",
+    "pregunta": "¿Qué función cumple XUnit en el proceso de pruebas?",
+    "respuesta": "Facilita pruebas unitarias para múltiples lenguajes de programación.",
     "opciones": [
-      "HTML.",
-      "FXML.",
-      "XML."
+      "Facilita pruebas unitarias para múltiples lenguajes de programación.",
+      "Automatiza pruebas de carga y estrés.",
+      "Permite el rastreo de errores en tiempo real."
     ]
   },
   {
-    "pregunta": "¿Cuál es el formato estándar para definir interfaces gráficas en OpenJFX?",
-    "respuesta": "FXML.",
+    "pregunta": "¿Qué prueba asegura que los cambios en el software no afectan funcionalidades existentes?",
+    "respuesta": "Pruebas de regresión.",
     "opciones": [
-      "JSON.",
-      "HTML.",
-      "FXML."
-    ]
-  },
-  {
-    "pregunta": "¿Qué técnica de prueba permite verificar la interacción entre diferentes componentes de JavaFX?",
-    "respuesta": "Pruebas de integración.",
-    "opciones": [
-      "Pruebas de rendimiento.",
-      "Pruebas unitarias.",
+      "Pruebas de regresión.",
+      "Pruebas de aceptación.",
       "Pruebas de integración."
     ]
   },
   {
-    "pregunta": "¿Qué método se utiliza para establecer el texto de una etiqueta en JavaFX?",
-    "respuesta": "setText().",
+    "pregunta": "¿Qué permite la configuración del plugin sonar-maven-plugin en Maven?",
+    "respuesta": "Integrar análisis de calidad del código con SonarQube.",
     "opciones": [
-      "setLabel().",
-      "setString().",
-      "setText()."
+      "Generar informes de rendimiento para aplicaciones web.",
+      "Automatizar las pruebas unitarias del software.",
+      "Integrar análisis de calidad del código con SonarQube."
     ]
   },
   {
-    "pregunta": "¿Qué formato utilizan los archivos de diseño en Scene Builder?",
-    "respuesta": "FXML.",
+    "pregunta": "¿Qué porcentaje del esfuerzo del proyecto se dedica generalmente a las pruebas?",
+    "respuesta": "30-40%.",
     "opciones": [
-      "XML.",
-      "HTML.",
-      "FXML."
+      "10-20%.",
+      "30-40%.",
+      "50-60%."
     ]
   },
   {
-    "pregunta": "¿Qué permite el método setVisible en un componente?",
-    "respuesta": "Mostrar u ocultar un componente.",
+    "pregunta": "¿Cuál es el objetivo principal de las pruebas de software?",
+    "respuesta": "Garantizar la calidad del producto final.",
     "opciones": [
-      "Cambiar el tamaño del componente.",
-      "Definir si un componente es interactivo.",
-      "Mostrar u ocultar un componente."
+      "Reducir el tiempo de desarrollo.",
+      "Garantizar la calidad del producto final.",
+      "Aumentar el tamaño del equipo de desarrollo."
     ]
   },
   {
-    "pregunta": "¿Qué propiedad de un VBox afecta el tamaño de los componentes internos y hace que se reduzca en la cantidad introducida.?",
-    "respuesta": "Padding.",
+    "pregunta": "¿Qué ventaja ofrece SonarQube en el análisis de software?",
+    "respuesta": "Analiza código duplicado, calidad y vulnerabilidades de seguridad.",
     "opciones": [
-      "Padding.",
-      "Alignment.",
-      "Spacing."
+      "Analiza código duplicado, calidad y vulnerabilidades de seguridad.",
+      "Automatiza pruebas de regresión exclusivamente en entornos Java.",
+      "Permite evaluar únicamente errores de sintaxis."
     ]
   },
   {
-    "pregunta": "¿Qué característica permite la reutilización de componentes en JavaFX?",
-    "respuesta": "La encapsulación.",
+    "pregunta": "¿Qué tipo de prueba evalúa cómo se comporta un sistema más allá de sus límites normales?",
+    "respuesta": "Prueba de estrés.",
     "opciones": [
-      "La herencia múltiple.",
-      "La encapsulación.",
-      "La programación funcional."
+      "Prueba de aceptación.",
+      "Prueba de estrés.",
+      "Prueba de carga."
     ]
   },
   {
-    "pregunta": "¿Qué sucede si se define un controlador en FXML pero no se asocia con el archivo?",
-    "respuesta": "El archivo FXML se carga, pero los eventos no funcionan.",
+    "pregunta": "¿Qué componente se utiliza para mostrar un informe en una aplicación Swing?",
+    "respuesta": "JRViewer.",
     "opciones": [
-      "El archivo FXML se ejecuta parcialmente con errores de diseño.",
-      "El programa lanza una excepción al ejecutar la aplicación.",
-      "El archivo FXML se carga, pero los eventos no funcionan."
+      "JRViewer.",
+      "JasperView.",
+      "SwingReportViewer."
     ]
   },
   {
-    "pregunta": "¿Qué componente de JavaFX se utiliza para agrupar nodos?",
-    "respuesta": "Group.",
-    "opciones": [
-      "Group.",
-      "Scene.",
-      "Stage."
-    ]
-  },
-  {
-    "pregunta": "¿Qué clase define la raíz de todos los nodos en una escena de JavaFX?",
-    "respuesta": "Node.",
-    "opciones": [
-      "Scene.",
-      "Group.",
-      "Node."
-    ]
-  },
-  {
-    "pregunta": "¿Qué método de la clase Application se debe implementar obligatoriamente?",
-    "respuesta": "start().",
-    "opciones": [
-      "init().",
-      "start().",
-      "main()."
-    ]
-  },
-  {
-    "pregunta": "¿Qué permite la anotación @FXML en un archivo FXML?",
-    "respuesta": "Asociar elementos FXML con sus controladores.",
-    "opciones": [
-      "Vincular métodos privados a controladores.",
-      "Añadir eventos directamente desde el editor.",
-      "Asociar elementos FXML con sus controladores."
-    ]
-  },
-  {
-    "pregunta": "¿Qué propiedad de un botón se usa para asociar un evento de clic?",
-    "respuesta": "onAction.",
-    "opciones": [
-      "onClick.",
-      "onMousePressed.",
-      "onAction."
-    ]
-  },
-  {
-    "pregunta": "¿Qué método es obligatorio implementar al extender la clase Application en JavaFX?",
-    "respuesta": "start().",
-    "opciones": [
-      "main().",
-      "run().",
-      "start()."
-    ]
-  },
-  {
-    "pregunta": "¿Qué componente de JavaFX es ideal para introducir múltiples líneas de texto?",
-    "respuesta": "TextArea.",
-    "opciones": [
-      "TextArea.",
-      "TextField.",
-      "Label."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tecnología permite usar CSS para estilizar aplicaciones JavaFX?",
-    "respuesta": "CSS estándar.",
-    "opciones": [
-      "Swing.",
-      "OpenCSS.",
-      "CSS estándar."
-    ]
-  },
-  {
-    "pregunta": "¿Qué SDK es adecuado para desarrollar aplicaciones de realidad aumentada en dispositivos iOS?",
-    "respuesta": "ARKit.",
-    "opciones": [
-      "ARKit.",
-      "RealSense.",
-      "TensorFlow."
-    ]
-  },
-  {
-    "pregunta": "¿Qué es un modelo preentrenado en el aprendizaje automático?",
-    "respuesta": "Un modelo ya entrenado y listo para ser ajustado en tareas específicas.",
-    "opciones": [
-      "Un modelo que genera datos en tiempo real.",
-      "Un modelo que nunca ha sido entrenado.",
-      "Un modelo ya entrenado y listo para ser ajustado en tareas específicas."
-    ]
-  },
-  {
-    "pregunta": "¿Qué modelo de aprendizaje automático se usa para convertir voz en texto?",
-    "respuesta": "Redes neuronales recurrentes con atención.",
-    "opciones": [
-      "Máquinas de soporte vectorial.",
-      "Redes neuronales recurrentes con atención.",
-      "Modelos de regresión lineal."
-    ]
-  },
-  {
-    "pregunta": "¿Qué característica distingue a WaveNet en síntesis de voz?",
-    "respuesta": "Genera ondas de sonido directamente utilizando redes neuronales profundas.",
-    "opciones": [
-      "Se basa en algoritmos estadísticos simples.",
-      "Usa modelos tradicionales de concatenación para generar voz.",
-      "Genera ondas de sonido directamente utilizando redes neuronales profundas."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tecnología permite al usuario interactuar mediante gestos?",
-    "respuesta": "Interfaz gestual.",
-    "opciones": [
-      "Interfaz de voz.",
-      "Interfaz gestual.",
-      "Interfaz de menús."
-    ]
-  },
-  {
-    "pregunta": "¿Qué característica principal distingue la realidad virtual de la aumentada?",
-    "respuesta": "La realidad virtual crea entornos digitales completamente separados del mundo real.",
-    "opciones": [
-      "La realidad virtual crea entornos digitales completamente separados del mundo real.",
-      "La realidad virtual no permite la interacción del usuario.",
-      "La realidad virtual no utiliza hardware especializado."
-    ]
-  },
-  {
-    "pregunta": "¿Qué es ARKit?",
-    "respuesta": "Una plataforma para crear aplicaciones de realidad aumentada en dispositivos iOS.",
-    "opciones": [
-      "Un editor de texto avanzado.",
-      "Un lenguaje de programación.",
-      "Una plataforma para crear aplicaciones de realidad aumentada en dispositivos iOS."
-    ]
-  },
-  {
-    "pregunta": "¿Qué define el término 'tasa de aprendizaje' en el entrenamiento de modelos?",
-    "respuesta": "La magnitud del ajuste en cada iteración del modelo.",
-    "opciones": [
-      "La magnitud del ajuste en cada iteración del modelo.",
-      "La cantidad de datos requeridos para entrenar un modelo.",
-      "El número de capas en una red neuronal."
-    ]
-  },
-  {
-    "pregunta": "¿Qué permite el aprendizaje automático?",
-    "respuesta": "Aprender y tomar decisiones sin estar explícitamente programado.",
-    "opciones": [
-      "Convertir texto en voz.",
-      "Crear gráficos avanzados en tiempo real.",
-      "Aprender y tomar decisiones sin estar explícitamente programado."
-    ]
-  },
-  {
-    "pregunta": "¿Qué dispositivo fue pionero en la detección de movimientos corporales y comandos de voz en tiempo real?",
-    "respuesta": "Microsoft Kinect.",
-    "opciones": [
-      "Microsoft Kinect.",
-      "Leap Motion.",
-      "Intel RealSense."
-    ]
-  },
-  {
-    "pregunta": "¿Qué norma ISO se centra en la usabilidad en la interacción humano-computadora?",
-    "respuesta": "ISO 9241.",
-    "opciones": [
-      "ISO 13407.",
-      "ISO 9126.",
-      "ISO 9241."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta permite analizar la usabilidad mediante mapas de calor?",
-    "respuesta": "Crazy Egg.",
-    "opciones": [
-      "Optimal Workshop.",
-      "Maze.",
-      "Crazy Egg."
-    ]
-  },
-  {
-    "pregunta": "¿Qué característica mejora la satisfacción del usuario en una aplicación?",
-    "respuesta": "Tolerancia al error.",
-    "opciones": [
-      "Baja eficiencia.",
-      "Tolerancia al error.",
-      "Complejidad."
-    ]
-  },
-  {
-    "pregunta": "¿Qué norma ISO está relacionada con la calidad del software en términos de usabilidad?",
-    "respuesta": "ISO 9241.",
-    "opciones": [
-      "ISO 13407.",
-      "ISO 9241.",
-      "ISO 9001."
-    ]
-  },
-  {
-    "pregunta": "¿Qué estándar establece requisitos ergonómicos para mejorar la usabilidad?",
-    "respuesta": "ISO 9241.",
-    "opciones": [
-      "ISO 30071-1.",
-      "ISO 9241.",
-      "ISO 29138."
-    ]
-  },
-  {
-    "pregunta": "¿Qué elemento organizativo en el diseño de interfaces proporciona la ruta de navegación?",
-    "respuesta": "Migas de pan.",
-    "opciones": [
-      "Pie.",
-      "Migas de pan.",
-      "Cabecera."
-    ]
-  },
-  {
-    "pregunta": "¿Qué estándar establece el marco para la gestión de accesibilidad en productos digitales?",
-    "respuesta": "ISO 30071-1.",
-    "opciones": [
-      "ISO 30071-1.",
-      "ISO 13407.",
-      "ISO 9126."
-    ]
-  },
-  {
-    "pregunta": "¿Qué principio de diseño gráfico recomienda agrupar controles similares?",
-    "respuesta": "Agrupamiento.",
-    "opciones": [
-      "Consistencia inteligente.",
-      "Agrupamiento.",
-      "Economía del diseño."
-    ]
-  },
-  {
-    "pregunta": "¿Qué característica asegura que una interfaz sea agradable de usar?",
-    "respuesta": "Satisfacción.",
-    "opciones": [
-      "Facilidad de aprendizaje.",
-      "Eficiencia.",
-      "Satisfacción."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta proporciona mapas de calor para evaluar el comportamiento del usuario?",
-    "respuesta": "Hotjar.",
-    "opciones": [
-      "NVDA.",
-      "Hotjar.",
-      "Google Analytics."
-    ]
-  },
-  {
-    "pregunta": "¿Qué paquete de JavaFX define la base del API de JavaFX?",
-    "respuesta": "javafx.scene.control.",
-    "opciones": [
-      "javafx.base.",
-      "javafx.graphics.",
-      "javafx.scene.control."
-    ]
-  },
-  {
-    "pregunta": "¿Qué permite la arquitectura MVC en el desarrollo de software?",
-    "respuesta": "Dividir la aplicación en módulos lógicos.",
-    "opciones": [
-      "Reducir el tamaño del código.",
-      "Mejorar la velocidad de compilación.",
-      "Dividir la aplicación en módulos lógicos."
-    ]
-  },
-  {
-    "pregunta": "¿Qué permite la etiqueta <fx:include> en un archivo FXML?",
-    "respuesta": "Reutilizar componentes de otros archivos FXML.",
-    "opciones": [
-      "Definir eventos globales.",
-      "Reutilizar componentes de otros archivos FXML.",
-      "Aplicar estilos CSS a componentes."
-    ]
-  },
-  {
-    "pregunta": "¿Qué propiedad de un VBox define el espacio interno entre sus elementos?",
-    "respuesta": "Spacing.",
-    "opciones": [
-      "Alignment.",
-      "Padding.",
-      "Spacing."
-    ]
-  },
-  {
-    "pregunta": "¿Qué permite la propiedad setOnAction en JavaFX?",
-    "respuesta": "Asociar un evento a un componente.",
-    "opciones": [
-      "Definir el texto de un componente.",
-      "Asociar un evento a un componente.",
-      "Cambiar el color del componente."
-    ]
-  },
-  {
-    "pregunta": "¿Qué método se utiliza para deshabilitar un componente en JavaFX?",
-    "respuesta": "setDisable(true).",
-    "opciones": [
-      "setDisable(true).",
-      "setInactive(true).",
-      "setEnable(false)."
-    ]
-  },
-  {
-    "pregunta": "¿Historicamente, qué herramienta se utiliza para diseñar interfaces con Swing y AWT?",
-    "respuesta": "WindowBuilder.",
-    "opciones": [
-      "Scene Builder.",
-      "WindowBuilder.",
-      "NetBeans."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de contenedor organiza los elementos en filas y columnas en JavaFX?",
-    "respuesta": "GridPane.",
-    "opciones": [
-      "GridPane.",
-      "VBox.",
-      "HBox."
-    ]
-  },
-  {
-    "pregunta": "¿Qué propiedad en JavaFX permite aplicar estilos CSS en línea a un componente?",
-    "respuesta": "setStyle().",
-    "opciones": [
-      "setCSS().",
-      "setStyle().",
-      "setFormat()."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta en JavaFX ayuda a prevenir errores en el diseño de la interfaz?",
-    "respuesta": "Scene Builder.",
-    "opciones": [
-      "Swing.",
-      "Scene Builder.",
-      "NetBeans."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es la extensión de los archivos de diseño en Scene Builder?",
-    "respuesta": ".fxml.",
-    "opciones": [
-      ".html.",
-      ".css.",
-      ".fxml."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es la clase principal para crear una aplicación JavaFX?",
-    "respuesta": "Application.",
-    "opciones": [
-      "Main.",
-      "Stage.",
-      "Application."
-    ]
-  },
-  {
-    "pregunta": "¿Qué característica distingue a los nodos hoja de otros nodos en JavaFX?",
-    "respuesta": "No pueden tener nodos hijos.",
-    "opciones": [
-      "Pueden ser contenedores.",
-      "No pueden tener nodos hijos.",
-      "Solo pueden contener texto."
-    ]
-  },
-  {
-    "pregunta": "¿Qué paradigma de programación organiza el código en objetos con atributos y comportamientos?",
-    "respuesta": "Orientado a objetos.",
-    "opciones": [
-      "Orientado a objetos.",
-      "Funcional.",
-      "Declarativo."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta de JavaFX permite la vinculación de datos a controles?",
-    "respuesta": "Property Binding.",
-    "opciones": [
-      "DataBinding.",
-      "ObservableList.",
-      "Property Binding."
-    ]
-  },
-  {
-    "pregunta": "¿Qué propiedad en un control TextField permite recuperar su contenido?",
-    "respuesta": "getText().",
-    "opciones": [
-      "getText().",
-      "getValue().",
-      "getContent()."
-    ]
-  },
-  {
-    "pregunta": "¿Qué significa JavaFX en el contexto de desarrollo de interfaces?",
-    "respuesta": "Un framework para desarrollo de interfaces gráficas.",
-    "opciones": [
-      "Un lenguaje de programación.",
-      "Un framework para desarrollo de interfaces gráficas.",
-      "Un compilador de código fuente."
-    ]
-  },
-  {
-    "pregunta": "¿Qué estructura utiliza JavaFX para organizar nodos en una interfaz?",
-    "respuesta": "Árbol.",
-    "opciones": [
-      "Matriz.",
-      "Lista.",
-      "Árbol."
-    ]
-  },
-  {
-    "pregunta": "¿Qué archivo en un proyecto JavaFX define las dependencias del módulo?",
-    "respuesta": "module-info.java.",
-    "opciones": [
-      "dependencies.json.",
-      "module-info.java.",
-      "config.properties."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta es utilizada para diseñar de forma visual las vistas en JavaFX?",
-    "respuesta": "Scene Builder.",
-    "opciones": [
-      "IntelliJ IDEA.",
-      "NetBeans.",
-      "Scene Builder."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta de reconocimiento de voz convierte habla en texto?",
-    "respuesta": "Google Cloud Speech-to-Text.",
-    "opciones": [
-      "Google Cloud Speech-to-Text.",
-      "ARKit.",
-      "Vuforia."
-    ]
-  },
-  {
-    "pregunta": "¿Qué función tiene Vuforia?",
-    "respuesta": "Reconocer objetos y realizar seguimiento de imágenes.",
-    "opciones": [
-      "Generar gráficos en tiempo real.",
-      "Reconocer objetos y realizar seguimiento de imágenes.",
-      "Convertir voz en texto."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta es útil para desarrollar sistemas de detección de movimiento con cámaras?",
-    "respuesta": "OpenCV.",
-    "opciones": [
-      "TensorFlow.",
-      "OpenCV.",
-      "Google Cloud Speech-to-Text."
-    ]
-  },
-  {
-    "pregunta": "¿Qué dispositivo utiliza cámaras y sensores para capturar movimiento en 3D?",
-    "respuesta": "Microsoft Kinect.",
-    "opciones": [
-      "Leap Motion.",
-      "Microsoft Kinect.",
-      "ARKit."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta es útil para redes neuronales profundas?",
-    "respuesta": "TensorFlow.",
+    "pregunta": "¿Qué formato no editable se utiliza para exportar informes desde JasperSoft?",
+    "respuesta": "PDF.",
     "opciones": [
       "Excel.",
-      "TensorFlow.",
-      "Microsoft Word."
+      "CSV.",
+      "PDF."
     ]
   },
   {
-    "pregunta": "¿Qué biblioteca facilita la integración de funcionalidades de visión por computadora en Java?",
-    "respuesta": "JavaCV.",
+    "pregunta": "¿Qué clase de JasperReports Library se usa para rellenar datos en un informe?",
+    "respuesta": "JasperFillManager.",
     "opciones": [
-      "JavaCV.",
-      "TensorFlow.",
-      "JavaFX."
+      "JasperCompileManager.",
+      "JasperExportManager.",
+      "JasperFillManager."
     ]
   },
   {
-    "pregunta": "¿Qué dispositivo es ideal para el reconocimiento facial avanzado?",
-    "respuesta": "RealSense.",
+    "pregunta": "¿Qué componente de JasperSoft permite añadir gráficos al informe?",
+    "respuesta": "Chart.",
     "opciones": [
-      "Microsoft Kinect.",
-      "Leap Motion.",
-      "RealSense."
+      "Diagram.",
+      "Chart.",
+      "Graph."
     ]
   },
   {
-    "pregunta": "¿Qué tipo de red neuronal es comúnmente usada para procesamiento de lenguaje natural?",
-    "respuesta": "Redes neuronales recurrentes (RNN).",
+    "pregunta": "¿Qué método en JasperReports se utiliza para compilar un informe?",
+    "respuesta": "compileReport().",
     "opciones": [
-      "Redes neuronales convolucionales (CNN).",
-      "Redes neuronales recurrentes (RNN).",
-      "Redes neuronales generativas adversarias (GAN)."
+      "compileReport().",
+      "exportReport().",
+      "fillReport()."
     ]
   },
   {
-    "pregunta": "¿Qué es ARCore?",
-    "respuesta": "Un framework para la realidad aumentada en Android.",
+    "pregunta": "¿Qué componente de JasperSoft permite añadir encabezados en un informe?",
+    "respuesta": "Static Text.",
     "opciones": [
-      "Un sistema operativo.",
-      "Un lenguaje de programación.",
-      "Un framework para la realidad aumentada en Android."
+      "Group Header.",
+      "Page Header.",
+      "Static Text."
     ]
   },
   {
-    "pregunta": "¿Qué es el aprendizaje automático?",
-    "respuesta": "Un campo de la inteligencia artificial que permite a las máquinas aprender de datos.",
+    "pregunta": "¿Qué comando de JasperSoft Studio permite probar la conexión a una base de datos?",
+    "respuesta": "Test Connection.",
     "opciones": [
-      "Un campo de la inteligencia artificial que permite a las máquinas aprender de datos.",
-      "Una técnica de compresión de datos.",
-      "Un método para procesar gráficos en tiempo real."
+
+      "Check Connection.",
+      "Verify Connection.",
+      "Test Connection."
     ]
   },
   {
-    "pregunta": "¿Qué pauta asegura que las aplicaciones sean comprensibles para los usuarios?",
-    "respuesta": "Lenguaje claro y diseño lógico.",
+    "pregunta": "¿Qué formato de archivo utiliza JasperSoft para definir la estructura de un informe?",
+    "respuesta": ".jrxml.",
     "opciones": [
-      "Alternativas textuales.",
-      "Lenguaje claro y diseño lógico.",
-      "Uso de contrastes adecuados."
+      ".json.",
+      ".xml.",
+      ".jrxml."
     ]
   },
   {
-    "pregunta": "¿Qué representa la sigla UX en el diseño de interfaces?",
-    "respuesta": "User Experience.",
+    "pregunta": "¿Cuál es la función principal de OBS Studio en la creación de documentación?",
+    "respuesta": "Capturar y editar videos para simulaciones.",
     "opciones": [
-      "Universal Exchange.",
-      "User Experience.",
-      "Usability Extension."
+      "Gestionar bases de datos documentales.",
+      "Capturar y editar videos para simulaciones.",
+      "Diseñar interfaces gráficas interactivas."
     ]
   },
   {
-    "pregunta": "¿Qué concepto se centra en cómo el diseño organiza la información en pantalla?",
-    "respuesta": "Layout.",
+    "pregunta": "¿Qué herramienta se usa comúnmente para gestionar una intranet de documentos?",
+    "respuesta": "LAMP sobre un servidor Ubuntu.",
     "opciones": [
-      "Mockups.",
-      "Layout.",
-      "Wireframes."
+      "Microsoft SQL Server.",
+      "Visual Studio Code.",
+      "LAMP sobre un servidor Ubuntu."
     ]
   },
   {
-    "pregunta": "¿Qué significa el término robustez en accesibilidad?",
-    "respuesta": "Compatibilidad con tecnologías de asistencia.",
+    "pregunta": "¿Qué formato de ayuda es común en sistemas Linux?",
+    "respuesta": "Man pages.",
     "opciones": [
-      "Compatibilidad con tecnologías de asistencia.",
-      "Diseño consistente y claro.",
-      "Interfaz atractiva y eficiente."
+      "PDF.",
+      "CHM.",
+      "Man pages."
     ]
   },
   {
-    "pregunta": "¿Qué define el término User Experience (UX)?",
-    "respuesta": "La experiencia del usuario tras usar un producto.",
+    "pregunta": "¿Qué beneficio ofrece la ayuda sensible al contexto?",
+    "respuesta": "Muestra información relevante según el lugar donde se encuentra el usuario.",
     "opciones": [
-      "La experiencia del usuario tras usar un producto.",
-      "La interacción previa del cliente con una marca.",
-      "El análisis del comportamiento del usuario en redes sociales."
+      "Permite instalar aplicaciones automáticamente.",
+      "Muestra información relevante según el lugar donde se encuentra el usuario.",
+      "Es un sistema de seguridad para aplicaciones."
     ]
   },
   {
-    "pregunta": "¿Qué principio de accesibilidad se enfoca en que la información sea perceptible?",
-    "respuesta": "Perceptible.",
+    "pregunta": "¿Qué herramienta de captura permite editar en tiempo real las imágenes capturadas?",
+    "respuesta": "LightShot.",
     "opciones": [
-      "Comprensible.",
-      "Perceptible.",
-      "Operable."
+      "LightShot.",
+      "OBS Studio.",
+      "Snipping Tool."
     ]
   },
   {
-    "pregunta": "¿Qué herramienta de accesibilidad verifica el contraste entre texto y fondo?",
-    "respuesta": "Contrast Checker.",
+    "pregunta": "¿Qué herramienta multimedia es esencial para generar tutoriales interactivos?",
+    "respuesta": "Software de edición de videos.",
     "opciones": [
-      "Contrast Checker.",
-      "NVDA.",
-      "Axe Accessibility Tool."
+      "Software de edición de videos.",
+      "Un editor de texto enriquecido.",
+      "Un IDE de desarrollo de software."
     ]
   },
   {
-    "pregunta": "¿Qué herramienta permite pruebas de usabilidad remota con prototipos interactivos?",
-    "respuesta": "Maze.",
+    "pregunta": "¿Qué método de distribución permite instalar aplicaciones directamente en dispositivos específicos?",
+    "respuesta": "Distribución Ad-Hoc.",
     "opciones": [
-      "Justinmind.",
-      "Hotjar.",
-      "Maze."
+      "Repositorios.",
+      "Distribución Ad-Hoc.",
+      "Sitios Web."
     ]
   },
   {
-    "pregunta": "¿Qué herramienta ofrece grabaciones de sesiones de usuarios para evaluar usabilidad?",
-    "respuesta": "Hotjar.",
+    "pregunta": "¿Qué herramienta de Windows se utiliza para firmar digitalmente los instaladores?",
+    "respuesta": "signtool.",
     "opciones": [
-      "Crazy Egg.",
-      "Optimal Workshop.",
-      "Hotjar."
+      "signtool.",
+      "Inno Setup.",
+      "XAMPP."
     ]
   },
   {
-    "pregunta": "¿Qué tipo de pruebas evalúan una aplicación con usuarios con discapacidades?",
-    "respuesta": "Test de accesibilidad con usuarios.",
+    "pregunta": "¿Qué se incluye en la fase de análisis del desarrollo de software?",
+    "respuesta": "La definición de requisitos del proyecto.",
     "opciones": [
-      "Test exploratorios.",
-      "Evaluaciones heurísticas.",
-      "Test de accesibilidad con usuarios."
+      "La definición de requisitos del proyecto.",
+      "La distribución del software.",
+      "La creación de paquetes autoinstalables."
     ]
   },
   {
-    "pregunta": "¿Qué anotación se utiliza para identificar elementos en un archivo FXML?",
-    "respuesta": "@FXML.",
+    "pregunta": "¿Qué objetivo tiene la distribución de aplicaciones?",
+    "respuesta": "Preparar el software para su instalación en dispositivos de usuarios finales.",
     "opciones": [
-      "@Entity.",
-      "@Override.",
-      "@FXML."
+      "Realizar pruebas de compatibilidad.",
+      "Diseñar interfaces gráficas avanzadas.",
+      "Preparar el software para su instalación en dispositivos de usuarios finales."
     ]
   },
   {
-    "pregunta": "¿Qué estructura define la base de una interfaz gráfica en FXML?",
-    "respuesta": "Un nodo raíz.",
+    "pregunta": "¿Qué hace la configuración 'SilentInstall=yes' en Inno Setup?",
+    "respuesta": "Permite una instalación sin intervención del usuario.",
     "opciones": [
-      "Un contenedor secundario.",
-      "Un archivo CSS.",
-      "Un nodo raíz."
+      "Evita la creación de un desinstalador.",
+      "Mejora la compatibilidad con otros sistemas operativos.",
+      "Permite una instalación sin intervención del usuario."
     ]
   },
   {
-    "pregunta": "¿Qué es un evento OnMouseEntered en JavaFX?",
-    "respuesta": "Un evento que ocurre al mover el ratón sobre un componente.",
+    "pregunta": "¿Cuál es el propósito principal de las pruebas de regresión?",
+    "respuesta": "Detectar errores introducidos por cambios recientes en el software.",
     "opciones": [
-      "Un evento que ocurre al hacer clic en un componente.",
-      "Un evento que ocurre al presionar una tecla.",
-      "Un evento que ocurre al mover el ratón sobre un componente."
+      "Verificar el rendimiento del sistema bajo carga extrema.",
+      "Detectar errores introducidos por cambios recientes en el software.",
+      "Evaluar la interfaz gráfica del sistema."
     ]
   },
   {
-    "pregunta": "¿Qué función tiene la clase FXMLLoader en JavaFX?",
-    "respuesta": "Cargar el archivo FXML.",
+    "pregunta": "¿Qué es un caso de prueba?",
+    "respuesta": "Una simulación de uso para evaluar errores potenciales.",
     "opciones": [
-      "Cargar el archivo FXML.",
-      "Cargar las bibliotecas de JavaFX.",
-      "Cargar el archivo CSS."
+      "Un informe del progreso del desarrollo.",
+      "Una descripción de la estructura del software.",
+      "Una simulación de uso para evaluar errores potenciales."
     ]
   },
   {
-    "pregunta": "¿Qué propiedad en VBox define el espaciado entre sus elementos?",
-    "respuesta": "Spacing.",
+    "pregunta": "¿Qué es una prueba beta?",
+    "respuesta": "Una prueba realizada por el cliente en su entorno.",
     "opciones": [
-      "Padding.",
-      "Alignment.",
-      "Spacing."
+      "Una prueba funcional realizada por el equipo de desarrollo.",
+      "Un análisis de la velocidad del sistema bajo carga.",
+      "Una prueba realizada por el cliente en su entorno."
     ]
   },
   {
-    "pregunta": "¿Qué paquete contiene los controles básicos de JavaFX?",
-    "respuesta": "javafx.scene.control.",
+    "pregunta": "¿Cuál es una limitación de las pruebas de software?",
+    "respuesta": "No pueden asegurar que el software esté completamente libre de errores.",
     "opciones": [
-      "javafx.scene.layout.",
-      "javafx.scene.control.",
-      "javafx.stage."
+      "Son siempre automatizadas.",
+      "Garantizan la ausencia total de errores.",
+      "No pueden asegurar que el software esté completamente libre de errores."
     ]
   },
   {
-    "pregunta": "¿Qué tipo de contenedor apila elementos en una sola columna en JavaFX?",
-    "respuesta": "VBox.",
+    "pregunta": "¿Qué tipo de prueba evalúa el tiempo de respuesta del sistema bajo carga?",
+    "respuesta": "Prueba de rendimiento.",
     "opciones": [
-      "HBox.",
-      "VBox.",
-      "GridPane."
+      "Prueba de estrés.",
+      "Prueba de rendimiento.",
+      "Prueba de resistencia."
     ]
   },
   {
-    "pregunta": "¿Qué método en JavaFX permite cambiar el estilo de un componente?",
-    "respuesta": "setStyle.",
+    "pregunta": "¿Qué paquete de JasperReports incluye clases específicas para exportar informes a formatos personalizados?",
+    "respuesta": "net.sf.jasperreports.engine.export.",
     "opciones": [
-      "setStyle.",
-      "setCSS.",
-      "setTextStyle."
+      "net.sf.jasperreports.engine.export.",
+      "net.sf.jasperreports.engine.",
+      "net.sf.jasperreports.chart."
     ]
   },
   {
-    "pregunta": "¿Qué función cumple el paquete Model en la arquitectura MVC?",
-    "respuesta": "Interactuar con las bases de datos.",
+    "pregunta": "¿Qué campo permite agregar el número de página actual en un informe de JasperSoft?",
+    "respuesta": "Page Number.",
     "opciones": [
-      "Interactuar con las bases de datos.",
-      "Definir las vistas de la interfaz.",
-      "Manejar la lógica de la aplicación."
+
+      "Current Page.",
+      "Page Number.",
+      "Page Counter."
     ]
   },
   {
-    "pregunta": "¿Cuál es la herramienta principal utilizada para el diseño visual en OpenJFX?",
-    "respuesta": "Scene Builder.",
+    "pregunta": "¿Qué herramienta permite generar informes y está escrita completamente en Java?",
+    "respuesta": "JasperSoft.",
     "opciones": [
-      "Scene Builder.",
-      "Eclipse.",
-      "Swing."
+      "JasperSoft.",
+      "Crystal Reports.",
+      "Pentaho."
     ]
   },
   {
-    "pregunta": "¿Qué permite el método setOnAction en un componente de JavaFX?",
-    "respuesta": "Asociar un manejador de eventos a un componente.",
+    "pregunta": "¿Qué tipo de agrupación permite calcular totales y subtotales en JasperSoft?",
+    "respuesta": "Group Bands.",
     "opciones": [
-      "Asociar un manejador de eventos a un componente.",
-      "Modificar las propiedades visuales de un componente.",
-      "Cambiar el texto de un componente en tiempo de ejecución."
+      "Summarized Fields.",
+      "Aggregated Sections.",
+      "Group Bands."
     ]
   },
   {
-    "pregunta": "¿Qué relación entre componentes se define como 'muchos a uno'?",
-    "respuesta": "Many-to-One.",
+    "pregunta": "¿Qué parámetro permite la comunicación entre el informe y el usuario?",
+    "respuesta": "Parameter.",
     "opciones": [
-      "One-to-One.",
-      "One-to-Many.",
-      "Many-to-One."
+      "Variable.",
+      "Parameter.",
+      "Field."
     ]
   },
   {
-    "pregunta": "¿Qué propiedad se utiliza para cambiar el tamaño mínimo de un control en JavaFX?",
-    "respuesta": "minWidth.",
+    "pregunta": "¿Qué formato es típico para ficheros de ayuda en Windows?",
+    "respuesta": ".CHM",
     "opciones": [
-      "padding.",
-      "setHeight.",
-      "minWidth."
+      ".CHM",
+      ".RTF",
+      ".TXT"
     ]
   },
   {
-    "pregunta": "¿Qué clase de JavaFX se utiliza para representar un botón?",
-    "respuesta": "Button.",
+    "pregunta": "¿Qué característica debe incluir un manual técnico?",
+    "respuesta": "Información sobre la estrategia de pruebas realizadas.",
     "opciones": [
-      "Button.",
-      "Pane.",
-      "Label."
+      "Un glosario de términos técnicos.",
+      "Información sobre la estrategia de pruebas realizadas.",
+      "Una sección de preguntas frecuentes."
     ]
   },
   {
-    "pregunta": "¿Qué función tiene la clase Parent en JavaFX?",
-    "respuesta": "Actuar como nodo raíz para otros nodos.",
+    "pregunta": "¿Qué herramienta es útil para crear una intranet básica para documentación?",
+    "respuesta": "LAMP sobre Ubuntu Server.",
     "opciones": [
-      "Crear nodos hoja en la escena.",
-      "Gestionar eventos en componentes hijos.",
-      "Actuar como nodo raíz para otros nodos."
+      "Microsoft Office.",
+      "Visual Studio Code.",
+      "LAMP sobre Ubuntu Server."
     ]
   },
   {
-    "pregunta": "¿Qué control de JavaFX permite seleccionar múltiples opciones?",
-    "respuesta": "ListView con selección múltiple habilitada.",
+    "pregunta": "¿Qué permite la personalización de un instalador con Inno Setup?",
+    "respuesta": "Definir logotipos, idiomas y botones del instalador.",
     "opciones": [
-      "RadioButton.",
-      "ComboBox.",
-      "ListView con selección múltiple habilitada."
+      "Agregar certificados de seguridad avanzados.",
+      "Definir logotipos, idiomas y botones del instalador.",
+      "Crear bases de datos internas para el software."
     ]
   },
   {
-    "pregunta": "¿Qué archivo en un proyecto JavaFX define la vista de la interfaz gráfica?",
-    "respuesta": "FXML.",
+    "pregunta": "¿Qué define a una instalación desatendida?",
+    "respuesta": "Se ejecuta sin intervención del usuario.",
     "opciones": [
-      "FXML.",
-      "settings.fxml.",
-      "config.xml."
+      "Se ejecuta sin intervención del usuario.",
+      "Solo puede realizarla un técnico especializado.",
+      "Requiere confirmación manual para cada paso."
     ]
   },
   {
-    "pregunta": "¿Qué característica ofrece el paquete javafx.scene.shape para diseños gráficos?",
-    "respuesta": "Creación de formas 2D como círculos y polígonos.",
+    "pregunta": "¿Qué es un paquete MSI?",
+    "respuesta": "Un formato de archivo de instalación para sistemas Windows.",
     "opciones": [
-      "Integración de modelos externos.",
-      "Creación de formas 2D como círculos y polígonos.",
-      "Renderización 3D avanzada."
+      "Un archivo para la distribución de aplicaciones en Linux.",
+      "Un archivo de datos en formato XML.",
+      "Un formato de archivo de instalación para sistemas Windows."
     ]
   },
   {
-    "pregunta": "¿Qué diferencia clave existe entre los contenedores GridPane y TilePane en JavaFX?",
-    "respuesta": "TilePane organiza elementos en un flujo continuo, GridPane en una matriz.",
+    "pregunta": "¿Qué debe hacerse antes de generar un JAR?",
+    "respuesta": "Comprobar que están todas las librerías necesarias.",
     "opciones": [
-      "GridPane permite capas superpuestas, TilePane no.",
-      "TilePane organiza elementos en un flujo continuo, GridPane en una matriz.",
-      "TilePane maneja anclajes automáticamente, GridPane no."
+      "Comprobar que están todas las librerías necesarias.",
+      "Configurar las variables de entorno globales.",
+      "Crear un script de instalación en Inno Setup."
     ]
   },
   {
-    "pregunta": "¿Qué archivo utiliza JavaFX para definir la vista en un proyecto?",
-    "respuesta": "FXML.",
+    "pregunta": "¿Qué paso se realiza al crear un asistente de instalación?",
+    "respuesta": "Definir el idioma de la instalación.",
     "opciones": [
-      "FXML.",
-      "main.xml.",
-      "config.xml."
+      "Definir el idioma de la instalación.",
+      "Configurar el entorno de desarrollo.",
+      "Incluir pruebas unitarias en el paquete."
     ]
   },
   {
-    "pregunta": "¿Qué es Vuforia?",
-    "respuesta": "Una plataforma para desarrollar realidad aumentada.",
+    "pregunta": "¿Qué tipo de pruebas evalúa cómo un sistema maneja grandes volúmenes de datos?",
+    "respuesta": "Pruebas de volumen.",
     "opciones": [
-      "Una herramienta de diseño gráfico.",
-      "Una plataforma para desarrollar realidad aumentada.",
-      "Un sistema operativo."
+      "Pruebas de resistencia.",
+      "Pruebas de estrés.",
+      "Pruebas de volumen."
     ]
   },
   {
-    "pregunta": "¿Qué hiperparámetro define la magnitud del ajuste realizado en cada iteración del entrenamiento?",
-    "respuesta": "Tasa de aprendizaje.",
+    "pregunta": "¿Qué es una prueba unitaria?",
+    "respuesta": "Verificar el funcionamiento correcto de un módulo específico.",
     "opciones": [
-      "Número de épocas.",
-      "Tasa de aprendizaje.",
-      "Tamaño del batch."
+      "Analizar el rendimiento del sistema completo.",
+      "Verificar el funcionamiento correcto de un módulo específico.",
+      "Comprobar la integración de todos los módulos."
     ]
   },
   {
-    "pregunta": "¿Qué hiperparámetro define el número de muestras procesadas antes de actualizar un modelo?",
-    "respuesta": "Tamaño del batch.",
+    "pregunta": "¿Qué tipo de pruebas se centra en la calidad de la experiencia del usuario?",
+    "respuesta": "Pruebas de usabilidad.",
     "opciones": [
-      "Tamaño del batch.",
-      "Número de épocas.",
-      "Tasa de aprendizaje."
+      "Pruebas de usabilidad.",
+      "Pruebas de integración.",
+      "Pruebas de regresión."
     ]
   },
   {
-    "pregunta": "¿Qué función tiene el proceso de entrenamiento en el aprendizaje automático?",
-    "respuesta": "Optimizar modelos para minimizar errores.",
+    "pregunta": "¿Qué parámetro en la configuración del gráfico en JasperSoft se utiliza para agrupar datos?",
+    "respuesta": "resetGroup.",
     "opciones": [
-      "Optimizar modelos para minimizar errores.",
-      "Generar datos para los usuarios.",
-      "Diseñar la interfaz gráfica de usuario."
+      "resetGroup.",
+      "Series.",
+      "incrementType."
     ]
   },
   {
-    "pregunta": "¿Qué dispositivo puede rastrear movimientos del cuerpo completo en 3D?",
-    "respuesta": "Microsoft Kinect.",
+    "pregunta": "¿Qué atributo del dataset define el tipo de incremento de un gráfico?",
+    "respuesta": "incrementType.",
     "opciones": [
-      "ARCore.",
-      "OpenCV.",
-      "Microsoft Kinect."
+      "resetType.",
+      "incrementGroup.",
+      "incrementType."
     ]
   },
   {
-    "pregunta": "¿Qué dispositivo permite rastrear movimientos de manos y dedos?",
-    "respuesta": "Leap Motion.",
+    "pregunta": "¿Qué funcionalidad permite JasperSoft al incluir gráficos en los informes?",
+    "respuesta": "Visualización interactiva de datos.",
     "opciones": [
-      "Leap Motion.",
-      "Microsoft Word.",
-      "RealSense."
+      "Visualización interactiva de datos.",
+      "Generación automática de bases de datos.",
+      "Ejecución de consultas SQL."
     ]
   },
   {
-    "pregunta": "¿Qué función tiene Google Cloud Speech-to-Text?",
-    "respuesta": "Convertir voz en texto.",
+    "pregunta": "¿Qué tipo de informe es más adecuado para aplicaciones distribuidas?",
+    "respuesta": "Informes no incrustados.",
     "opciones": [
-      "Crear gráficos 3D.",
-      "Convertir voz en texto.",
-      "Editar imágenes."
+      "Informes no incrustados.",
+      "Informes en tiempo real.",
+      "Informes incrustados."
     ]
   },
   {
-    "pregunta": "¿Qué herramienta es adecuada para el rastreo de movimientos corporales?",
-    "respuesta": "Microsoft Kinect.",
+    "pregunta": "¿Qué secciones de JasperSoft se usan para mostrar el cuerpo del informe?",
+    "respuesta": "Detail.",
     "opciones": [
-      "Microsoft Excel.",
-      "JavaFX.",
-      "Microsoft Kinect."
+      "Detail.",
+      "Summary.",
+      "Group Header."
     ]
   },
   {
-    "pregunta": "¿Qué tipo de interfaz combina elementos virtuales con el mundo real?",
-    "respuesta": "Interfaz de realidad aumentada.",
+    "pregunta": "¿Cuál es una ventaja clave del uso de HTML para documentación técnica?",
+    "respuesta": "La posibilidad de incorporar elementos multimedia interactivos.",
     "opciones": [
-      "Interfaz por voz.",
-      "Interfaz gráfica de usuario.",
-      "Interfaz de realidad aumentada."
+      "La facilidad para convertir archivos en ejecutables.",
+      "La capacidad de ejecutar directamente en cualquier dispositivo.",
+      "La posibilidad de incorporar elementos multimedia interactivos."
     ]
   },
   {
-    "pregunta": "¿Qué tecnología permite combinar elementos virtuales con el entorno real para crear experiencias inmersivas?",
-    "respuesta": "Realidad aumentada.",
+    "pregunta": "¿Cuál es una característica de los ficheros de ayuda en HTML?",
+    "respuesta": "Pueden incluir elementos multimedia y ser traducidos fácilmente.",
     "opciones": [
-      "Realidad aumentada.",
-      "Interfaz gestual.",
-      "Realidad virtual."
+      "Pueden incluir elementos multimedia y ser traducidos fácilmente.",
+      "Son exclusivos para usuarios expertos.",
+      "Solo se usan en sistemas operativos Linux."
     ]
   },
   {
-    "pregunta": "¿Qué término se utiliza para definir la facilidad de uso de una aplicación?",
-    "respuesta": "Usabilidad.",
+    "pregunta": "¿Qué ventaja tiene el formato RTF para ficheros de ayuda?",
+    "respuesta": "Es fácil de manejar y no propaga virus.",
     "opciones": [
-      "Usabilidad.",
-      "Eficiencia.",
-      "Accesibilidad."
+      "Permite crear interfaces gráficas avanzadas.",
+      "Es fácil de manejar y no propaga virus.",
+      "Solo puede ser leído en sistemas Windows."
     ]
   },
   {
-    "pregunta": "¿Qué técnica automatizada puede identificar problemas como bajo contraste o texto alternativo faltante?",
-    "respuesta": "Axe Accessibility Tool.",
+    "pregunta": "¿Qué tipo de documento se utiliza para planificar pruebas de software?",
+    "respuesta": "Cuaderno de carga en el manual técnico.",
     "opciones": [
-      "NVDA.",
-      "Contrast Checker.",
-      "Axe Accessibility Tool."
+      "Guía rápida de instalación.",
+      "Manual de usuario.",
+      "Cuaderno de carga en el manual técnico."
     ]
   },
   {
-    "pregunta": "¿Qué herramienta ayuda a medir la accesibilidad con un lector de pantalla?",
-    "respuesta": "NVDA.",
+    "pregunta": "¿Qué característica tienen los paquetes autoinstalables?",
+    "respuesta": "Simplifican la instalación con mínima interacción del usuario.",
     "opciones": [
-      "NVDA.",
-      "Axe.",
-      "WAVE."
+      "Requieren asistencia técnica para su instalación.",
+      "Simplifican la instalación con mínima interacción del usuario.",
+      "Son exclusivos para sistemas Linux."
     ]
   },
   {
-    "pregunta": "¿Qué característica evalúa la capacidad de una interfaz para evitar errores y ayudar a corregirlos?",
-    "respuesta": "Tolerancia al error.",
+    "pregunta": "¿Qué parámetro puede personalizarse con Inno Setup?",
+    "respuesta": "La configuración de directorios.",
     "opciones": [
-      "Tolerancia al error.",
-      "Atractivo.",
-      "Eficiencia."
+      "La resolución de pantalla.",
+      "La compatibilidad con Linux.",
+      "La configuración de directorios."
     ]
   },
   {
-    "pregunta": "¿Qué norma ISO se enfoca en el diseño de interfaces centradas en el usuario?",
-    "respuesta": "ISO 13407.",
+    "pregunta": "¿Cuál es el primer paso para generar un JAR en Eclipse?",
+    "respuesta": "Definir la clase main de la aplicación.",
     "opciones": [
-      "ISO 13407.",
-      "ISO 9241.",
-      "ISO 9126."
+      "Crear un script de instalación.",
+      "Definir la clase main de la aplicación.",
+      "Configurar la base de datos MySQL."
     ]
   },
   {
-    "pregunta": "¿Qué significa el principio de operabilidad en accesibilidad?",
-    "respuesta": "Los elementos interactivos son accesibles para todos.",
+    "pregunta": "¿Qué enfoque de pruebas de integración utiliza simuladores para módulos de bajo nivel?",
+    "respuesta": "Pruebas de integración ascendentes.",
     "opciones": [
-      "El diseño es atractivo.",
-      "El contenido es comprensible.",
-      "Los elementos interactivos son accesibles para todos."
+      "Pruebas de integración descendentes.",
+      "Pruebas de integración ascendentes.",
+      "Pruebas de regresión."
     ]
   },
   {
-    "pregunta": "¿Qué norma ISO se enfoca en la accesibilidad del software y su diseño para personas con discapacidades?",
-    "respuesta": "ISO 9241-171.",
+    "pregunta": "¿Qué tipo de datos se utilizan en las pruebas de caja negra?",
+    "respuesta": "Datos correctos, erróneos y extremos.",
     "opciones": [
-      "ISO/IEC 29138.",
-      "ISO 9241-171.",
-      "ISO 30071-1."
+      "Exclusivamente valores predeterminados.",
+      "Datos correctos, erróneos y extremos.",
+      "Solamente datos correctos."
     ]
   },
   {
-    "pregunta": "¿Qué herramienta automatizada detecta problemas de accesibilidad en navegadores?",
-    "respuesta": "Axe Accessibility Tool.",
+    "pregunta": "¿Qué caracteriza a las pruebas de caja negra?",
+    "respuesta": "Evalúan el sistema a través de su interfaz sin examinar su funcionamiento interno.",
     "opciones": [
-      "NVDA.",
-      "Axe Accessibility Tool.",
-      "WAVE."
+      "Analizan la estructura interna del código.",
+      "Evalúan el sistema a través de su interfaz sin examinar su funcionamiento interno.",
+      "Verifican únicamente las condiciones de los bucles y sentencias."
     ]
   },
   {
-    "pregunta": "¿Cuál es un principio básico de la accesibilidad?",
-    "respuesta": "Perceptible.",
+    "pregunta": "¿Qué tipo de datos se utilizan en pruebas de caja negra?",
+    "respuesta": "Datos válidos, inválidos y extremos.",
     "opciones": [
-      "Perceptible.",
-      "Interactivo.",
-      "Predictivo."
+      "Exclusivamente valores predeterminados.",
+      "Solamente datos válidos.",
+      "Datos válidos, inválidos y extremos."
     ]
   },
   {
-    "pregunta": "¿Qué técnica mide la usabilidad observando cómo un usuario completa tareas reales?",
-    "respuesta": "Test de usabilidad.",
+    "pregunta": "¿Qué opción es adecuada para trabajar con múltiples fuentes de datos en un",
+    "respuesta": "BIRT.",
     "opciones": [
-      "Evaluación heurística.",
-      "Test de usabilidad.",
-      "Pruebas exploratorias."
+      "informe?",
+      "BIRT.",
+      "Crystal Reports.",
+      "JasperSoft Studio."
     ]
   },
   {
-    "pregunta": "¿Qué método en un controlador se asocia comúnmente a un evento de clic de botón?",
-    "respuesta": "handleButtonAction().",
+    "pregunta": "¿Qué componente de JasperSoft permite definir la consulta SQL del informe?",
+    "respuesta": "Dataset and Query.",
     "opciones": [
-      "processClick().",
-      "handleButtonAction().",
-      "onMouseClick()."
+      "Report Query.",
+      "Query Manager.",
+      "Dataset and Query."
     ]
   },
   {
-    "pregunta": "¿Qué ventaja tiene el uso de la arquitectura MVC en el desarrollo de aplicaciones?",
-    "respuesta": "Separa la lógica, los datos y las vistas para un mejor mantenimiento.",
+    "pregunta": "¿Qué tipo de dato se utiliza para calcular valores agrupados en JasperSoft?",
+    "respuesta": "Variables.",
     "opciones": [
-      "Elimina la necesidad de controladores adicionales.",
-      "Reduce el tamaño de los archivos ejecutables.",
-      "Separa la lógica, los datos y las vistas para un mejor mantenimiento."
+      "Aggregated Fields.",
+      "Variables.",
+      "Static Text."
     ]
   },
   {
-    "pregunta": "¿Qué es una propiedad indexada en un componente?",
-    "respuesta": "Una propiedad que almacena una colección de valores.",
+    "pregunta": "¿Qué es un fichero de ayuda?",
+    "respuesta": "Un documento para guiar a los usuarios de una aplicación.",
     "opciones": [
-      "Una propiedad que almacena booleanos.",
-      "Una propiedad que almacena una colección de valores.",
-      "Una propiedad con un único valor."
+      "Un software para diseñar interfaces gráficas.",
+      "Un archivo para almacenar datos de usuarios.",
+      "Un documento para guiar a los usuarios de una aplicación."
     ]
   },
   {
-    "pregunta": "¿Qué clase en JavaFX permite mostrar una etiqueta de texto?",
-    "respuesta": "Label.",
+    "pregunta": "¿Qué función cumple la tabla de contenidos en un documento?",
+    "respuesta": "Reflejar la estructura y secciones del documento.",
     "opciones": [
-      "Label.",
-      "TextField.",
-      "Button."
+      "Reflejar la estructura y secciones del documento.",
+      "Mostrar palabras clave del texto.",
+      "Resumir el contenido del documento en una página."
     ]
   },
   {
-    "pregunta": "¿Qué clase se utiliza para crear un botón en JavaFX?",
-    "respuesta": "Button.",
+    "pregunta": "¿Qué se incluye típicamente en una guía rápida de usuario?",
+    "respuesta": "Aspectos clave como instalación y uso básico.",
     "opciones": [
-      "TextField.",
-      "Button.",
-      "Label."
+      "Instrucciones detalladas para desarrolladores.",
+      "Aspectos clave como instalación y uso básico.",
+      "Un resumen de todas las funcionalidades del software."
     ]
   },
   {
-    "pregunta": "¿Qué propiedad en JavaFX controla si un componente está visible o no?",
-    "respuesta": "setVisible.",
+    "pregunta": "¿Qué fase incluye la validación de los módulos desarrollados?",
+    "respuesta": "Integración y pruebas.",
     "opciones": [
-      "setEnabled.",
-      "setVisible.",
-      "setStyle."
+      "Desarrollo.",
+      "Integración y pruebas.",
+      "Diseño."
     ]
   },
   {
-    "pregunta": "¿Qué atributo se utiliza para identificar un componente en tiempo de diseño?",
-    "respuesta": "fx:id.",
+    "pregunta": "¿Qué herramienta es útil para personalizar la instalación en Windows?",
+    "respuesta": "Inno Setup.",
     "opciones": [
-      "fx:ref.",
-      "fx:tag.",
-      "fx:id."
+      "Inno Setup.",
+      "DocBook.",
+      "Launch4j."
     ]
   },
   {
-    "pregunta": "¿Qué ventaja principal tiene la reutilización de componentes en JavaFX?",
-    "respuesta": "Mejorar el mantenimiento del software.",
+    "pregunta": "¿Qué permite Launch4j en el proceso de instalación?",
+    "respuesta": "Crear ejecutables a partir de archivos JAR.",
     "opciones": [
-      "Aumentar la velocidad de la aplicación.",
-      "Mejorar el mantenimiento del software.",
-      "Reducir errores de compilación."
+      "Diseñar interfaces gráficas interactivas.",
+      "Crear ejecutables a partir de archivos JAR.",
+      "Generar paquetes DEB para Linux."
     ]
   },
   {
-    "pregunta": "¿Qué herramienta se utiliza para realizar pruebas unitarias en JavaFX?",
+    "pregunta": "¿Qué fase asegura que el software cumple con los requisitos definidos?",
+    "respuesta": "Validación.",
+    "opciones": [
+      "Validación.",
+      "Diseño.",
+      "Análisis."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de pruebas se realiza después de integrar todos los módulos de una",
+    "respuesta": "Pruebas de sistema.",
+    "opciones": [
+      "aplicación?",
+      "Pruebas unitarias.",
+      "Pruebas de sistema.",
+      "Pruebas de carga."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta permite realizar análisis de calidad del código fuente?",
+    "respuesta": "Sonarqube.",
+    "opciones": [
+      "JUnit.",
+      "Bugzilla.",
+      "Sonarqube."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja tiene JasperSoft respecto a otras herramientas de informes?",
+    "respuesta": "Genera informes en múltiples formatos.",
+    "opciones": [
+      "Es compatible con Visual Basic.",
+      "Genera informes en múltiples formatos.",
+      "No requiere conexión a bases de datos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente en JasperSoft Studio se utiliza para mostrar subtotales y totales en un informe?",
+    "respuesta": "Summary Band.",
+    "opciones": [
+      "Footer Band.",
+      "Summary Band.",
+      "Detail Band."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta permite gestionar librerías externas en JasperSoft Studio?",
+    "respuesta": "Java Build Path.",
+    "opciones": [
+      "Java Build Path.",
+      "External Resources.",
+      "Library Manager."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es la función principal de los ficheros de ayuda?",
+    "respuesta": "Ayudar a los usuarios a utilizar y comprender la aplicación.",
+    "opciones": [
+      "Ayudar a los usuarios a utilizar y comprender la aplicación.",
+      "Generar gráficos de rendimiento.",
+      "Documentar la codificación interna del software."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta ayuda a generar documentación técnica reutilizable?",
+    "respuesta": "DocBook.",
+    "opciones": [
+      "HTML Help Workshop.",
+      "Draw.io.",
+      "DocBook."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta puede incluir un logotipo en un instalador?",
+    "respuesta": "Inno Setup.",
+    "opciones": [
+      "Launch4j.",
+      "Inno Setup.",
+      "Eclipse."
+    ]
+  },
+  {
+    "pregunta": "¿Qué se incluye en un paquete autoinstalable?",
+    "respuesta": "Un ejecutable para el sistema operativo y documentación asociada.",
+    "opciones": [
+      "Un ejecutable para el sistema operativo y documentación asociada.",
+      "Un manual detallado de mantenimiento.",
+      "Una copia de seguridad de la aplicación."
+    ]
+  },
+  {
+    "pregunta": "¿Qué caracteriza a las pruebas alfa?",
+    "respuesta": "Se realizan en el entorno del desarrollador con supervisión.",
+    "opciones": [
+      "Se realizan en el entorno del desarrollador con supervisión.",
+      "Evalúan la integración de todos los módulos del sistema.",
+      "Se realizan en el entorno del cliente sin supervisión."
+    ]
+  },
+  {
+    "pregunta": "¿Qué asegura una buena documentación de las pruebas?",
+    "respuesta": "Proporcionar un registro claro para auditorías y seguimientos.",
+    "opciones": [
+      "Proporcionar un registro claro para auditorías y seguimientos.",
+      "Evitar errores humanos durante las pruebas manuales.",
+      "Reducir el tiempo necesario para pruebas futuras."
+    ]
+  },
+  {
+    "pregunta": "¿Qué pruebas se realizan antes de liberar un programa para explotación?",
+    "respuesta": "Pruebas funcionales y no funcionales.",
+    "opciones": [
+      "Pruebas funcionales y no funcionales.",
+      "Pruebas de mantenimiento.",
+      "Pruebas de sistema."
+    ]
+  },
+  {
+    "pregunta": "¿Qué campo permite incluir la fecha actual en un informe?",
+    "respuesta": "Current Date.",
+    "opciones": [
+      "Static Date.",
+      "Report Date.",
+      "Current Date."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es DocBook?",
+    "respuesta": "Un lenguaje de marcas para documentación técnica.",
+    "opciones": [
+      "Un programa para edición de video.",
+      "Un lenguaje de marcas para documentación técnica.",
+      "Una herramienta para creación de UML."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de ayuda proporciona JavaHelp?",
+    "respuesta": "Ayuda sensible al contexto.",
+    "opciones": [
+      "Guías de usuario con gráficos avanzados.",
+      "Ayuda sensible al contexto.",
+      "Ayuda basada en texto enriquecido."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica define a un diagrama UML estructural?",
+    "respuesta": "Representa la estructura de la aplicación en un momento dado.",
+    "opciones": [
+      "Describe los estados de la aplicación.",
+      "Representa la estructura de la aplicación en un momento dado.",
+      "Modela interacciones entre componentes."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta se utiliza para crear ejecutables en sistemas Windows a partir de JAR?",
+    "respuesta": "Launch4j.",
+    "opciones": [
+      "LightShot.",
+      "Launch4j.",
+      "Inno Setup."
+    ]
+  },
+  {
+    "pregunta": "¿Qué paso es necesario antes de ejecutar un archivo JAR?",
+    "respuesta": "Instalar el JRE en el sistema operativo.",
+    "opciones": [
+      "Generar un paquete autoinstalable.",
+      "Instalar el JRE en el sistema operativo.",
+      "Configurar permisos de usuario."
+    ]
+  },
+  {
+    "pregunta": "¿Qué se evalúa en una prueba de validación?",
+    "respuesta": "Que el sistema cumple las especificaciones del cliente.",
+    "opciones": [
+      "La estructura interna del código.",
+      "La velocidad del sistema bajo carga.",
+      "Que el sistema cumple las especificaciones del cliente."
+    ]
+  },
+  {
+    "pregunta": "¿Qué asegura la verificación en el proceso de pruebas?",
+    "respuesta": "Que el sistema hace lo que debe hacer técnicamente.",
+    "opciones": [
+      "Que el sistema hace lo que debe hacer técnicamente.",
+      "Que los usuarios finales aprueben el sistema.",
+      "Que la interfaz sea visualmente atractiva."
+    ]
+  },
+  {
+    "pregunta": "¿Qué se debe incluir en un buen caso de prueba?",
+    "respuesta": "Entradas, condiciones de ejecución y resultados esperados.",
+    "opciones": [
+      "La estructura completa del código.",
+      "Entradas, condiciones de ejecución y resultados esperados.",
+      "Una descripción general del sistema."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta de pruebas está diseñada para simular múltiples usuarios concurrentes?",
+    "respuesta": "Apache JMeter.",
+    "opciones": [
+      "NUnit.",
+      "XUnit.",
+      "Apache JMeter."
+    ]
+  },
+  {
+    "pregunta": "¿Qué comando permite agregar una nueva fuente de datos en JasperSoft Studio?",
+    "respuesta": "New Data Adapter.",
+    "opciones": [
+      "Add Data Source.",
+      "Connect Database.",
+      "New Data Adapter."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es un ejemplo de sistema de búsqueda estructurado?",
+    "respuesta": "Bases de datos documentales.",
+    "opciones": [
+      "Bases de datos documentales.",
+      "Listas de referencias al final de un documento.",
+      "Motores de búsqueda como Google."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato de archivo es específico para Java?",
+    "respuesta": "JAR.",
+    "opciones": [
+      "MSI.",
+      "RPM.",
+      "JAR."
+    ]
+  },
+  {
+    "pregunta": "¿Qué incluye el metadata de configuración de un instalador?",
+    "respuesta": "El nombre de la aplicación, versión y autor.",
+    "opciones": [
+      "Las pruebas de integración realizadas.",
+      "El esquema de base de datos utilizado.",
+      "El nombre de la aplicación, versión y autor."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de prueba asegura que una aplicación maneja correctamente entradas incorrectas?",
+    "respuesta": "Prueba de robustez.",
+    "opciones": [
+      "Prueba de robustez.",
+      "Prueba de regresión.",
+      "Prueba de resistencia."
+    ]
+  },
+  {
+    "pregunta": "¿Qué se requiere para ejecutar pruebas con SonarQube?",
+    "respuesta": "Generar un token y configurar el pom.xml del proyecto.",
+    "opciones": [
+      "Ejecutar el software directamente desde su archivo descargado.",
+      "Configurar exclusivamente la interfaz de usuario del proyecto.",
+      "Generar un token y configurar el pom.xml del proyecto."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja tiene el uso de gráficos en JasperSoft?",
+    "respuesta": "Facilitan la interpretación visual de datos.",
+    "opciones": [
+      "Facilitan la interpretación visual de datos.",
+      "Mejoran el rendimiento del servidor.",
+      "Reducen el tamaño del informe."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja ofrece la exportación de informes en formato PDF desde JasperSoft?",
+    "respuesta": "Compatibilidad universal.",
+    "opciones": [
+      "Edición directa.",
+      "Compatibilidad universal.",
+      "Velocidad de generación."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es una característica de un manual de instalación?",
+    "respuesta": "Incluir normas de seguridad física y acceso a la información.",
+    "opciones": [
+      "Detallar los atributos de las clases utilizadas en el desarrollo.",
+      "Proporcionar una sección de preguntas frecuentes.",
+      "Incluir normas de seguridad física y acceso a la información."
+    ]
+  },
+  {
+    "pregunta": "¿Qué beneficio tiene el uso de UML en el desarrollo de software?",
+    "respuesta": "Documentar visualmente sistemas complejos.",
+    "opciones": [
+      "Reducir el tamaño de los manuales de usuario.",
+      "Documentar visualmente sistemas complejos.",
+      "Simplificar la edición de código fuente."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja tiene la instalación desde un servidor web?",
+    "respuesta": "Permite actualizaciones centralizadas y accesibilidad desde cualquier lugar.",
+    "opciones": [
+      "Garantiza que las aplicaciones siempre funcionen sin conexión.",
+      "Permite actualizaciones centralizadas y accesibilidad desde cualquier lugar.",
+      "Reduce la necesidad de pruebas de compatibilidad del software."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta genera un instalador a partir de un JAR?",
+    "respuesta": "Launch4j.",
+    "opciones": [
+      "Launch4j.",
+      "LightShot.",
+      "Eclipse."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta permite crear subinformes dentro de JasperSoft Studio?",
+    "respuesta": "Subreport Wizard.",
+    "opciones": [
+      "Report Builder.",
+      "Subreport Wizard.",
+      "Nested Reports."
+    ]
+  },
+  {
+    "pregunta": "¿Qué método se utiliza para importar un conector MySQL en JasperSoft?",
+    "respuesta": "Add External Jars.",
+    "opciones": [
+      "Add External Jars.",
+      "Import JDBC.",
+      "Load Connector."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta es adecuada para crear diagramas UML y es de código abierto?",
+    "respuesta": "StarUML.",
+    "opciones": [
+      "StarUML.",
+      "Microsoft Visio.",
+      "Draw.io."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja tiene un modelo cliente-servidor en la distribución de software?",
+    "respuesta": "Reduce los problemas asociados al sistema operativo.",
+    "opciones": [
+      "Permite ejecutar aplicaciones sin conexión a internet.",
+      "Simplifica la creación de paquetes MSI.",
+      "Reduce los problemas asociados al sistema operativo."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es necesario para ejecutar un archivo JAR?",
+    "respuesta": "Instalar el JRE en el sistema operativo.",
+    "opciones": [
+      "Crear un paquete autoinstalable.",
+      "Configurar las pruebas unitarias en el código.",
+      "Instalar el JRE en el sistema operativo."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permite la prueba automatizada frente a la prueba manual?",
+    "respuesta": "Reducir errores humanos y repetir pruebas de forma consistente.",
+    "opciones": [
+      "Reducir errores humanos y repetir pruebas de forma consistente.",
+      "Ejecutar pruebas más rápidas pero menos precisas.",
+      "Evitar la necesidad de diseñar casos de prueba."
+    ]
+  },
+  {
+    "pregunta": "¿Qué comando en JasperSoft Studio permite agregar una nueva fuente de datos?",
+    "respuesta": "New Data Source.",
+    "opciones": [
+      "Connect Data.",
+      "Add Database.",
+      "New Data Source."
+    ]
+  },
+  {
+    "pregunta": "¿Qué secciones de un informe permiten agregar encabezados y pies personalizados?",
+    "respuesta": "Header and Footer.",
+    "opciones": [
+      "Header and Footer.",
+      "Title and Summary.",
+      "Report Bands."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es un índice en un documento?",
+    "respuesta": "Una lista alfabética de palabras clave con sus páginas.",
+    "opciones": [
+      "Una lista alfabética de palabras clave con sus páginas.",
+      "Un resumen de los capítulos principales.",
+      "Un enlace directo a cada apartado del documento."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de ayuda permite modificar el contenido sin cambiar el código fuente?",
+    "respuesta": "Ayuda sensible al contexto con URLs flexibles.",
+    "opciones": [
+      "Ayuda sensible al contexto con URLs flexibles.",
+      "Archivos PDF con enlaces internos.",
+      "Ayuda basada en RTF."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función cumple el asistente de instalación?",
+    "respuesta": "Orientar al usuario en el proceso paso a paso.",
+    "opciones": [
+      "Generar metadatos automáticamente.",
+      "Orientar al usuario en el proceso paso a paso.",
+      "Ejecutar pruebas unitarias del software."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta es específica para pruebas unitarias en proyectos Java?",
     "respuesta": "JUnit.",
     "opciones": [
-      "TestFX.",
-      "TestNG.",
-      "JUnit."
+      "Apache JMeter.",
+      "JUnit.",
+      "Bugzilla."
     ]
   },
   {
-    "pregunta": "¿Cuál es la principal ventaja del modelo MVC en JavaFX?",
-    "respuesta": "La separación de la lógica, la vista y el modelo.",
+    "pregunta": "¿Qué función tiene el conector JDBC en JasperSoft?",
+    "respuesta": "Conectar a bases de datos.",
     "opciones": [
-      "La integración nativa con Swing.",
-      "La compatibilidad con múltiples sistemas operativos.",
-      "La separación de la lógica, la vista y el modelo."
+      "Crear informes dinámicos.",
+      "Conectar a bases de datos.",
+      "Ejecutar consultas SQL."
     ]
   },
   {
-    "pregunta": "¿Qué tipo de componente se utiliza para crear una ventana en JavaFX?",
-    "respuesta": "Stage.",
+    "pregunta": "¿Cuál es el propósito principal de un manual de usuario?",
+    "respuesta": "Facilitar el uso de la aplicación a usuarios no técnicos.",
     "opciones": [
-      "Node.",
-      "Stage.",
-      "Scene."
+      "Facilitar el uso de la aplicación a usuarios no técnicos.",
+      "Documentar las pruebas realizadas en el software.",
+      "Proporcionar una referencia técnica para desarrolladores."
     ]
   },
   {
-    "pregunta": "¿Qué paquete de JavaFX contiene las clases para controles como botones y etiquetas?",
-    "respuesta": "javafx.scene.control.",
+    "pregunta": "¿Qué permite configurar Launch4j para aplicaciones Java?",
+    "respuesta": "Incluir el JRE en la misma carpeta que el ejecutable.",
     "opciones": [
-      "javafx.scene.layout.",
-      "javafx.base.",
-      "javafx.scene.control."
+      "Diseñar interfaces gráficas interactivas.",
+      "Crear scripts para instalación en Linux.",
+      "Incluir el JRE en la misma carpeta que el ejecutable."
     ]
   },
   {
-    "pregunta": "¿Qué elemento de JavaFX actúa como contenedor principal de una escena?",
-    "respuesta": "Stage.",
+    "pregunta": "¿Qué diferencia hay entre validación y verificación en las pruebas de software?",
+    "respuesta": "La validación asegura que el sistema hace lo que el cliente quiere, mientras que la",
     "opciones": [
-      "Pane.",
-      "Scene.",
-      "Stage."
-    ]
-  },
-  {
-    "pregunta": "¿Qué control de JavaFX permite mostrar un menú desplegable de opciones?",
-    "respuesta": "ComboBox.",
-    "opciones": [
-      "TextArea.",
-      "ComboBox.",
-      "CheckBox."
-    ]
-  },
-  {
-    "pregunta": "¿Qué anotación en JavaFX conecta un elemento de FXML con su controlador?",
-    "respuesta": "@FXML.",
-    "opciones": [
-      "@FXML.",
-      "@Override.",
-      "@Inject."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta visual es utilizada para editar archivos FXML?",
-    "respuesta": "Scene Builder.",
-    "opciones": [
-      "Eclipse.",
-      "IntelliJ IDEA.",
-      "Scene Builder."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es una herramienta popular para el aprendizaje automático?",
-    "respuesta": "TensorFlow.",
-    "opciones": [
-      "Photoshop.",
-      "NetBeans.",
-      "TensorFlow."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tecnología combina elementos virtuales con el mundo real?",
-    "respuesta": "Realidad Aumentada.",
-    "opciones": [
-      "Realidad Virtual.",
-      "Reconocimiento de Voz.",
-      "Realidad Aumentada."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta de código abierto es esencial para el análisis de imágenes en tiempo real?",
-    "respuesta": "OpenCV.",
-    "opciones": [
-      "TensorFlow.",
-      "ARKit.",
-      "OpenCV."
-    ]
-  },
-  {
-    "pregunta": "¿Qué sistema permite controlar dispositivos con comandos de voz y gestos?",
-    "respuesta": "Interfaz natural.",
-    "opciones": [
-      "Interfaz de línea de comandos.",
-      "Interfaz gráfica de usuario.",
-      "Interfaz natural."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de tecnología usa sensores para interpretar gestos?",
-    "respuesta": "Interfaz Gestual.",
-    "opciones": [
-      "Interfaz Gestual.",
-      "Interfaz por Menús.",
-      "Interfaz Gráfica."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de interfaz utiliza comandos de voz para interactuar?",
-    "respuesta": "Interfaz de Voz.",
-    "opciones": [
-      "Interfaz de Línea de Comandos.",
-      "Interfaz de Voz.",
-      "Interfaz de Realidad Virtual."
-    ]
-  },
-  {
-    "pregunta": "¿Qué función principal ofrece Vosk en aplicaciones de reconocimiento de voz?",
-    "respuesta": "Reconocimiento de voz local sin conexión.",
-    "opciones": [
-      "Reconocimiento de voz local sin conexión.",
-      "Traducción en tiempo real.",
-      "Síntesis de voz natural."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta convierte texto en habla realista?",
-    "respuesta": "Amazon Polly.",
-    "opciones": [
-      "Leap Motion.",
-      "ARCore.",
-      "Amazon Polly."
-    ]
-  },
-  {
-    "pregunta": "¿Qué norma ISO está orientada a la gestión de accesibilidad en productos digitales?",
-    "respuesta": "ISO 30071-1.",
-    "opciones": [
-      "ISO 9241.",
-      "ISO 30071-1.",
-      "ISO 13407."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta permite realizar estudios de arquitectura de la información mediante pruebas de card sorting?",
-    "respuesta": "Optimal Workshop.",
-    "opciones": [
-      "Google Analytics.",
-      "Optimal Workshop.",
-      "Crazy Egg."
-    ]
-  },
-  {
-    "pregunta": "¿Qué propiedad clave define la facilidad de aprendizaje en una aplicación?",
-    "respuesta": "Efectividad.",
-    "opciones": [
-      "Efectividad.",
-      "Eficiencia.",
-      "Satisfacción."
-    ]
-  },
-  {
-    "pregunta": "¿Qué principio de accesibilidad asegura que los componentes interactivos sean usables con teclado?",
-    "respuesta": "Operable.",
-    "opciones": [
-      "Comprensible.",
-      "Perceptible.",
-      "Operable."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es un principio básico de diseño que enfatiza el uso de colores solo como complemento?",
-    "respuesta": "Principio del color como suplemento.",
-    "opciones": [
-      "Principio de consistencia inteligente.",
-      "Principio de economía del diseño.",
-      "Principio del color como suplemento."
-    ]
-  },
-  {
-    "pregunta": "¿Qué método se utiliza para medir la usabilidad con tareas reales realizadas por usuarios?",
-    "respuesta": "Test de usabilidad.",
-    "opciones": [
-      "Test exploratorio.",
-      "Test de usabilidad.",
-      "Evaluación heurística."
-    ]
-  },
-  {
-    "pregunta": "¿Qué atributo de usabilidad mide el tiempo necesario para completar una tarea tras no usar la aplicación durante un tiempo?",
-    "respuesta": "Facilidad de aprendizaje.",
-    "opciones": [
-      "Eficiencia.",
-      "Tolerancia al error.",
-      "Facilidad de aprendizaje."
-    ]
-  },
-  {
-    "pregunta": "¿Qué técnica mide la accesibilidad con usuarios reales?",
-    "respuesta": "Test de accesibilidad con usuarios.",
-    "opciones": [
-      "Test de usabilidad manual.",
-      "Test de accesibilidad con usuarios.",
-      "Evaluación heurística."
+      "No existe diferencia entre validación y verificación.",
+      "La verificación es subjetiva, mientras que la validación es técnica.",
+      "La validación asegura que el sistema hace lo que el cliente quiere, mientras que la verificación garantiza que funciona correctamente."
     ]
   }
 ]
