@@ -1,1072 +1,5 @@
 [
   {
-    "pregunta": "¿Qué clase de JasperReports Library se utiliza para exportar un informe a PDF?",
-    "respuesta": "JasperExportManager.",
-    "opciones": [
-      "JasperCompileManager.",
-      "JasperExportManager.",
-      "JasperFillManager."
-    ]
-  },
-  {
-    "pregunta": "¿Qué formato de archivo genera JasperSoft para almacenar el diseño de informes?",
-    "respuesta": "XML con extensión .jrxml.",
-    "opciones": [
-      "JSON con extensión .json.",
-      "XML con extensión .jrxml.",
-      "HTML con extensión .html."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta gráfica basada en Eclipse permite la generación de informes en tiempo de ejecución?",
-    "respuesta": "BIRT.",
-    "opciones": [
-      "BIRT.",
-      "Pentaho Designer.",
-      "JasperSoft Studio."
-    ]
-  },
-  {
-    "pregunta": "¿Qué función tiene el pie de página en un informe JasperSoft?",
-    "respuesta": "Mostrar totales de página.",
-    "opciones": [
-      "Agregar encabezados.",
-      "Mostrar totales de página.",
-      "Insertar gráficos."
-    ]
-  },
-  {
-    "pregunta": "¿Qué formato de salida en JasperSoft es más adecuado para edición posterior?",
-    "respuesta": "Excel.",
-    "opciones": [
-      "PDF.",
-      "Excel.",
-      "HTML."
-    ]
-  },
-  {
-    "pregunta": "¿Qué elemento no es esencial al crear un tutorial multimedia?",
-    "respuesta": "Una conexión a Internet estable.",
-    "opciones": [
-      "Una conexión a Internet estable.",
-      "Un software de grabación de pantalla.",
-      "Un micrófono para capturar audio."
-    ]
-  },
-  {
-    "pregunta": "¿Qué característica distingue un sistema de ayuda sensible al contexto?",
-    "respuesta": "La ayuda varía según el objeto seleccionado en la interfaz.",
-    "opciones": [
-      "Es accesible solo desde un menú principal.",
-      "La ayuda se genera automáticamente desde el código fuente.",
-      "La ayuda varía según el objeto seleccionado en la interfaz."
-    ]
-  },
-  {
-    "pregunta": "¿Qué característica hace a Visual Code útil en la creación de documentación interactiva?",
-    "respuesta": "Proporciona un entorno ligero para desarrollo HTML.",
-    "opciones": [
-      "Proporciona un entorno ligero para desarrollo HTML.",
-      "Permite edición en tiempo real de videos.",
-      "Incluye plantillas predefinidas para diagramas UML."
-    ]
-  },
-  {
-    "pregunta": "¿Qué componente debe considerarse al planificar videos formativos?",
-    "respuesta": "La calidad del sonido capturado por el micrófono.",
-    "opciones": [
-      "La calidad del sonido capturado por el micrófono.",
-      "La resolución de pantalla del usuario final.",
-      "La compatibilidad con sistemas operativos antiguos."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es la diferencia principal entre un índice y una tabla de contenidos?",
-    "respuesta": "El índice lista palabras clave, mientras que la tabla refleja la estructura del documento.",
-    "opciones": [
-      "El índice incluye números de página y la tabla no.",
-      "El índice lista palabras clave, mientras que la tabla refleja la estructura del documento.",
-      "La tabla de contenidos está al final, mientras que el índice está al inicio."
-    ]
-  },
-  {
-    "pregunta": "¿Qué es necesario para implementar ayuda sensible al contexto en JavaFX?",
-    "respuesta": "Asignar IDs de mapa a los elementos GUI.",
-    "opciones": [
-      "Crear manuales en formato PDF.",
-      "Asignar IDs de mapa a los elementos GUI.",
-      "Implementar diagramas UML de comportamiento."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta genera ficheros de ayuda en formato HTML compilado?",
-    "respuesta": "Microsoft HTML Help Workshop.",
-    "opciones": [
-      "UML Designer.",
-      "Microsoft HTML Help Workshop.",
-      "DocBook."
-    ]
-  },
-  {
-    "pregunta": "¿Qué formato de ayuda permite edición con editores de código fuente?",
-    "respuesta": "XML.",
-    "opciones": [
-      "CHM.",
-      "XML.",
-      "PDF."
-    ]
-  },
-  {
-    "pregunta": "¿Qué formato de ayuda utiliza el sistema operativo Linux para su documentación?",
-    "respuesta": "Man pages.",
-    "opciones": [
-      "PDF.",
-      "Man pages.",
-      "HTML."
-    ]
-  },
-  {
-    "pregunta": "¿Qué apartado no debe incluirse en un manual técnico?",
-    "respuesta": "Glosario para usuarios finales.",
-    "opciones": [
-      "Glosario para usuarios finales.",
-      "Pruebas realizadas al proyecto.",
-      "Programa fuente del software."
-    ]
-  },
-  {
-    "pregunta": "¿Qué ventaja tiene incluir el JRE en el mismo directorio que el ejecutable?",
-    "respuesta": "Evita problemas de compatibilidad con la versión instalada en el sistema.",
-    "opciones": [
-      "Evita problemas de compatibilidad con la versión instalada en el sistema.",
-      "Permite que el instalador sea multiplataforma.",
-      "Mejora la velocidad de ejecución de la aplicación."
-    ]
-  },
-  {
-    "pregunta": "¿Qué ventaja ofrece la distribución de software mediante servidores web?",
-    "respuesta": "Permite a los usuarios descargar aplicaciones de manera centralizada y segura.",
-    "opciones": [
-      "Permite a los usuarios descargar aplicaciones de manera centralizada y segura.",
-      "Es exclusivamente compatible con aplicaciones móviles.",
-      "Evita la necesidad de un instalador en el sistema operativo destino."
-    ]
-  },
-  {
-    "pregunta": "¿Qué parámetro se utiliza en Inno Setup para activar una instalación silenciosa?",
-    "respuesta": "SilentInstall=yes.",
-    "opciones": [
-      "InstallSilent=yes.",
-      "NoUserInput=true.",
-      "SilentInstall=yes."
-    ]
-  },
-  {
-    "pregunta": "¿Qué paso es necesario para distribuir un instalador mediante XAMPP?",
-    "respuesta": "Colocar el instalador en la carpeta htdocs del servidor.",
-    "opciones": [
-      "Configurar un script en Inno Setup.",
-      "Colocar el instalador en la carpeta htdocs del servidor.",
-      "Crear un repositorio de aplicaciones específico."
-    ]
-  },
-  {
-    "pregunta": "¿Qué característica hace a los repositorios más seguros para la distribución de software?",
-    "respuesta": "Verifican y gestionan las actualizaciones de las aplicaciones.",
-    "opciones": [
-      "No requieren conexión a internet para funcionar.",
-      "Garantizan la compatibilidad con todos los sistemas operativos.",
-      "Verifican y gestionan las actualizaciones de las aplicaciones."
-    ]
-  },
-  {
-    "pregunta": "¿Qué función cumple un desinstalador generado automáticamente en Windows?",
-    "respuesta": "Facilitar la desinstalación completa de la aplicación.",
-    "opciones": [
-      "Eliminar registros del sistema innecesarios.",
-      "Facilitar la desinstalación completa de la aplicación.",
-      "Reinstalar el software automáticamente."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta se utiliza para generar archivos JAR en Java?",
-    "respuesta": "Eclipse.",
-    "opciones": [
-      "Launch4j.",
-      "Visual Studio.",
-      "Eclipse."
-    ]
-  },
-  {
-    "pregunta": "¿Qué componente permite ejecutar aplicaciones Java en cualquier sistema",
-    "respuesta": "JAR.",
-    "opciones": [
-      "operativo?",
-      "RPM.",
-      "MSI.",
-      "JAR."
-    ]
-  },
-  {
-    "pregunta": "¿Qué se utiliza para distribuir software desde un servidor web?",
-    "respuesta": "Repositorios o tiendas de aplicaciones.",
-    "opciones": [
-      "Modelos cliente-servidor exclusivamente.",
-      "Archivos PDF descargables.",
-      "Repositorios o tiendas de aplicaciones."
-    ]
-  },
-  {
-    "pregunta": "¿Qué permite la configuración de Inno Setup?",
-    "respuesta": "Crear paquetes autoinstalables personalizables.",
-    "opciones": [
-      "Diseñar interfaces gráficas complejas.",
-      "Crear paquetes autoinstalables personalizables.",
-      "Generar certificados digitales automáticamente."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta es más adecuada para gestionar errores en un proyecto de software?",
-    "respuesta": "Bugzilla.",
-    "opciones": [
-      "NUnit.",
-      "Apache JMeter.",
-      "Bugzilla."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta permite realizar pruebas de rendimiento y carga en aplicaciones web?",
-    "respuesta": "Apache JMeter.",
-    "opciones": [
-      "JUnit.",
-      "Apache JMeter.",
-      "Bugzilla."
-    ]
-  },
-  {
-    "pregunta": "¿Qué característica tiene SonarQube en el análisis de código?",
-    "respuesta": "Realiza análisis de calidad y seguridad del código.",
-    "opciones": [
-      "Detecta errores de sintaxis exclusivamente.",
-      "Automatiza pruebas unitarias en entornos Java.",
-      "Realiza análisis de calidad y seguridad del código."
-    ]
-  },
-  {
-    "pregunta": "¿Qué función cumple XUnit en el proceso de pruebas?",
-    "respuesta": "Facilita pruebas unitarias para múltiples lenguajes de programación.",
-    "opciones": [
-      "Facilita pruebas unitarias para múltiples lenguajes de programación.",
-      "Automatiza pruebas de carga y estrés.",
-      "Permite el rastreo de errores en tiempo real."
-    ]
-  },
-  {
-    "pregunta": "¿Qué prueba asegura que los cambios en el software no afectan funcionalidades existentes?",
-    "respuesta": "Pruebas de regresión.",
-    "opciones": [
-      "Pruebas de regresión.",
-      "Pruebas de aceptación.",
-      "Pruebas de integración."
-    ]
-  },
-  {
-    "pregunta": "¿Qué permite la configuración del plugin sonar-maven-plugin en Maven?",
-    "respuesta": "Integrar análisis de calidad del código con SonarQube.",
-    "opciones": [
-      "Generar informes de rendimiento para aplicaciones web.",
-      "Automatizar las pruebas unitarias del software.",
-      "Integrar análisis de calidad del código con SonarQube."
-    ]
-  },
-  {
-    "pregunta": "¿Qué porcentaje del esfuerzo del proyecto se dedica generalmente a las pruebas?",
-    "respuesta": "30-40%.",
-    "opciones": [
-      "10-20%.",
-      "30-40%.",
-      "50-60%."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es el objetivo principal de las pruebas de software?",
-    "respuesta": "Garantizar la calidad del producto final.",
-    "opciones": [
-      "Reducir el tiempo de desarrollo.",
-      "Garantizar la calidad del producto final.",
-      "Aumentar el tamaño del equipo de desarrollo."
-    ]
-  },
-  {
-    "pregunta": "¿Qué ventaja ofrece SonarQube en el análisis de software?",
-    "respuesta": "Analiza código duplicado, calidad y vulnerabilidades de seguridad.",
-    "opciones": [
-      "Analiza código duplicado, calidad y vulnerabilidades de seguridad.",
-      "Automatiza pruebas de regresión exclusivamente en entornos Java.",
-      "Permite evaluar únicamente errores de sintaxis."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de prueba evalúa cómo se comporta un sistema más allá de sus límites normales?",
-    "respuesta": "Prueba de estrés.",
-    "opciones": [
-      "Prueba de aceptación.",
-      "Prueba de estrés.",
-      "Prueba de carga."
-    ]
-  },
-  {
-    "pregunta": "¿Qué componente se utiliza para mostrar un informe en una aplicación Swing?",
-    "respuesta": "JRViewer.",
-    "opciones": [
-      "JRViewer.",
-      "JasperView.",
-      "SwingReportViewer."
-    ]
-  },
-  {
-    "pregunta": "¿Qué formato no editable se utiliza para exportar informes desde JasperSoft?",
-    "respuesta": "PDF.",
-    "opciones": [
-      "Excel.",
-      "CSV.",
-      "PDF."
-    ]
-  },
-  {
-    "pregunta": "¿Qué clase de JasperReports Library se usa para rellenar datos en un informe?",
-    "respuesta": "JasperFillManager.",
-    "opciones": [
-      "JasperCompileManager.",
-      "JasperExportManager.",
-      "JasperFillManager."
-    ]
-  },
-  {
-    "pregunta": "¿Qué componente de JasperSoft permite añadir gráficos al informe?",
-    "respuesta": "Chart.",
-    "opciones": [
-      "Diagram.",
-      "Chart.",
-      "Graph."
-    ]
-  },
-  {
-    "pregunta": "¿Qué método en JasperReports se utiliza para compilar un informe?",
-    "respuesta": "compileReport().",
-    "opciones": [
-      "compileReport().",
-      "exportReport().",
-      "fillReport()."
-    ]
-  },
-  {
-    "pregunta": "¿Qué componente de JasperSoft permite añadir encabezados en un informe?",
-    "respuesta": "Static Text.",
-    "opciones": [
-      "Group Header.",
-      "Page Header.",
-      "Static Text."
-    ]
-  },
-  {
-    "pregunta": "¿Qué comando de JasperSoft Studio permite probar la conexión a una base de datos?",
-    "respuesta": "Test Connection.",
-    "opciones": [
-
-      "Check Connection.",
-      "Verify Connection.",
-      "Test Connection."
-    ]
-  },
-  {
-    "pregunta": "¿Qué formato de archivo utiliza JasperSoft para definir la estructura de un informe?",
-    "respuesta": ".jrxml.",
-    "opciones": [
-      ".json.",
-      ".xml.",
-      ".jrxml."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es la función principal de OBS Studio en la creación de documentación?",
-    "respuesta": "Capturar y editar videos para simulaciones.",
-    "opciones": [
-      "Gestionar bases de datos documentales.",
-      "Capturar y editar videos para simulaciones.",
-      "Diseñar interfaces gráficas interactivas."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta se usa comúnmente para gestionar una intranet de documentos?",
-    "respuesta": "LAMP sobre un servidor Ubuntu.",
-    "opciones": [
-      "Microsoft SQL Server.",
-      "Visual Studio Code.",
-      "LAMP sobre un servidor Ubuntu."
-    ]
-  },
-  {
-    "pregunta": "¿Qué formato de ayuda es común en sistemas Linux?",
-    "respuesta": "Man pages.",
-    "opciones": [
-      "PDF.",
-      "CHM.",
-      "Man pages."
-    ]
-  },
-  {
-    "pregunta": "¿Qué beneficio ofrece la ayuda sensible al contexto?",
-    "respuesta": "Muestra información relevante según el lugar donde se encuentra el usuario.",
-    "opciones": [
-      "Permite instalar aplicaciones automáticamente.",
-      "Muestra información relevante según el lugar donde se encuentra el usuario.",
-      "Es un sistema de seguridad para aplicaciones."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta de captura permite editar en tiempo real las imágenes capturadas?",
-    "respuesta": "LightShot.",
-    "opciones": [
-      "LightShot.",
-      "OBS Studio.",
-      "Snipping Tool."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta multimedia es esencial para generar tutoriales interactivos?",
-    "respuesta": "Software de edición de videos.",
-    "opciones": [
-      "Software de edición de videos.",
-      "Un editor de texto enriquecido.",
-      "Un IDE de desarrollo de software."
-    ]
-  },
-  {
-    "pregunta": "¿Qué método de distribución permite instalar aplicaciones directamente en dispositivos específicos?",
-    "respuesta": "Distribución Ad-Hoc.",
-    "opciones": [
-      "Repositorios.",
-      "Distribución Ad-Hoc.",
-      "Sitios Web."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta de Windows se utiliza para firmar digitalmente los instaladores?",
-    "respuesta": "signtool.",
-    "opciones": [
-      "signtool.",
-      "Inno Setup.",
-      "XAMPP."
-    ]
-  },
-  {
-    "pregunta": "¿Qué se incluye en la fase de análisis del desarrollo de software?",
-    "respuesta": "La definición de requisitos del proyecto.",
-    "opciones": [
-      "La definición de requisitos del proyecto.",
-      "La distribución del software.",
-      "La creación de paquetes autoinstalables."
-    ]
-  },
-  {
-    "pregunta": "¿Qué objetivo tiene la distribución de aplicaciones?",
-    "respuesta": "Preparar el software para su instalación en dispositivos de usuarios finales.",
-    "opciones": [
-      "Realizar pruebas de compatibilidad.",
-      "Diseñar interfaces gráficas avanzadas.",
-      "Preparar el software para su instalación en dispositivos de usuarios finales."
-    ]
-  },
-  {
-    "pregunta": "¿Qué hace la configuración 'SilentInstall=yes' en Inno Setup?",
-    "respuesta": "Permite una instalación sin intervención del usuario.",
-    "opciones": [
-      "Evita la creación de un desinstalador.",
-      "Mejora la compatibilidad con otros sistemas operativos.",
-      "Permite una instalación sin intervención del usuario."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es el propósito principal de las pruebas de regresión?",
-    "respuesta": "Detectar errores introducidos por cambios recientes en el software.",
-    "opciones": [
-      "Verificar el rendimiento del sistema bajo carga extrema.",
-      "Detectar errores introducidos por cambios recientes en el software.",
-      "Evaluar la interfaz gráfica del sistema."
-    ]
-  },
-  {
-    "pregunta": "¿Qué es un caso de prueba?",
-    "respuesta": "Una simulación de uso para evaluar errores potenciales.",
-    "opciones": [
-      "Un informe del progreso del desarrollo.",
-      "Una descripción de la estructura del software.",
-      "Una simulación de uso para evaluar errores potenciales."
-    ]
-  },
-  {
-    "pregunta": "¿Qué es una prueba beta?",
-    "respuesta": "Una prueba realizada por el cliente en su entorno.",
-    "opciones": [
-      "Una prueba funcional realizada por el equipo de desarrollo.",
-      "Un análisis de la velocidad del sistema bajo carga.",
-      "Una prueba realizada por el cliente en su entorno."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es una limitación de las pruebas de software?",
-    "respuesta": "No pueden asegurar que el software esté completamente libre de errores.",
-    "opciones": [
-      "Son siempre automatizadas.",
-      "Garantizan la ausencia total de errores.",
-      "No pueden asegurar que el software esté completamente libre de errores."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de prueba evalúa el tiempo de respuesta del sistema bajo carga?",
-    "respuesta": "Prueba de rendimiento.",
-    "opciones": [
-      "Prueba de estrés.",
-      "Prueba de rendimiento.",
-      "Prueba de resistencia."
-    ]
-  },
-  {
-    "pregunta": "¿Qué paquete de JasperReports incluye clases específicas para exportar informes a formatos personalizados?",
-    "respuesta": "net.sf.jasperreports.engine.export.",
-    "opciones": [
-      "net.sf.jasperreports.engine.export.",
-      "net.sf.jasperreports.engine.",
-      "net.sf.jasperreports.chart."
-    ]
-  },
-  {
-    "pregunta": "¿Qué campo permite agregar el número de página actual en un informe de JasperSoft?",
-    "respuesta": "Page Number.",
-    "opciones": [
-
-      "Current Page.",
-      "Page Number.",
-      "Page Counter."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta permite generar informes y está escrita completamente en Java?",
-    "respuesta": "JasperSoft.",
-    "opciones": [
-      "JasperSoft.",
-      "Crystal Reports.",
-      "Pentaho."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de agrupación permite calcular totales y subtotales en JasperSoft?",
-    "respuesta": "Group Bands.",
-    "opciones": [
-      "Summarized Fields.",
-      "Aggregated Sections.",
-      "Group Bands."
-    ]
-  },
-  {
-    "pregunta": "¿Qué parámetro permite la comunicación entre el informe y el usuario?",
-    "respuesta": "Parameter.",
-    "opciones": [
-      "Variable.",
-      "Parameter.",
-      "Field."
-    ]
-  },
-  {
-    "pregunta": "¿Qué formato es típico para ficheros de ayuda en Windows?",
-    "respuesta": ".CHM",
-    "opciones": [
-      ".CHM",
-      ".RTF",
-      ".TXT"
-    ]
-  },
-  {
-    "pregunta": "¿Qué característica debe incluir un manual técnico?",
-    "respuesta": "Información sobre la estrategia de pruebas realizadas.",
-    "opciones": [
-      "Un glosario de términos técnicos.",
-      "Información sobre la estrategia de pruebas realizadas.",
-      "Una sección de preguntas frecuentes."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta es útil para crear una intranet básica para documentación?",
-    "respuesta": "LAMP sobre Ubuntu Server.",
-    "opciones": [
-      "Microsoft Office.",
-      "Visual Studio Code.",
-      "LAMP sobre Ubuntu Server."
-    ]
-  },
-  {
-    "pregunta": "¿Qué permite la personalización de un instalador con Inno Setup?",
-    "respuesta": "Definir logotipos, idiomas y botones del instalador.",
-    "opciones": [
-      "Agregar certificados de seguridad avanzados.",
-      "Definir logotipos, idiomas y botones del instalador.",
-      "Crear bases de datos internas para el software."
-    ]
-  },
-  {
-    "pregunta": "¿Qué define a una instalación desatendida?",
-    "respuesta": "Se ejecuta sin intervención del usuario.",
-    "opciones": [
-      "Se ejecuta sin intervención del usuario.",
-      "Solo puede realizarla un técnico especializado.",
-      "Requiere confirmación manual para cada paso."
-    ]
-  },
-  {
-    "pregunta": "¿Qué es un paquete MSI?",
-    "respuesta": "Un formato de archivo de instalación para sistemas Windows.",
-    "opciones": [
-      "Un archivo para la distribución de aplicaciones en Linux.",
-      "Un archivo de datos en formato XML.",
-      "Un formato de archivo de instalación para sistemas Windows."
-    ]
-  },
-  {
-    "pregunta": "¿Qué debe hacerse antes de generar un JAR?",
-    "respuesta": "Comprobar que están todas las librerías necesarias.",
-    "opciones": [
-      "Comprobar que están todas las librerías necesarias.",
-      "Configurar las variables de entorno globales.",
-      "Crear un script de instalación en Inno Setup."
-    ]
-  },
-  {
-    "pregunta": "¿Qué paso se realiza al crear un asistente de instalación?",
-    "respuesta": "Definir el idioma de la instalación.",
-    "opciones": [
-      "Definir el idioma de la instalación.",
-      "Configurar el entorno de desarrollo.",
-      "Incluir pruebas unitarias en el paquete."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de pruebas evalúa cómo un sistema maneja grandes volúmenes de datos?",
-    "respuesta": "Pruebas de volumen.",
-    "opciones": [
-      "Pruebas de resistencia.",
-      "Pruebas de estrés.",
-      "Pruebas de volumen."
-    ]
-  },
-  {
-    "pregunta": "¿Qué es una prueba unitaria?",
-    "respuesta": "Verificar el funcionamiento correcto de un módulo específico.",
-    "opciones": [
-      "Analizar el rendimiento del sistema completo.",
-      "Verificar el funcionamiento correcto de un módulo específico.",
-      "Comprobar la integración de todos los módulos."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de pruebas se centra en la calidad de la experiencia del usuario?",
-    "respuesta": "Pruebas de usabilidad.",
-    "opciones": [
-      "Pruebas de usabilidad.",
-      "Pruebas de integración.",
-      "Pruebas de regresión."
-    ]
-  },
-  {
-    "pregunta": "¿Qué parámetro en la configuración del gráfico en JasperSoft se utiliza para agrupar datos?",
-    "respuesta": "resetGroup.",
-    "opciones": [
-      "resetGroup.",
-      "Series.",
-      "incrementType."
-    ]
-  },
-  {
-    "pregunta": "¿Qué atributo del dataset define el tipo de incremento de un gráfico?",
-    "respuesta": "incrementType.",
-    "opciones": [
-      "resetType.",
-      "incrementGroup.",
-      "incrementType."
-    ]
-  },
-  {
-    "pregunta": "¿Qué funcionalidad permite JasperSoft al incluir gráficos en los informes?",
-    "respuesta": "Visualización interactiva de datos.",
-    "opciones": [
-      "Visualización interactiva de datos.",
-      "Generación automática de bases de datos.",
-      "Ejecución de consultas SQL."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de informe es más adecuado para aplicaciones distribuidas?",
-    "respuesta": "Informes no incrustados.",
-    "opciones": [
-      "Informes no incrustados.",
-      "Informes en tiempo real.",
-      "Informes incrustados."
-    ]
-  },
-  {
-    "pregunta": "¿Qué secciones de JasperSoft se usan para mostrar el cuerpo del informe?",
-    "respuesta": "Detail.",
-    "opciones": [
-      "Detail.",
-      "Summary.",
-      "Group Header."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es una ventaja clave del uso de HTML para documentación técnica?",
-    "respuesta": "La posibilidad de incorporar elementos multimedia interactivos.",
-    "opciones": [
-      "La facilidad para convertir archivos en ejecutables.",
-      "La capacidad de ejecutar directamente en cualquier dispositivo.",
-      "La posibilidad de incorporar elementos multimedia interactivos."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es una característica de los ficheros de ayuda en HTML?",
-    "respuesta": "Pueden incluir elementos multimedia y ser traducidos fácilmente.",
-    "opciones": [
-      "Pueden incluir elementos multimedia y ser traducidos fácilmente.",
-      "Son exclusivos para usuarios expertos.",
-      "Solo se usan en sistemas operativos Linux."
-    ]
-  },
-  {
-    "pregunta": "¿Qué ventaja tiene el formato RTF para ficheros de ayuda?",
-    "respuesta": "Es fácil de manejar y no propaga virus.",
-    "opciones": [
-      "Permite crear interfaces gráficas avanzadas.",
-      "Es fácil de manejar y no propaga virus.",
-      "Solo puede ser leído en sistemas Windows."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de documento se utiliza para planificar pruebas de software?",
-    "respuesta": "Cuaderno de carga en el manual técnico.",
-    "opciones": [
-      "Guía rápida de instalación.",
-      "Manual de usuario.",
-      "Cuaderno de carga en el manual técnico."
-    ]
-  },
-  {
-    "pregunta": "¿Qué característica tienen los paquetes autoinstalables?",
-    "respuesta": "Simplifican la instalación con mínima interacción del usuario.",
-    "opciones": [
-      "Requieren asistencia técnica para su instalación.",
-      "Simplifican la instalación con mínima interacción del usuario.",
-      "Son exclusivos para sistemas Linux."
-    ]
-  },
-  {
-    "pregunta": "¿Qué parámetro puede personalizarse con Inno Setup?",
-    "respuesta": "La configuración de directorios.",
-    "opciones": [
-      "La resolución de pantalla.",
-      "La compatibilidad con Linux.",
-      "La configuración de directorios."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es el primer paso para generar un JAR en Eclipse?",
-    "respuesta": "Definir la clase main de la aplicación.",
-    "opciones": [
-      "Crear un script de instalación.",
-      "Definir la clase main de la aplicación.",
-      "Configurar la base de datos MySQL."
-    ]
-  },
-  {
-    "pregunta": "¿Qué enfoque de pruebas de integración utiliza simuladores para módulos de bajo nivel?",
-    "respuesta": "Pruebas de integración ascendentes.",
-    "opciones": [
-      "Pruebas de integración descendentes.",
-      "Pruebas de integración ascendentes.",
-      "Pruebas de regresión."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de datos se utilizan en las pruebas de caja negra?",
-    "respuesta": "Datos correctos, erróneos y extremos.",
-    "opciones": [
-      "Exclusivamente valores predeterminados.",
-      "Datos correctos, erróneos y extremos.",
-      "Solamente datos correctos."
-    ]
-  },
-  {
-    "pregunta": "¿Qué caracteriza a las pruebas de caja negra?",
-    "respuesta": "Evalúan el sistema a través de su interfaz sin examinar su funcionamiento interno.",
-    "opciones": [
-      "Analizan la estructura interna del código.",
-      "Evalúan el sistema a través de su interfaz sin examinar su funcionamiento interno.",
-      "Verifican únicamente las condiciones de los bucles y sentencias."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de datos se utilizan en pruebas de caja negra?",
-    "respuesta": "Datos válidos, inválidos y extremos.",
-    "opciones": [
-      "Exclusivamente valores predeterminados.",
-      "Solamente datos válidos.",
-      "Datos válidos, inválidos y extremos."
-    ]
-  },
-  {
-    "pregunta": "¿Qué opción es adecuada para trabajar con múltiples fuentes de datos en un",
-    "respuesta": "BIRT.",
-    "opciones": [
-      "informe?",
-      "BIRT.",
-      "Crystal Reports.",
-      "JasperSoft Studio."
-    ]
-  },
-  {
-    "pregunta": "¿Qué componente de JasperSoft permite definir la consulta SQL del informe?",
-    "respuesta": "Dataset and Query.",
-    "opciones": [
-      "Report Query.",
-      "Query Manager.",
-      "Dataset and Query."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de dato se utiliza para calcular valores agrupados en JasperSoft?",
-    "respuesta": "Variables.",
-    "opciones": [
-      "Aggregated Fields.",
-      "Variables.",
-      "Static Text."
-    ]
-  },
-  {
-    "pregunta": "¿Qué es un fichero de ayuda?",
-    "respuesta": "Un documento para guiar a los usuarios de una aplicación.",
-    "opciones": [
-      "Un software para diseñar interfaces gráficas.",
-      "Un archivo para almacenar datos de usuarios.",
-      "Un documento para guiar a los usuarios de una aplicación."
-    ]
-  },
-  {
-    "pregunta": "¿Qué función cumple la tabla de contenidos en un documento?",
-    "respuesta": "Reflejar la estructura y secciones del documento.",
-    "opciones": [
-      "Reflejar la estructura y secciones del documento.",
-      "Mostrar palabras clave del texto.",
-      "Resumir el contenido del documento en una página."
-    ]
-  },
-  {
-    "pregunta": "¿Qué se incluye típicamente en una guía rápida de usuario?",
-    "respuesta": "Aspectos clave como instalación y uso básico.",
-    "opciones": [
-      "Instrucciones detalladas para desarrolladores.",
-      "Aspectos clave como instalación y uso básico.",
-      "Un resumen de todas las funcionalidades del software."
-    ]
-  },
-  {
-    "pregunta": "¿Qué fase incluye la validación de los módulos desarrollados?",
-    "respuesta": "Integración y pruebas.",
-    "opciones": [
-      "Desarrollo.",
-      "Integración y pruebas.",
-      "Diseño."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta es útil para personalizar la instalación en Windows?",
-    "respuesta": "Inno Setup.",
-    "opciones": [
-      "Inno Setup.",
-      "DocBook.",
-      "Launch4j."
-    ]
-  },
-  {
-    "pregunta": "¿Qué permite Launch4j en el proceso de instalación?",
-    "respuesta": "Crear ejecutables a partir de archivos JAR.",
-    "opciones": [
-      "Diseñar interfaces gráficas interactivas.",
-      "Crear ejecutables a partir de archivos JAR.",
-      "Generar paquetes DEB para Linux."
-    ]
-  },
-  {
-    "pregunta": "¿Qué fase asegura que el software cumple con los requisitos definidos?",
-    "respuesta": "Validación.",
-    "opciones": [
-      "Validación.",
-      "Diseño.",
-      "Análisis."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de pruebas se realiza después de integrar todos los módulos de una",
-    "respuesta": "Pruebas de sistema.",
-    "opciones": [
-      "aplicación?",
-      "Pruebas unitarias.",
-      "Pruebas de sistema.",
-      "Pruebas de carga."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta permite realizar análisis de calidad del código fuente?",
-    "respuesta": "Sonarqube.",
-    "opciones": [
-      "JUnit.",
-      "Bugzilla.",
-      "Sonarqube."
-    ]
-  },
-  {
-    "pregunta": "¿Qué ventaja tiene JasperSoft respecto a otras herramientas de informes?",
-    "respuesta": "Genera informes en múltiples formatos.",
-    "opciones": [
-      "Es compatible con Visual Basic.",
-      "Genera informes en múltiples formatos.",
-      "No requiere conexión a bases de datos."
-    ]
-  },
-  {
-    "pregunta": "¿Qué componente en JasperSoft Studio se utiliza para mostrar subtotales y totales en un informe?",
-    "respuesta": "Summary Band.",
-    "opciones": [
-      "Footer Band.",
-      "Summary Band.",
-      "Detail Band."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta permite gestionar librerías externas en JasperSoft Studio?",
-    "respuesta": "Java Build Path.",
-    "opciones": [
-      "Java Build Path.",
-      "External Resources.",
-      "Library Manager."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es la función principal de los ficheros de ayuda?",
-    "respuesta": "Ayudar a los usuarios a utilizar y comprender la aplicación.",
-    "opciones": [
-      "Ayudar a los usuarios a utilizar y comprender la aplicación.",
-      "Generar gráficos de rendimiento.",
-      "Documentar la codificación interna del software."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta ayuda a generar documentación técnica reutilizable?",
-    "respuesta": "DocBook.",
-    "opciones": [
-      "HTML Help Workshop.",
-      "Draw.io.",
-      "DocBook."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta puede incluir un logotipo en un instalador?",
-    "respuesta": "Inno Setup.",
-    "opciones": [
-      "Launch4j.",
-      "Inno Setup.",
-      "Eclipse."
-    ]
-  },
-  {
-    "pregunta": "¿Qué se incluye en un paquete autoinstalable?",
-    "respuesta": "Un ejecutable para el sistema operativo y documentación asociada.",
-    "opciones": [
-      "Un ejecutable para el sistema operativo y documentación asociada.",
-      "Un manual detallado de mantenimiento.",
-      "Una copia de seguridad de la aplicación."
-    ]
-  },
-  {
-    "pregunta": "¿Qué caracteriza a las pruebas alfa?",
-    "respuesta": "Se realizan en el entorno del desarrollador con supervisión.",
-    "opciones": [
-      "Se realizan en el entorno del desarrollador con supervisión.",
-      "Evalúan la integración de todos los módulos del sistema.",
-      "Se realizan en el entorno del cliente sin supervisión."
-    ]
-  },
-  {
-    "pregunta": "¿Qué asegura una buena documentación de las pruebas?",
-    "respuesta": "Proporcionar un registro claro para auditorías y seguimientos.",
-    "opciones": [
-      "Proporcionar un registro claro para auditorías y seguimientos.",
-      "Evitar errores humanos durante las pruebas manuales.",
-      "Reducir el tiempo necesario para pruebas futuras."
-    ]
-  },
-  {
-    "pregunta": "¿Qué pruebas se realizan antes de liberar un programa para explotación?",
-    "respuesta": "Pruebas funcionales y no funcionales.",
-    "opciones": [
-      "Pruebas funcionales y no funcionales.",
-      "Pruebas de mantenimiento.",
-      "Pruebas de sistema."
-    ]
-  },
-  {
-    "pregunta": "¿Qué campo permite incluir la fecha actual en un informe?",
-    "respuesta": "Current Date.",
-    "opciones": [
-      "Static Date.",
-      "Report Date.",
-      "Current Date."
-    ]
-  },
-  {
-    "pregunta": "¿Qué es DocBook?",
-    "respuesta": "Un lenguaje de marcas para documentación técnica.",
-    "opciones": [
-      "Un programa para edición de video.",
-      "Un lenguaje de marcas para documentación técnica.",
-      "Una herramienta para creación de UML."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de ayuda proporciona JavaHelp?",
-    "respuesta": "Ayuda sensible al contexto.",
-    "opciones": [
-      "Guías de usuario con gráficos avanzados.",
-      "Ayuda sensible al contexto.",
-      "Ayuda basada en texto enriquecido."
-    ]
-  },
-  {
-    "pregunta": "¿Qué característica define a un diagrama UML estructural?",
-    "respuesta": "Representa la estructura de la aplicación en un momento dado.",
-    "opciones": [
-      "Describe los estados de la aplicación.",
-      "Representa la estructura de la aplicación en un momento dado.",
-      "Modela interacciones entre componentes."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta se utiliza para crear ejecutables en sistemas Windows a partir de JAR?",
-    "respuesta": "Launch4j.",
-    "opciones": [
-      "LightShot.",
-      "Launch4j.",
-      "Inno Setup."
-    ]
-  },
-  {
     "pregunta": "¿Qué paso es necesario antes de ejecutar un archivo JAR?",
     "respuesta": "Instalar el JRE en el sistema operativo.",
     "opciones": [
@@ -1076,255 +9,21 @@
     ]
   },
   {
-    "pregunta": "¿Qué se evalúa en una prueba de validación?",
-    "respuesta": "Que el sistema cumple las especificaciones del cliente.",
-    "opciones": [
-      "La estructura interna del código.",
-      "La velocidad del sistema bajo carga.",
-      "Que el sistema cumple las especificaciones del cliente."
-    ]
-  },
-  {
-    "pregunta": "¿Qué asegura la verificación en el proceso de pruebas?",
-    "respuesta": "Que el sistema hace lo que debe hacer técnicamente.",
-    "opciones": [
-      "Que el sistema hace lo que debe hacer técnicamente.",
-      "Que los usuarios finales aprueben el sistema.",
-      "Que la interfaz sea visualmente atractiva."
-    ]
-  },
-  {
-    "pregunta": "¿Qué se debe incluir en un buen caso de prueba?",
-    "respuesta": "Entradas, condiciones de ejecución y resultados esperados.",
-    "opciones": [
-      "La estructura completa del código.",
-      "Entradas, condiciones de ejecución y resultados esperados.",
-      "Una descripción general del sistema."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta de pruebas está diseñada para simular múltiples usuarios concurrentes?",
-    "respuesta": "Apache JMeter.",
-    "opciones": [
-      "NUnit.",
-      "XUnit.",
-      "Apache JMeter."
-    ]
-  },
-  {
-    "pregunta": "¿Qué comando permite agregar una nueva fuente de datos en JasperSoft Studio?",
-    "respuesta": "New Data Adapter.",
-    "opciones": [
-      "Add Data Source.",
-      "Connect Database.",
-      "New Data Adapter."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es un ejemplo de sistema de búsqueda estructurado?",
-    "respuesta": "Bases de datos documentales.",
-    "opciones": [
-      "Bases de datos documentales.",
-      "Listas de referencias al final de un documento.",
-      "Motores de búsqueda como Google."
-    ]
-  },
-  {
-    "pregunta": "¿Qué formato de archivo es específico para Java?",
-    "respuesta": "JAR.",
-    "opciones": [
-      "MSI.",
-      "RPM.",
-      "JAR."
-    ]
-  },
-  {
-    "pregunta": "¿Qué incluye el metadata de configuración de un instalador?",
-    "respuesta": "El nombre de la aplicación, versión y autor.",
-    "opciones": [
-      "Las pruebas de integración realizadas.",
-      "El esquema de base de datos utilizado.",
-      "El nombre de la aplicación, versión y autor."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de prueba asegura que una aplicación maneja correctamente entradas incorrectas?",
-    "respuesta": "Prueba de robustez.",
-    "opciones": [
-      "Prueba de robustez.",
-      "Prueba de regresión.",
-      "Prueba de resistencia."
-    ]
-  },
-  {
-    "pregunta": "¿Qué se requiere para ejecutar pruebas con SonarQube?",
-    "respuesta": "Generar un token y configurar el pom.xml del proyecto.",
-    "opciones": [
-      "Ejecutar el software directamente desde su archivo descargado.",
-      "Configurar exclusivamente la interfaz de usuario del proyecto.",
-      "Generar un token y configurar el pom.xml del proyecto."
-    ]
-  },
-  {
-    "pregunta": "¿Qué ventaja tiene el uso de gráficos en JasperSoft?",
-    "respuesta": "Facilitan la interpretación visual de datos.",
-    "opciones": [
-      "Facilitan la interpretación visual de datos.",
-      "Mejoran el rendimiento del servidor.",
-      "Reducen el tamaño del informe."
-    ]
-  },
-  {
-    "pregunta": "¿Qué ventaja ofrece la exportación de informes en formato PDF desde JasperSoft?",
-    "respuesta": "Compatibilidad universal.",
-    "opciones": [
-      "Edición directa.",
-      "Compatibilidad universal.",
-      "Velocidad de generación."
-    ]
-  },
-  {
-    "pregunta": "¿Cuál es una característica de un manual de instalación?",
-    "respuesta": "Incluir normas de seguridad física y acceso a la información.",
-    "opciones": [
-      "Detallar los atributos de las clases utilizadas en el desarrollo.",
-      "Proporcionar una sección de preguntas frecuentes.",
-      "Incluir normas de seguridad física y acceso a la información."
-    ]
-  },
-  {
-    "pregunta": "¿Qué beneficio tiene el uso de UML en el desarrollo de software?",
-    "respuesta": "Documentar visualmente sistemas complejos.",
-    "opciones": [
-      "Reducir el tamaño de los manuales de usuario.",
-      "Documentar visualmente sistemas complejos.",
-      "Simplificar la edición de código fuente."
-    ]
-  },
-  {
-    "pregunta": "¿Qué ventaja tiene la instalación desde un servidor web?",
-    "respuesta": "Permite actualizaciones centralizadas y accesibilidad desde cualquier lugar.",
-    "opciones": [
-      "Garantiza que las aplicaciones siempre funcionen sin conexión.",
-      "Permite actualizaciones centralizadas y accesibilidad desde cualquier lugar.",
-      "Reduce la necesidad de pruebas de compatibilidad del software."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta genera un instalador a partir de un JAR?",
-    "respuesta": "Launch4j.",
-    "opciones": [
-      "Launch4j.",
-      "LightShot.",
-      "Eclipse."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta permite crear subinformes dentro de JasperSoft Studio?",
-    "respuesta": "Subreport Wizard.",
-    "opciones": [
-      "Report Builder.",
-      "Subreport Wizard.",
-      "Nested Reports."
-    ]
-  },
-  {
-    "pregunta": "¿Qué método se utiliza para importar un conector MySQL en JasperSoft?",
-    "respuesta": "Add External Jars.",
-    "opciones": [
-      "Add External Jars.",
-      "Import JDBC.",
-      "Load Connector."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta es adecuada para crear diagramas UML y es de código abierto?",
-    "respuesta": "StarUML.",
-    "opciones": [
-      "StarUML.",
-      "Microsoft Visio.",
-      "Draw.io."
-    ]
-  },
-  {
     "pregunta": "¿Qué ventaja tiene un modelo cliente-servidor en la distribución de software?",
     "respuesta": "Reduce los problemas asociados al sistema operativo.",
     "opciones": [
-      "Permite ejecutar aplicaciones sin conexión a internet.",
       "Simplifica la creación de paquetes MSI.",
+      "Permite ejecutar aplicaciones sin conexión a internet.",
       "Reduce los problemas asociados al sistema operativo."
     ]
   },
   {
-    "pregunta": "¿Qué es necesario para ejecutar un archivo JAR?",
-    "respuesta": "Instalar el JRE en el sistema operativo.",
+    "pregunta": "¿Qué es un fichero de ayuda?",
+    "respuesta": "Un documento para guiar a los usuarios de una aplicación.",
     "opciones": [
-      "Crear un paquete autoinstalable.",
-      "Configurar las pruebas unitarias en el código.",
-      "Instalar el JRE en el sistema operativo."
-    ]
-  },
-  {
-    "pregunta": "¿Qué permite la prueba automatizada frente a la prueba manual?",
-    "respuesta": "Reducir errores humanos y repetir pruebas de forma consistente.",
-    "opciones": [
-      "Reducir errores humanos y repetir pruebas de forma consistente.",
-      "Ejecutar pruebas más rápidas pero menos precisas.",
-      "Evitar la necesidad de diseñar casos de prueba."
-    ]
-  },
-  {
-    "pregunta": "¿Qué comando en JasperSoft Studio permite agregar una nueva fuente de datos?",
-    "respuesta": "New Data Source.",
-    "opciones": [
-      "Connect Data.",
-      "Add Database.",
-      "New Data Source."
-    ]
-  },
-  {
-    "pregunta": "¿Qué secciones de un informe permiten agregar encabezados y pies personalizados?",
-    "respuesta": "Header and Footer.",
-    "opciones": [
-      "Header and Footer.",
-      "Title and Summary.",
-      "Report Bands."
-    ]
-  },
-  {
-    "pregunta": "¿Qué es un índice en un documento?",
-    "respuesta": "Una lista alfabética de palabras clave con sus páginas.",
-    "opciones": [
-      "Una lista alfabética de palabras clave con sus páginas.",
-      "Un resumen de los capítulos principales.",
-      "Un enlace directo a cada apartado del documento."
-    ]
-  },
-  {
-    "pregunta": "¿Qué tipo de ayuda permite modificar el contenido sin cambiar el código fuente?",
-    "respuesta": "Ayuda sensible al contexto con URLs flexibles.",
-    "opciones": [
-      "Ayuda sensible al contexto con URLs flexibles.",
-      "Archivos PDF con enlaces internos.",
-      "Ayuda basada en RTF."
-    ]
-  },
-  {
-    "pregunta": "¿Qué función cumple el asistente de instalación?",
-    "respuesta": "Orientar al usuario en el proceso paso a paso.",
-    "opciones": [
-      "Generar metadatos automáticamente.",
-      "Orientar al usuario en el proceso paso a paso.",
-      "Ejecutar pruebas unitarias del software."
-    ]
-  },
-  {
-    "pregunta": "¿Qué herramienta es específica para pruebas unitarias en proyectos Java?",
-    "respuesta": "JUnit.",
-    "opciones": [
-      "Apache JMeter.",
-      "JUnit.",
-      "Bugzilla."
+      "Un archivo para almacenar datos de usuarios.",
+      "Un documento para guiar a los usuarios de una aplicación.",
+      "Un software para diseñar interfaces gráficas."
     ]
   },
   {
@@ -1337,6 +36,1122 @@
     ]
   },
   {
+    "pregunta": "¿Qué secciones de JasperSoft se usan para mostrar el cuerpo del informe?",
+    "respuesta": "Detail.",
+    "opciones": [
+      "Detail.",
+      "Summary.",
+      "Group Header."
+    ]
+  },
+  {
+    "pregunta": "¿Qué apartado no debe incluirse en un manual técnico?",
+    "respuesta": "Glosario para usuarios finales.",
+    "opciones": [
+      "Glosario para usuarios finales.",
+      "Programa fuente del software.",
+      "Pruebas realizadas al proyecto."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente se utiliza para mostrar un informe en una aplicación Swing?",
+    "respuesta": "JRViewer.",
+    "opciones": [
+      "JRViewer.",
+      "SwingReportViewer.",
+      "JasperView."
+    ]
+  },
+  {
+    "pregunta": "¿Qué caracteriza a las pruebas alfa?",
+    "respuesta": "Se realizan en el entorno del desarrollador con supervisión.",
+    "opciones": [
+      "Se realizan en el entorno del desarrollador con supervisión.",
+      "Evalúan la integración de todos los módulos del sistema.",
+      "Se realizan en el entorno del cliente sin supervisión."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función cumple un desinstalador generado automáticamente en Windows?",
+    "respuesta": "Facilitar la desinstalación completa de la aplicación.",
+    "opciones": [
+      "Eliminar registros del sistema innecesarios.",
+      "Facilitar la desinstalación completa de la aplicación.",
+      "Reinstalar el software automáticamente."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es un ejemplo de sistema de búsqueda estructurado?",
+    "respuesta": "Bases de datos documentales.",
+    "opciones": [
+      "Motores de búsqueda como Google.",
+      "Listas de referencias al final de un documento.",
+      "Bases de datos documentales."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de pruebas se centra en la calidad de la experiencia del usuario?",
+    "respuesta": "Pruebas de usabilidad.",
+    "opciones": [
+      "Pruebas de usabilidad.",
+      "Pruebas de integración.",
+      "Pruebas de regresión."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente en JasperSoft Studio se utiliza para mostrar subtotales y totales en un informe?",
+    "respuesta": "Summary Band.",
+    "opciones": [
+      "Footer Band.",
+      "Summary Band.",
+      "Detail Band."
+    ]
+  },
+  {
+    "pregunta": "¿Qué debe hacerse antes de generar un JAR?",
+    "respuesta": "Comprobar que están todas las librerías necesarias.",
+    "opciones": [
+      "Crear un script de instalación en Inno Setup.",
+      "Comprobar que están todas las librerías necesarias.",
+      "Configurar las variables de entorno globales."
+    ]
+  },
+  {
+    "pregunta": "¿Qué prueba asegura que los cambios en el software no afectan funcionalidades existentes?",
+    "respuesta": "Pruebas de regresión.",
+    "opciones": [
+      "Pruebas de integración.",
+      "Pruebas de regresión.",
+      "Pruebas de aceptación."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de documento se utiliza para planificar pruebas de software?",
+    "respuesta": "Cuaderno de carga en el manual técnico.",
+    "opciones": [
+      "Cuaderno de carga en el manual técnico.",
+      "Manual de usuario.",
+      "Guía rápida de instalación."
+    ]
+  },
+  {
+    "pregunta": "¿Qué fase asegura que el software cumple con los requisitos definidos?",
+    "respuesta": "Validación.",
+    "opciones": [
+      "Análisis.",
+      "Validación.",
+      "Diseño."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es necesario para ejecutar un archivo JAR?",
+    "respuesta": "Instalar el JRE en el sistema operativo.",
+    "opciones": [
+      "Configurar las pruebas unitarias en el código.",
+      "Instalar el JRE en el sistema operativo.",
+      "Crear un paquete autoinstalable."
+    ]
+  },
+  {
+    "pregunta": "¿Qué se evalúa en una prueba de validación?",
+    "respuesta": "Que el sistema cumple las especificaciones del cliente.",
+    "opciones": [
+      "Que el sistema cumple las especificaciones del cliente.",
+      "La estructura interna del código.",
+      "La velocidad del sistema bajo carga."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato es típico para ficheros de ayuda en Windows?",
+    "respuesta": ".CHM",
+    "opciones": [
+      ".TXT",
+      ".RTF",
+      ".CHM"
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente de JasperSoft permite definir la consulta SQL del informe?",
+    "respuesta": "Dataset and Query.",
+    "opciones": [
+      "Query Manager.",
+      "Dataset and Query.",
+      "Report Query."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica hace a Visual Code útil en la creación de documentación interactiva?",
+    "respuesta": "Proporciona un entorno ligero para desarrollo HTML.",
+    "opciones": [
+      "Permite edición en tiempo real de videos.",
+      "Proporciona un entorno ligero para desarrollo HTML.",
+      "Incluye plantillas predefinidas para diagramas UML."
+    ]
+  },
+  {
+    "pregunta": "¿Qué parámetro puede personalizarse con Inno Setup?",
+    "respuesta": "La configuración de directorios.",
+    "opciones": [
+      "La configuración de directorios.",
+      "La resolución de pantalla.",
+      "La compatibilidad con Linux."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta es adecuada para crear diagramas UML y es de código abierto?",
+    "respuesta": "StarUML.",
+    "opciones": [
+      "StarUML.",
+      "Draw.io.",
+      "Microsoft Visio."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es una ventaja clave del uso de HTML para documentación técnica?",
+    "respuesta": "La posibilidad de incorporar elementos multimedia interactivos.",
+    "opciones": [
+      "La posibilidad de incorporar elementos multimedia interactivos.",
+      "La facilidad para convertir archivos en ejecutables.",
+      "La capacidad de ejecutar directamente en cualquier dispositivo."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica tiene SonarQube en el análisis de código?",
+    "respuesta": "Realiza análisis de calidad y seguridad del código.",
+    "opciones": [
+      "Realiza análisis de calidad y seguridad del código.",
+      "Detecta errores de sintaxis exclusivamente.",
+      "Automatiza pruebas unitarias en entornos Java."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es el objetivo principal de las pruebas de software?",
+    "respuesta": "Garantizar la calidad del producto final.",
+    "opciones": [
+      "Garantizar la calidad del producto final.",
+      "Aumentar el tamaño del equipo de desarrollo.",
+      "Reducir el tiempo de desarrollo."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de dato se utiliza para calcular valores agrupados en JasperSoft?",
+    "respuesta": "Variables.",
+    "opciones": [
+      "Variables.",
+      "Static Text.",
+      "Aggregated Fields."
+    ]
+  },
+  {
+    "pregunta": "¿Qué se incluye en la fase de análisis del desarrollo de software?",
+    "respuesta": "La definición de requisitos del proyecto.",
+    "opciones": [
+      "La creación de paquetes autoinstalables.",
+      "La definición de requisitos del proyecto.",
+      "La distribución del software."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función tiene el pie de página en un informe JasperSoft?",
+    "respuesta": "Mostrar totales de página.",
+    "opciones": [
+      "Agregar encabezados.",
+      "Mostrar totales de página.",
+      "Insertar gráficos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué paquete de JasperReports incluye clases específicas para exportar informes a formatos personalizados?",
+    "respuesta": "net.sf.jasperreports.engine.export.",
+    "opciones": [
+      "net.sf.jasperreports.engine.export.",
+      "net.sf.jasperreports.engine.",
+      "net.sf.jasperreports.chart."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de pruebas se realiza después de integrar todos los módulos de una aplicación?",
+    "respuesta": "Pruebas de sistema.",
+    "opciones": [
+      "Pruebas de sistema.",
+      "Pruebas unitarias.",
+      "Pruebas de carga."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta es útil para crear una intranet básica para documentación?",
+    "respuesta": "LAMP sobre Ubuntu Server.",
+    "opciones": [
+      "Visual Studio Code.",
+      "Microsoft Office.",
+      "LAMP sobre Ubuntu Server."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es una limitación de las pruebas de software?",
+    "respuesta": "No pueden asegurar que el software esté completamente libre de errores.",
+    "opciones": [
+      "Son siempre automatizadas.",
+      "No pueden asegurar que el software esté completamente libre de errores.",
+      "Garantizan la ausencia total de errores."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja tiene el formato RTF para ficheros de ayuda?",
+    "respuesta": "Es fácil de manejar y no propaga virus.",
+    "opciones": [
+      "Solo puede ser leído en sistemas Windows.",
+      "Es fácil de manejar y no propaga virus.",
+      "Permite crear interfaces gráficas avanzadas."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja ofrece la distribución de software mediante servidores web?",
+    "respuesta": "Permite a los usuarios descargar aplicaciones de manera centralizada y segura.",
+    "opciones": [
+      "Evita la necesidad de un instalador en el sistema operativo destino.",
+      "Permite a los usuarios descargar aplicaciones de manera centralizada y segura.",
+      "Es exclusivamente compatible con aplicaciones móviles."
+    ]
+  },
+  {
+    "pregunta": "¿Qué secciones de un informe permiten agregar encabezados y pies personalizados?",
+    "respuesta": "Header and Footer.",
+    "opciones": [
+      "Header and Footer.",
+      "Report Bands.",
+      "Title and Summary."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es una prueba unitaria?",
+    "respuesta": "Verificar el funcionamiento correcto de un módulo específico.",
+    "opciones": [
+      "Analizar el rendimiento del sistema completo.",
+      "Comprobar la integración de todos los módulos.",
+      "Verificar el funcionamiento correcto de un módulo específico."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es una prueba unitaria?",
+    "respuesta": "Una prueba para verificar el correcto funcionamiento de un módulo específico.",
+    "opciones": [
+      "Una evaluación del rendimiento general del sistema.",
+      "Una prueba para verificar el correcto funcionamiento de un módulo específico.",
+      "Un procedimiento para verificar la estructura interna del código."
+    ]
+  },
+  {
+    "pregunta": "¿Qué funcionalidad permite JasperSoft al incluir gráficos en los informes?",
+    "respuesta": "Visualización interactiva de datos.",
+    "opciones": [
+      "Generación automática de bases de datos.",
+      "Ejecución de consultas SQL.",
+      "Visualización interactiva de datos."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es el primer paso para generar un JAR en Eclipse?",
+    "respuesta": "Definir la clase main de la aplicación.",
+    "opciones": [
+      "Crear un script de instalación.",
+      "Definir la clase main de la aplicación.",
+      "Configurar la base de datos MySQL."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función cumple el asistente de instalación?",
+    "respuesta": "Orientar al usuario en el proceso paso a paso.",
+    "opciones": [
+      "Generar metadatos automáticamente.",
+      "Ejecutar pruebas unitarias del software.",
+      "Orientar al usuario en el proceso paso a paso."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de pruebas evalúa cómo un sistema maneja grandes volúmenes de datos?",
+    "respuesta": "Pruebas de volumen.",
+    "opciones": [
+      "Pruebas de estrés.",
+      "Pruebas de resistencia.",
+      "Pruebas de volumen."
+    ]
+  },
+  {
+    "pregunta": "¿Qué método se utiliza para importar un conector MySQL en JasperSoft?",
+    "respuesta": "Add External Jars.",
+    "opciones": [
+      "Import JDBC.",
+      "Add External Jars.",
+      "Load Connector."
+    ]
+  },
+  {
+    "pregunta": "¿Qué beneficio ofrece la ayuda sensible al contexto?",
+    "respuesta": "Muestra información relevante según el lugar donde se encuentra el usuario.",
+    "opciones": [
+      "Es un sistema de seguridad para aplicaciones.",
+      "Muestra información relevante según el lugar donde se encuentra el usuario.",
+      "Permite instalar aplicaciones automáticamente."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente de JasperSoft permite añadir gráficos al informe?",
+    "respuesta": "Chart.",
+    "opciones": [
+      "Graph.",
+      "Diagram.",
+      "Chart."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es la función principal de OBS Studio en la creación de documentación?",
+    "respuesta": "Capturar y editar videos para simulaciones.",
+    "opciones": [
+      "Capturar y editar videos para simulaciones.",
+      "Diseñar interfaces gráficas interactivas.",
+      "Gestionar bases de datos documentales."
+    ]
+  },
+  {
+    "pregunta": "¿Qué incluye el metadata de configuración de un instalador?",
+    "respuesta": "El nombre de la aplicación, versión y autor.",
+    "opciones": [
+      "El nombre de la aplicación, versión y autor.",
+      "El esquema de base de datos utilizado.",
+      "Las pruebas de integración realizadas."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta de captura permite editar en tiempo real las imágenes capturadas?",
+    "respuesta": "LightShot.",
+    "opciones": [
+      "LightShot.",
+      "Snipping Tool.",
+      "OBS Studio."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta genera ficheros de ayuda en formato HTML compilado?",
+    "respuesta": "Microsoft HTML Help Workshop.",
+    "opciones": [
+      "Microsoft HTML Help Workshop.",
+      "UML Designer.",
+      "DocBook."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es una característica de un manual de instalación?",
+    "respuesta": "Incluir normas de seguridad física y acceso a la información.",
+    "opciones": [
+      "Detallar los atributos de las clases utilizadas en el desarrollo.",
+      "Incluir normas de seguridad física y acceso a la información.",
+      "Proporcionar una sección de preguntas frecuentes."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta permite crear subinformes dentro de JasperSoft Studio?",
+    "respuesta": "Subreport Wizard.",
+    "opciones": [
+      "Subreport Wizard.",
+      "Report Builder.",
+      "Nested Reports."
+    ]
+  },
+  {
+    "pregunta": "¿Qué comando de JasperSoft Studio permite probar la conexión a una base de datos?",
+    "respuesta": "Test Connection.",
+    "opciones": [
+      "Verify Connection.",
+      "Test Connection.",
+      "Check Connection."
+    ]
+  },
+  {
+    "pregunta": "¿Qué asegura una buena documentación de las pruebas?",
+    "respuesta": "Proporcionar un registro claro para auditorías y seguimientos.",
+    "opciones": [
+      "Evitar errores humanos durante las pruebas manuales.",
+      "Proporcionar un registro claro para auditorías y seguimientos.",
+      "Reducir el tiempo necesario para pruebas futuras."
+    ]
+  },
+  {
+    "pregunta": "¿Qué porcentaje del esfuerzo del proyecto se dedica generalmente a las pruebas?",
+    "respuesta": "30-40%.",
+    "opciones": [
+      "30-40%.",
+      "10-20%.",
+      "50-60%."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente debe considerarse al planificar videos formativos?",
+    "respuesta": "La calidad del sonido capturado por el micrófono.",
+    "opciones": [
+      "La compatibilidad con sistemas operativos antiguos.",
+      "La resolución de pantalla del usuario final.",
+      "La calidad del sonido capturado por el micrófono."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de datos se utilizan en las pruebas de caja negra?",
+    "respuesta": "Datos correctos, erróneos y extremos.",
+    "opciones": [
+      "Exclusivamente valores predeterminados.",
+      "Solamente datos correctos.",
+      "Datos correctos, erróneos y extremos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es DocBook?",
+    "respuesta": "Un lenguaje de marcas para documentación técnica.",
+    "opciones": [
+      "Una herramienta para creación de UML.",
+      "Un lenguaje de marcas para documentación técnica.",
+      "Un programa para edición de video."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta se utiliza para crear ejecutables en sistemas Windows a partir de JAR?",
+    "respuesta": "Launch4j.",
+    "opciones": [
+      "Inno Setup.",
+      "Launch4j.",
+      "LightShot."
+    ]
+  },
+  {
+    "pregunta": "¿Qué hace la configuración 'SilentInstall=yes' en Inno Setup?",
+    "respuesta": "Permite una instalación sin intervención del usuario.",
+    "opciones": [
+      "Permite una instalación sin intervención del usuario.",
+      "Evita la creación de un desinstalador.",
+      "Mejora la compatibilidad con otros sistemas operativos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué se requiere para ejecutar pruebas con SonarQube?",
+    "respuesta": "Generar un token y configurar el pom.xml del proyecto.",
+    "opciones": [
+      "Configurar exclusivamente la interfaz de usuario del proyecto.",
+      "Ejecutar el software directamente desde su archivo descargado.",
+      "Generar un token y configurar el pom.xml del proyecto."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de ayuda permite modificar el contenido sin cambiar el código fuente?",
+    "respuesta": "Ayuda sensible al contexto con URLs flexibles.",
+    "opciones": [
+      "Ayuda sensible al contexto con URLs flexibles.",
+      "Archivos PDF con enlaces internos.",
+      "Ayuda basada en RTF."
+    ]
+  },
+  {
+    "pregunta": "¿Qué pruebas se realizan antes de liberar un programa para explotación?",
+    "respuesta": "Pruebas funcionales y no funcionales.",
+    "opciones": [
+      "Pruebas funcionales y no funcionales.",
+      "Pruebas de sistema.",
+      "Pruebas de mantenimiento."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta de Windows se utiliza para firmar digitalmente los instaladores?",
+    "respuesta": "signtool.",
+    "opciones": [
+      "signtool.",
+      "Inno Setup.",
+      "XAMPP."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica hace a los repositorios más seguros para la distribución de software?",
+    "respuesta": "Verifican y gestionan las actualizaciones de las aplicaciones.",
+    "opciones": [
+      "Verifican y gestionan las actualizaciones de las aplicaciones.",
+      "No requieren conexión a internet para funcionar.",
+      "Garantizan la compatibilidad con todos los sistemas operativos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja tiene incluir el JRE en el mismo directorio que el ejecutable?",
+    "respuesta": "Evita problemas de compatibilidad con la versión instalada en el sistema.",
+    "opciones": [
+      "Permite que el instalador sea multiplataforma.",
+      "Mejora la velocidad de ejecución de la aplicación.",
+      "Evita problemas de compatibilidad con la versión instalada en el sistema."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta permite gestionar librerías externas en JasperSoft Studio?",
+    "respuesta": "Java Build Path.",
+    "opciones": [
+      "External Resources.",
+      "Java Build Path.",
+      "Library Manager."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es necesario para implementar ayuda sensible al contexto en JavaFX?",
+    "respuesta": "Asignar IDs de mapa a los elementos GUI.",
+    "opciones": [
+      "Crear manuales en formato PDF.",
+      "Implementar diagramas UML de comportamiento.",
+      "Asignar IDs de mapa a los elementos GUI."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta gráfica basada en Eclipse permite la generación de informes en tiempo de ejecución?",
+    "respuesta": "BIRT.",
+    "opciones": [
+      "BIRT.",
+      "Pentaho Designer.",
+      "JasperSoft Studio."
+    ]
+  },
+  {
+    "pregunta": "¿Qué método en JasperReports se utiliza para compilar un informe?",
+    "respuesta": "compileReport().",
+    "opciones": [
+      "fillReport().",
+      "compileReport().",
+      "exportReport()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja ofrece SonarQube en el análisis de software?",
+    "respuesta": "Analiza código duplicado, calidad y vulnerabilidades de seguridad.",
+    "opciones": [
+      "Automatiza pruebas de regresión exclusivamente en entornos Java.",
+      "Permite evaluar únicamente errores de sintaxis.",
+      "Analiza código duplicado, calidad y vulnerabilidades de seguridad."
+    ]
+  },
+  {
+    "pregunta": "¿Qué parámetro se utiliza en Inno Setup para activar una instalación silenciosa?",
+    "respuesta": "SilentInstall=yes.",
+    "opciones": [
+      "NoUserInput=true.",
+      "InstallSilent=yes.",
+      "SilentInstall=yes."
+    ]
+  },
+  {
+    "pregunta": "¿Qué atributo del dataset define el tipo de incremento de un gráfico?",
+    "respuesta": "incrementType.",
+    "opciones": [
+      "resetType.",
+      "incrementType.",
+      "incrementGroup."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta multimedia es esencial para generar tutoriales interactivos?",
+    "respuesta": "Software de edición de videos.",
+    "opciones": [
+      "Software de edición de videos.",
+      "Un IDE de desarrollo de software.",
+      "Un editor de texto enriquecido."
+    ]
+  },
+  {
+    "pregunta": "¿Qué paso se realiza al crear un asistente de instalación?",
+    "respuesta": "Definir el idioma de la instalación.",
+    "opciones": [
+      "Configurar el entorno de desarrollo.",
+      "Incluir pruebas unitarias en el paquete.",
+      "Definir el idioma de la instalación."
+    ]
+  },
+  {
+    "pregunta": "¿Qué enfoque de pruebas de integración utiliza simuladores para módulos de bajo nivel?",
+    "respuesta": "Pruebas de integración ascendentes.",
+    "opciones": [
+      "Pruebas de integración descendentes.",
+      "Pruebas de regresión.",
+      "Pruebas de integración ascendentes."
+    ]
+  },
+  {
+    "pregunta": "¿Qué opción es adecuada para trabajar con múltiples fuentes de datos en un informe?",
+    "respuesta": "BIRT.",
+    "opciones": [
+      "BIRT.",
+      "JasperSoft Studio.",
+      "Crystal Reports."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es un paquete MSI?",
+    "respuesta": "Un formato de archivo de instalación para sistemas Windows.",
+    "opciones": [
+      "Un archivo de datos en formato XML.",
+      "Un archivo para la distribución de aplicaciones en Linux.",
+      "Un formato de archivo de instalación para sistemas Windows."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato de archivo utiliza JasperSoft para definir la estructura de un informe?",
+    "respuesta": ".jrxml.",
+    "opciones": [
+      ".jrxml.",
+      ".json.",
+      ".xml."
+    ]
+  },
+  {
+    "pregunta": "¿Qué asegura la verificación en el proceso de pruebas?",
+    "respuesta": "Que el sistema hace lo que debe hacer técnicamente.",
+    "opciones": [
+      "Que el sistema hace lo que debe hacer técnicamente.",
+      "Que la interfaz sea visualmente atractiva.",
+      "Que los usuarios finales aprueben el sistema."
+    ]
+  },
+  {
+    "pregunta": "¿Qué se debe incluir en un buen caso de prueba?",
+    "respuesta": "Entradas, condiciones de ejecución y resultados esperados.",
+    "opciones": [
+      "Una descripción general del sistema.",
+      "La estructura completa del código.",
+      "Entradas, condiciones de ejecución y resultados esperados."
+    ]
+  },
+  {
+    "pregunta": "¿Qué define a una instalación desatendida?",
+    "respuesta": "Se ejecuta sin intervención del usuario.",
+    "opciones": [
+      "Se ejecuta sin intervención del usuario.",
+      "Solo puede realizarla un técnico especializado.",
+      "Requiere confirmación manual para cada paso."
+    ]
+  },
+  {
+    "pregunta": "¿Qué objetivo tiene la distribución de aplicaciones?",
+    "respuesta": "Preparar el software para su instalación en dispositivos de usuarios finales.",
+    "opciones": [
+      "Preparar el software para su instalación en dispositivos de usuarios finales.",
+      "Realizar pruebas de compatibilidad.",
+      "Diseñar interfaces gráficas avanzadas."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja tiene JasperSoft respecto a otras herramientas de informes?",
+    "respuesta": "Genera informes en múltiples formatos.",
+    "opciones": [
+      "No requiere conexión a bases de datos.",
+      "Es compatible con Visual Basic.",
+      "Genera informes en múltiples formatos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función cumple XUnit en el proceso de pruebas?",
+    "respuesta": "Facilita pruebas unitarias para múltiples lenguajes de programación.",
+    "opciones": [
+      "Facilita pruebas unitarias para múltiples lenguajes de programación.",
+      "Automatiza pruebas de carga y estrés.",
+      "Permite el rastreo de errores en tiempo real."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja ofrece la exportación de informes en formato PDF desde JasperSoft?",
+    "respuesta": "Compatibilidad universal.",
+    "opciones": [
+      "Velocidad de generación.",
+      "Edición directa.",
+      "Compatibilidad universal."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato de salida en JasperSoft es más adecuado para edición posterior?",
+    "respuesta": "Excel.",
+    "opciones": [
+      "PDF.",
+      "Excel.",
+      "HTML."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es una prueba beta?",
+    "respuesta": "Una prueba realizada por el cliente en su entorno.",
+    "opciones": [
+      "Una prueba funcional realizada por el equipo de desarrollo.",
+      "Una prueba realizada por el cliente en su entorno.",
+      "Un análisis de la velocidad del sistema bajo carga."
+    ]
+  },
+  {
+    "pregunta": "¿Qué campo permite agregar el número de página actual en un informe de JasperSoft?",
+    "respuesta": "Page Number.",
+    "opciones": [
+      "Page Number.",
+      "Page Counter.",
+      "Current Page."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de datos se utilizan en pruebas de caja negra?",
+    "respuesta": "Datos válidos, inválidos y extremos.",
+    "opciones": [
+      "Exclusivamente valores predeterminados.",
+      "Datos válidos, inválidos y extremos.",
+      "Solamente datos válidos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta ayuda a generar documentación técnica reutilizable?",
+    "respuesta": "DocBook.",
+    "opciones": [
+      "DocBook.",
+      "Draw.io.",
+      "HTML Help Workshop."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica distingue un sistema de ayuda sensible al contexto?",
+    "respuesta": "La ayuda varía según el objeto seleccionado en la interfaz.",
+    "opciones": [
+      "La ayuda varía según el objeto seleccionado en la interfaz.",
+      "La ayuda se genera automáticamente desde el código fuente.",
+      "Es accesible solo desde un menú principal."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica debe incluir un manual técnico?",
+    "respuesta": "Información sobre la estrategia de pruebas realizadas.",
+    "opciones": [
+      "Un glosario de términos técnicos.",
+      "Una sección de preguntas frecuentes.",
+      "Información sobre la estrategia de pruebas realizadas."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente de JasperSoft permite añadir encabezados en un informe?",
+    "respuesta": "Static Text.",
+    "opciones": [
+      "Group Header.",
+      "Page Header.",
+      "Static Text."
+    ]
+  },
+  {
+    "pregunta": "¿Qué método de distribución permite instalar aplicaciones directamente en dispositivos específicos?",
+    "respuesta": "Distribución Ad-Hoc.",
+    "opciones": [
+      "Sitios Web.",
+      "Repositorios.",
+      "Distribución Ad-Hoc."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta se utiliza para generar archivos JAR en Java?",
+    "respuesta": "Eclipse.",
+    "opciones": [
+      "Launch4j.",
+      "Eclipse.",
+      "Visual Studio."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta permite generar informes y está escrita completamente en Java?",
+    "respuesta": "JasperSoft.",
+    "opciones": [
+      "JasperSoft.",
+      "Crystal Reports.",
+      "Pentaho."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato de archivo es específico para Java?",
+    "respuesta": "JAR.",
+    "opciones": [
+      "JAR.",
+      "MSI.",
+      "RPM."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es una característica de los ficheros de ayuda en HTML?",
+    "respuesta": "Pueden incluir elementos multimedia y ser traducidos fácilmente.",
+    "opciones": [
+      "Pueden incluir elementos multimedia y ser traducidos fácilmente.",
+      "Solo se usan en sistemas operativos Linux.",
+      "Son exclusivos para usuarios expertos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta permite realizar análisis de calidad del código fuente?",
+    "respuesta": "Sonarqube.",
+    "opciones": [
+      "Sonarqube.",
+      "JUnit.",
+      "Bugzilla."
+    ]
+  },
+  {
+    "pregunta": "¿Qué comando en JasperSoft Studio permite agregar una nueva fuente de datos?",
+    "respuesta": "New Data Source.",
+    "opciones": [
+      "Connect Data.",
+      "New Data Source.",
+      "Add Database."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permite la configuración de Inno Setup?",
+    "respuesta": "Crear paquetes autoinstalables personalizables.",
+    "opciones": [
+      "Generar certificados digitales automáticamente.",
+      "Crear paquetes autoinstalables personalizables.",
+      "Diseñar interfaces gráficas complejas."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es la diferencia principal entre un índice y una tabla de contenidos?",
+    "respuesta": "El índice lista palabras clave, mientras que la tabla refleja la estructura del documento.",
+    "opciones": [
+      "El índice lista palabras clave, mientras que la tabla refleja la estructura del documento.",
+      "El índice incluye números de página y la tabla no.",
+      "La tabla de contenidos está al final, mientras que el índice está al inicio."
+    ]
+  },
+  {
+    "pregunta": "¿Qué elemento no es esencial al crear un tutorial multimedia?",
+    "respuesta": "Una conexión a Internet estable.",
+    "opciones": [
+      "Un micrófono para capturar audio.",
+      "Un software de grabación de pantalla.",
+      "Una conexión a Internet estable."
+    ]
+  },
+  {
+    "pregunta": "¿Qué caracteriza a las pruebas de caja negra?",
+    "respuesta": "Evalúan el sistema a través de su interfaz sin examinar su funcionamiento interno.",
+    "opciones": [
+      "Verifican únicamente las condiciones de los bucles y sentencias.",
+      "Evalúan el sistema a través de su interfaz sin examinar su funcionamiento interno.",
+      "Analizan la estructura interna del código."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta es más adecuada para gestionar errores en un proyecto de software?",
+    "respuesta": "Bugzilla.",
+    "opciones": [
+      "Bugzilla.",
+      "Apache JMeter.",
+      "NUnit."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato de ayuda utiliza el sistema operativo Linux para su documentación?",
+    "respuesta": "Man pages.",
+    "opciones": [
+      "HTML.",
+      "PDF.",
+      "Man pages."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato de ayuda permite edición con editores de código fuente?",
+    "respuesta": "XML.",
+    "opciones": [
+      "XML.",
+      "PDF.",
+      "CHM."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato de archivo genera JasperSoft para almacenar el diseño de informes?",
+    "respuesta": "XML con extensión .jrxml.",
+    "opciones": [
+      "HTML con extensión .html.",
+      "XML con extensión .jrxml.",
+      "JSON con extensión .json."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permite configurar Launch4j para aplicaciones Java?",
+    "respuesta": "Incluir el JRE en la misma carpeta que el ejecutable.",
+    "opciones": [
+      "Incluir el JRE en la misma carpeta que el ejecutable.",
+      "Diseñar interfaces gráficas interactivas.",
+      "Crear scripts para instalación en Linux."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de agrupación permite calcular totales y subtotales en JasperSoft?",
+    "respuesta": "Group Bands.",
+    "opciones": [
+      "Aggregated Sections.",
+      "Summarized Fields.",
+      "Group Bands."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato de ayuda es común en sistemas Linux?",
+    "respuesta": "Man pages.",
+    "opciones": [
+      "Man pages.",
+      "CHM.",
+      "PDF."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta genera un instalador a partir de un JAR?",
+    "respuesta": "Launch4j.",
+    "opciones": [
+      "Launch4j.",
+      "LightShot.",
+      "Eclipse."
+    ]
+  },
+  {
+    "pregunta": "¿Qué se utiliza para distribuir software desde un servidor web?",
+    "respuesta": "Repositorios o tiendas de aplicaciones.",
+    "opciones": [
+      "Repositorios o tiendas de aplicaciones.",
+      "Archivos PDF descargables.",
+      "Modelos cliente-servidor exclusivamente."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta permite realizar pruebas de rendimiento y carga en aplicaciones web?",
+    "respuesta": "Apache JMeter.",
+    "opciones": [
+      "Bugzilla.",
+      "Apache JMeter.",
+      "JUnit."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de prueba evalúa cómo se comporta un sistema más allá de sus límites normales?",
+    "respuesta": "Prueba de estrés.",
+    "opciones": [
+      "Prueba de estrés.",
+      "Prueba de aceptación.",
+      "Prueba de carga."
+    ]
+  },
+  {
+    "pregunta": "¿Qué clase de JasperReports Library se usa para rellenar datos en un informe?",
+    "respuesta": "JasperFillManager.",
+    "opciones": [
+      "JasperCompileManager.",
+      "JasperExportManager.",
+      "JasperFillManager."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es un índice en un documento?",
+    "respuesta": "Una lista alfabética de palabras clave con sus páginas.",
+    "opciones": [
+      "Un resumen de los capítulos principales.",
+      "Una lista alfabética de palabras clave con sus páginas.",
+      "Un enlace directo a cada apartado del documento."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permite Launch4j en el proceso de instalación?",
+    "respuesta": "Crear ejecutables a partir de archivos JAR.",
+    "opciones": [
+      "Generar paquetes DEB para Linux.",
+      "Crear ejecutables a partir de archivos JAR.",
+      "Diseñar interfaces gráficas interactivas."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de prueba asegura que una aplicación maneja correctamente entradas incorrectas?",
+    "respuesta": "Prueba de robustez.",
+    "opciones": [
+      "Prueba de regresión.",
+      "Prueba de resistencia.",
+      "Prueba de robustez."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta puede incluir un logotipo en un instalador?",
+    "respuesta": "Inno Setup.",
+    "opciones": [
+      "Launch4j.",
+      "Eclipse.",
+      "Inno Setup."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función cumple la tabla de contenidos en un documento?",
+    "respuesta": "Reflejar la estructura y secciones del documento.",
+    "opciones": [
+      "Resumir el contenido del documento en una página.",
+      "Reflejar la estructura y secciones del documento.",
+      "Mostrar palabras clave del texto."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica tienen los paquetes autoinstalables?",
+    "respuesta": "Simplifican la instalación con mínima interacción del usuario.",
+    "opciones": [
+      "Requieren asistencia técnica para su instalación.",
+      "Simplifican la instalación con mínima interacción del usuario.",
+      "Son exclusivos para sistemas Linux."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente permite ejecutar aplicaciones Java en cualquier sistema operativo?",
+    "respuesta": "JAR.",
+    "opciones": [
+      "MSI.",
+      "RPM.",
+      "JAR."
+    ]
+  },
+  {
+    "pregunta": "¿Qué beneficio tiene el uso de UML en el desarrollo de software?",
+    "respuesta": "Documentar visualmente sistemas complejos.",
+    "opciones": [
+      "Documentar visualmente sistemas complejos.",
+      "Simplificar la edición de código fuente.",
+      "Reducir el tamaño de los manuales de usuario."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta se usa comúnmente para gestionar una intranet de documentos?",
+    "respuesta": "LAMP sobre un servidor Ubuntu.",
+    "opciones": [
+      "LAMP sobre un servidor Ubuntu.",
+      "Visual Studio Code.",
+      "Microsoft SQL Server."
+    ]
+  },
+  {
+    "pregunta": "¿Qué comando permite agregar una nueva fuente de datos en JasperSoft Studio?",
+    "respuesta": "New Data Adapter.",
+    "opciones": [
+      "New Data Adapter.",
+      "Connect Database.",
+      "Add Data Source."
+    ]
+  },
+  {
+    "pregunta": "¿Qué parámetro en la configuración del gráfico en JasperSoft se utiliza para agrupar datos?",
+    "respuesta": "resetGroup.",
+    "opciones": [
+      "resetGroup.",
+      "incrementType.",
+      "Series."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de informe es más adecuado para aplicaciones distribuidas?",
+    "respuesta": "Informes no incrustados.",
+    "opciones": [
+      "Informes incrustados.",
+      "Informes no incrustados.",
+      "Informes en tiempo real."
+    ]
+  },
+  {
     "pregunta": "¿Cuál es el propósito principal de un manual de usuario?",
     "respuesta": "Facilitar el uso de la aplicación a usuarios no técnicos.",
     "opciones": [
@@ -1346,21 +1161,210 @@
     ]
   },
   {
-    "pregunta": "¿Qué permite configurar Launch4j para aplicaciones Java?",
-    "respuesta": "Incluir el JRE en la misma carpeta que el ejecutable.",
+    "pregunta": "¿Qué permite la personalización de un instalador con Inno Setup?",
+    "respuesta": "Definir logotipos, idiomas y botones del instalador.",
     "opciones": [
-      "Diseñar interfaces gráficas interactivas.",
-      "Crear scripts para instalación en Linux.",
-      "Incluir el JRE en la misma carpeta que el ejecutable."
+      "Definir logotipos, idiomas y botones del instalador.",
+      "Crear bases de datos internas para el software.",
+      "Agregar certificados de seguridad avanzados."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta es útil para personalizar la instalación en Windows?",
+    "respuesta": "Inno Setup.",
+    "opciones": [
+      "Inno Setup.",
+      "DocBook.",
+      "Launch4j."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja tiene la instalación desde un servidor web?",
+    "respuesta": "Permite actualizaciones centralizadas y accesibilidad desde cualquier lugar.",
+    "opciones": [
+      "Garantiza que las aplicaciones siempre funcionen sin conexión.",
+      "Reduce la necesidad de pruebas de compatibilidad del software.",
+      "Permite actualizaciones centralizadas y accesibilidad desde cualquier lugar."
     ]
   },
   {
     "pregunta": "¿Qué diferencia hay entre validación y verificación en las pruebas de software?",
-    "respuesta": "La validación asegura que el sistema hace lo que el cliente quiere, mientras que la",
+    "respuesta": "La validación asegura que el sistema hace lo que el cliente quiere, mientras que la verificación garantiza que funciona correctamente.",
     "opciones": [
-      "No existe diferencia entre validación y verificación.",
       "La verificación es subjetiva, mientras que la validación es técnica.",
-      "La validación asegura que el sistema hace lo que el cliente quiere, mientras que la verificación garantiza que funciona correctamente."
+      "La validación asegura que el sistema hace lo que el cliente quiere, mientras que la verificación garantiza que funciona correctamente.",
+      "No existe diferencia entre validación y verificación."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es el propósito principal de las pruebas de regresión?",
+    "respuesta": "Detectar errores introducidos por cambios recientes en el software.",
+    "opciones": [
+      "Detectar errores introducidos por cambios recientes en el software.",
+      "Evaluar la interfaz gráfica del sistema.",
+      "Verificar el rendimiento del sistema bajo carga extrema."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja tiene el uso de gráficos en JasperSoft?",
+    "respuesta": "Facilitan la interpretación visual de datos.",
+    "opciones": [
+      "Mejoran el rendimiento del servidor.",
+      "Facilitan la interpretación visual de datos.",
+      "Reducen el tamaño del informe."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permite la prueba automatizada frente a la prueba manual?",
+    "respuesta": "Reducir errores humanos y repetir pruebas de forma consistente.",
+    "opciones": [
+      "Reducir errores humanos y repetir pruebas de forma consistente.",
+      "Ejecutar pruebas más rápidas pero menos precisas.",
+      "Evitar la necesidad de diseñar casos de prueba."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta de pruebas está diseñada para simular múltiples usuarios concurrentes?",
+    "respuesta": "Apache JMeter.",
+    "opciones": [
+      "Apache JMeter.",
+      "XUnit.",
+      "NUnit."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica define a un diagrama UML estructural?",
+    "respuesta": "Representa la estructura de la aplicación en un momento dado.",
+    "opciones": [
+      "Modela interacciones entre componentes.",
+      "Describe los estados de la aplicación.",
+      "Representa la estructura de la aplicación en un momento dado."
+    ]
+  },
+  {
+    "pregunta": "¿Qué paso es necesario para distribuir un instalador mediante XAMPP?",
+    "respuesta": "Colocar el instalador en la carpeta htdocs del servidor.",
+    "opciones": [
+      "Configurar un script en Inno Setup.",
+      "Colocar el instalador en la carpeta htdocs del servidor.",
+      "Crear un repositorio de aplicaciones específico."
+    ]
+  },
+  {
+    "pregunta": "¿Qué campo permite incluir la fecha actual en un informe?",
+    "respuesta": "Current Date.",
+    "opciones": [
+      "Report Date.",
+      "Current Date.",
+      "Static Date."
+    ]
+  },
+  {
+    "pregunta": "¿Qué parámetro permite la comunicación entre el informe y el usuario?",
+    "respuesta": "Parameter.",
+    "opciones": [
+      "Variable.",
+      "Parameter.",
+      "Field."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato no editable se utiliza para exportar informes desde JasperSoft?",
+    "respuesta": "PDF.",
+    "opciones": [
+      "CSV.",
+      "PDF.",
+      "Excel."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permite la configuración del plugin sonar-maven-plugin en Maven?",
+    "respuesta": "Integrar análisis de calidad del código con SonarQube.",
+    "opciones": [
+      "Automatizar las pruebas unitarias del software.",
+      "Integrar análisis de calidad del código con SonarQube.",
+      "Generar informes de rendimiento para aplicaciones web."
+    ]
+  },
+  {
+    "pregunta": "¿Qué se incluye típicamente en una guía rápida de usuario?",
+    "respuesta": "Aspectos clave como instalación y uso básico.",
+    "opciones": [
+      "Un resumen de todas las funcionalidades del software.",
+      "Aspectos clave como instalación y uso básico.",
+      "Instrucciones detalladas para desarrolladores."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de ayuda proporciona JavaHelp?",
+    "respuesta": "Ayuda sensible al contexto.",
+    "opciones": [
+      "Ayuda sensible al contexto.",
+      "Ayuda basada en texto enriquecido.",
+      "Guías de usuario con gráficos avanzados."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de prueba evalúa el tiempo de respuesta del sistema bajo carga?",
+    "respuesta": "Prueba de rendimiento.",
+    "opciones": [
+      "Prueba de rendimiento.",
+      "Prueba de resistencia.",
+      "Prueba de estrés."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es la función principal de los ficheros de ayuda?",
+    "respuesta": "Ayudar a los usuarios a utilizar y comprender la aplicación.",
+    "opciones": [
+      "Documentar la codificación interna del software.",
+      "Ayudar a los usuarios a utilizar y comprender la aplicación.",
+      "Generar gráficos de rendimiento."
+    ]
+  },
+  {
+    "pregunta": "¿Qué clase de JasperReports Library se utiliza para exportar un informe a PDF?",
+    "respuesta": "JasperExportManager.",
+    "opciones": [
+      "JasperFillManager.",
+      "JasperCompileManager.",
+      "JasperExportManager."
+    ]
+  },
+  {
+    "pregunta": "¿Qué se incluye en un paquete autoinstalable?",
+    "respuesta": "Un ejecutable para el sistema operativo y documentación asociada.",
+    "opciones": [
+      "Un manual detallado de mantenimiento.",
+      "Un ejecutable para el sistema operativo y documentación asociada.",
+      "Una copia de seguridad de la aplicación."
+    ]
+  },
+  {
+    "pregunta": "¿Qué fase incluye la validación de los módulos desarrollados?",
+    "respuesta": "Integración y pruebas.",
+    "opciones": [
+      "Integración y pruebas.",
+      "Diseño.",
+      "Desarrollo."
+    ]
+  },
+  {
+    "pregunta": "¿Qué es un caso de prueba?",
+    "respuesta": "Una simulación de uso para evaluar errores potenciales.",
+    "opciones": [
+      "Una simulación de uso para evaluar errores potenciales.",
+      "Una descripción de la estructura del software.",
+      "Un informe del progreso del desarrollo."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta es específica para pruebas unitarias en proyectos Java?",
+    "respuesta": "JUnit.",
+    "opciones": [
+      "Bugzilla.",
+      "Apache JMeter.",
+      "JUnit."
     ]
   }
 ]
